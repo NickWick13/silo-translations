@@ -97265,6 +97265,24 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.collections.copy.yourMdblistLists": {
+    "source": "f93f9e1c8b25ba16",
+    "value": "f82ea503b08af200",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.copy.yourMdblistListsProfileHelp": {
+    "source": "a38edf6d9821e76a",
+    "value": "76e80b64dfc24290",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.copy.yourMdblistListsServerHelp": {
+    "source": "e73860190094bdb7",
+    "value": "bb0f4fa086d8a7ac",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.collections.count.unavailable": {
     "source": "5950c815839ac530",
     "value": "e2bcb8ef0213de72",
@@ -99605,6 +99623,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.collections.templateGallery.accountListsFailed": {
+    "source": "ea8a0dc59a9d4978",
+    "value": "afd86f779185308c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.collections.templateGallery.allThemes": {
     "source": "b1716ac15bf48f3f",
     "value": "89906de164357f43",
@@ -99614,6 +99638,12 @@
   "web.collections.templateGallery.byUser": {
     "source": "0a5118892c26d187",
     "value": "f0fa4cfff61b66cf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.connectForOwnLists": {
+    "source": "103c1d9ba776ba61",
+    "value": "01c2d21f7000e094",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -99629,9 +99659,33 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.collections.templateGallery.listLiked": {
+    "source": "79ef8ca1d674e0bb",
+    "value": "133b5fa94bfbb0d0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.listPrivate": {
+    "source": "576673e2f6b2a24a",
+    "value": "e4b8c9c5e58701d7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.listViews": {
+    "source": "21e1d962b97ad72e",
+    "value": "e57c3f1bb5669419",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.collections.templateGallery.lists": {
     "source": "49801618916992f6",
     "value": "f6203b0d5d546362",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.loadingOwnLists": {
+    "source": "2b7c4e71c075a520",
+    "value": "33cc987d98c28b2b",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -99641,9 +99695,27 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.collections.templateGallery.noOwnMatches": {
+    "source": "2566380cdcfe2cef",
+    "value": "1967a32dec6fe25d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.collections.templateGallery.noPicks": {
     "source": "9e91023e5e1fa09d",
     "value": "6ea555a452b6d247",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.pasteLinkPrivateProfile": {
+    "source": "2e7c952fede11782",
+    "value": "36bb0ef2bc1ccbd1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.pasteLinkPrivateServer": {
+    "source": "a4c51b19c873f416",
+    "value": "c4f8acbf77fa3eab",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -99668,6 +99740,12 @@
   "web.collections.templateGallery.searchOff": {
     "source": "782401f0d616dc5e",
     "value": "2af4619c9e7cbafb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.searchOwnLists": {
+    "source": "e65aceca1acd9ae7",
+    "value": "f0c0ae0dbb5e529f",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -99698,6 +99776,18 @@
   "web.collections.templateGallery.themes": {
     "source": "db151c966e9192b2",
     "value": "bc77e50bcfb2eecc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.viewBrowse": {
+    "source": "9eab9ecaeb5fb337",
+    "value": "3cdaab0fdb530758",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.collections.templateGallery.viewOwnLists": {
+    "source": "965b74e5fb77d4b3",
+    "value": "1d2d77c02e03d527",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
