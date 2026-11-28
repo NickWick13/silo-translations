@@ -135827,6 +135827,27 @@
       "web"
     ]
   },
+  "web.collections.copy.yourMdblistLists": "Your MDBList lists",
+  "@web.collections.copy.yourMdblistLists": {
+    "description": "Web collections: Synced list editor, heading of the group of lists from the MDBList account whose API key Silo reads with.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.copy.yourMdblistListsProfileHelp": "From this profile's MDBList connection, private ones too",
+  "@web.collections.copy.yourMdblistListsProfileHelp": {
+    "description": "Web collections: Synced list editor, personal collections, help after the bold \"Your MDBList lists\" heading. The lists come from the MDBList account this profile connected under Watch providers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.copy.yourMdblistListsServerHelp": "From the account that owns the server's MDBList API key, private ones too",
+  "@web.collections.copy.yourMdblistListsServerHelp": {
+    "description": "Web collections: Synced list editor, server collections, help after the bold \"Your MDBList lists\" heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.count.unavailable": "Count unavailable",
   "@web.collections.count.unavailable": {
     "description": "Web Collections lists, cards, pickers and the collection editor: shown in place of a title count when the server couldn't count the collection's titles. The collection and its titles are still there.",
@@ -139324,6 +139345,18 @@
       "web"
     ]
   },
+  "web.collections.templateGallery.accountListsFailed": "Couldn't load your MDBList lists. {detail}",
+  "@web.collections.templateGallery.accountListsFailed": {
+    "description": "Web synced list step: error when Silo can't read the MDBList account's own lists. {detail}: the server's reason, or empty.",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.templateGallery.allThemes": "All",
   "@web.collections.templateGallery.allThemes": {
     "description": "Web synced list step: the theme filter button that shows every popular pick.",
@@ -139339,6 +139372,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.connectForOwnLists": "Connect MDBList in <link>Settings › Watch providers</link> to pick from your own lists, private ones included. Connecting also starts syncing watch history with MDBList, which you can turn off there.",
+  "@web.collections.templateGallery.connectForOwnLists": {
+    "description": "Web synced list step, personal collections, MDBList tab: note for a profile without an MDBList connection. <link> opens the profile's watch provider settings. Connecting MDBList there turns on watch history sync by default.",
     "x-platforms": [
       "web"
     ]
@@ -139370,9 +139410,37 @@
       "web"
     ]
   },
+  "web.collections.templateGallery.listLiked": "Liked",
+  "@web.collections.templateGallery.listLiked": {
+    "description": "Web synced list step, an MDBList list's meta line: the account liked this list; someone else made it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.listPrivate": "Private",
+  "@web.collections.templateGallery.listPrivate": {
+    "description": "Web synced list step, an MDBList list's meta line: only the list's owner can see the list on MDBList.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.listViews": "Lists to show",
+  "@web.collections.templateGallery.listViews": {
+    "description": "Web synced list step, MDBList tab: accessible name of the switch between \"Your lists\" and \"Browse MDBList\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.templateGallery.lists": "Lists",
   "@web.collections.templateGallery.lists": {
     "description": "Web synced list step: accessible name of the list of lists to pick from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.loadingOwnLists": "Loading your lists…",
+  "@web.collections.templateGallery.loadingOwnLists": {
+    "description": "Web synced list step, \"Your lists\": shown while Silo reads the MDBList account's own lists.",
     "x-platforms": [
       "web"
     ]
@@ -139389,9 +139457,35 @@
       "web"
     ]
   },
+  "web.collections.templateGallery.noOwnMatches": "None of your lists match “{query}”.",
+  "@web.collections.templateGallery.noOwnMatches": {
+    "description": "Web synced list step, \"Your lists\": when none of the MDBList account's own lists match the search. {query}: the typed text.",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.templateGallery.noPicks": "No popular picks here. Search MDBList or paste a link.",
   "@web.collections.templateGallery.noPicks": {
     "description": "Web synced list step: when no popular pick matches the search or theme.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.pasteLinkPrivateProfile": "Private lists work too if they belong to this profile's connected MDBList account.",
+  "@web.collections.templateGallery.pasteLinkPrivateProfile": {
+    "description": "Web synced list step, personal collections: help under the field for pasting an MDBList link. The connection is the profile's MDBList watch provider connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.pasteLinkPrivateServer": "Private lists work too if the server's MDBList API key belongs to the account that owns them.",
+  "@web.collections.templateGallery.pasteLinkPrivateServer": {
+    "description": "Web synced list step, server collections: help under the field for pasting an MDBList link.",
     "x-platforms": [
       "web"
     ]
@@ -139425,6 +139519,13 @@
   "web.collections.templateGallery.searchOff": "Search is off",
   "@web.collections.templateGallery.searchOff": {
     "description": "Web synced list step: placeholder of the list search box when MDBList search is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.searchOwnLists": "Search your lists",
+  "@web.collections.templateGallery.searchOwnLists": {
+    "description": "Web synced list step, MDBList tab: search box placeholder while \"Your lists\" is shown. It filters the account's own lists by name.",
     "x-platforms": [
       "web"
     ]
@@ -139473,6 +139574,20 @@
   "web.collections.templateGallery.themes": "Themes",
   "@web.collections.templateGallery.themes": {
     "description": "Web synced list step: accessible name of the theme filter buttons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.viewBrowse": "Browse MDBList",
+  "@web.collections.templateGallery.viewBrowse": {
+    "description": "Web synced list step, MDBList tab: the switch option that shows popular picks and searches MDBList's public lists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.templateGallery.viewOwnLists": "Your lists",
+  "@web.collections.templateGallery.viewOwnLists": {
+    "description": "Web synced list step, MDBList tab: the switch option that shows the lists of the MDBList account Silo reads with (the profile's connection, or the server's API key for server collections), private ones included.",
     "x-platforms": [
       "web"
     ]
