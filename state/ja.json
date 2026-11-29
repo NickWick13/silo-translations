@@ -108886,6 +108886,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.item.arrangeSeasons.fromCode": {
+    "source": "d1f0b904d85a5407",
+    "value": "2eb59fccea787d1b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.item.arrangeSeasons.fromProvider": {
     "source": "fb7bb2badff5c4f5",
     "value": "2f542821b49467d1",
@@ -108895,6 +108901,12 @@
   "web.item.arrangeSeasons.keepEditing": {
     "source": "1254fb7e4c0c861f",
     "value": "13838f50fdb953fc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.metaNoteNoProvider": {
+    "source": "cbf4cd9ec1b84d2d",
+    "value": "85b712fab337fea6",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -109051,6 +109063,12 @@
   "web.item.arrangeSeasons.startOverBody": {
     "source": "df103e8cdd4c4acd",
     "value": "c3bc86a0c9a1d326",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.arrangeSeasons.titleDefault": {
+    "source": "d6dee341b7ea66ba",
+    "value": "29236e14bb30a64d",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -109462,6 +109480,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.item.editMetadata.resetReorderedSeries": {
+    "source": "f492a5481ada4296",
+    "value": "01223fdc79db374b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.item.editMetadata.resetToProvider": {
     "source": "813c4c7a6df4b88e",
     "value": "bec89e4427d12ad4",
@@ -109625,7 +109649,7 @@
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.airedOrder": {
-    "source": "7240a63811b90e3b",
+    "source": "01e2bc14b304fc77",
     "value": "fac07239831ac2da",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -109660,14 +109684,8 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.item.episodeOrder.basedOn": {
-    "source": "ba33a45a2c20c1f0",
-    "value": "7a1b08d4085b0a98",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.item.episodeOrder.change": {
-    "source": "f312763a6515fabf",
+    "source": "2b2243fd48f72530",
     "value": "856252cfcbd314e0",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -109678,9 +109696,9 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.item.episodeOrder.defaultOrder": {
-    "source": "5f0dbb7c784d1e9f",
-    "value": "be252724e05f9253",
+  "web.item.episodeOrder.conflictInlineNow": {
+    "source": "9c05052e4e4a228a",
+    "value": "5f931c2f1ac157bc",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -109697,7 +109715,7 @@
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.files.compact": {
-    "source": "1c49f80daf5b7945",
+    "source": "eb2ad1bbaf3686e1",
     "value": "2644680eb5b16d0d",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -109726,27 +109744,9 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.item.episodeOrder.files.order": {
-    "source": "1414f93165ff0668",
-    "value": "e9c7a4b2bcb27b4d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.item.episodeOrder.files.titlesMatch": {
     "source": "dbcd7afdf7cedff1",
     "value": "0a8e281093daf9ea",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.item.episodeOrder.files.tmdb": {
-    "source": "122650f7d44b81b5",
-    "value": "d93337074d6a356f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.item.episodeOrder.files.tvdb": {
-    "source": "352be0de816c79a1",
-    "value": "22b7b43cac4882f8",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -109852,6 +109852,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.item.episodeOrder.order.defaultName": {
+    "source": "ffedfc69a991a132",
+    "value": "fac07239831ac2da",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.item.episodeOrder.order.episodes": {
     "source": "a6c6c9501e7bc81f",
     "value": "b0e439674ad09b3c",
@@ -109931,7 +109937,7 @@
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.preview.readAs": {
-    "source": "485e713809ec44d3",
+    "source": "356923ed3fc35259",
     "value": "ef9e41871c3b5af3",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -109942,26 +109948,38 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.item.episodeOrder.preview.specialsCount": {
-    "source": "3e3009246a7b5bc2",
-    "value": "c5a1413c04477e8c",
+  "web.item.episodeOrder.preview.specialsWithFile": {
+    "source": "720278d7391c9b88",
+    "value": "455e24b4cbb9cdaf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.titleMismatch": {
+    "source": "1220fa9e9f3d2215",
+    "value": "6b5080085200eaa7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.episodeOrder.preview.titleMismatchBody": {
+    "source": "5dffca3252d4e006",
+    "value": "9c7fbcd79626c02d",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.preview.unmatchedTitle": {
-    "source": "d814a3d2649c9d6f",
-    "value": "55d4fdcc83727ea8",
+    "source": "46eaad91179a4ea2",
+    "value": "6e781594ae2fb311",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.preview.withFile": {
-    "source": "d598674947082974",
+    "source": "41d7629d701dbba4",
     "value": "7a0e2a2a494c727e",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.providerOrder": {
-    "source": "6eb75772ebf2c1de",
+    "source": "7bdf127dd95676b0",
     "value": "5fe784e5edf26a4f",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -110045,8 +110063,8 @@
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.summaryFiles": {
-    "source": "99c0143768edcf09",
-    "value": "231b9f88d209ef72",
+    "source": "5c9a609e226d72a3",
+    "value": "0f51a587bb964338",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -110057,7 +110075,7 @@
     "model": "claude-opus-5-5"
   },
   "web.item.episodeOrder.title": {
-    "source": "758676cbb85afbe4",
+    "source": "3e51e6799605ea24",
     "value": "ed26d731ff44eb4f",
     "by": "opus",
     "model": "claude-opus-5-5"
