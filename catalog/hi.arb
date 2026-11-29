@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "एडमिन को बताएँ कि क्या गड़बड़ है। इस सर्वर पर दूसरे लोग इसे नहीं देखते।",
   "web.issues.report.error.disabled": "इस सर्वर पर समस्याएँ बंद हैं।",
   "web.issues.report.error.generic": "इस समस्या की रिपोर्ट नहीं की जा सकी। फिर से कोशिश करें।",
+  "web.issues.report.error.later": "अभी और समस्याएँ रिपोर्ट नहीं की जा सकतीं। बाद में फिर से कोशिश करें।",
   "web.issues.report.error.quota": "आपकी बहुत सारी समस्याएँ खुली हैं। कुछ के हल होने के बाद और रिपोर्ट की जा सकेंगी।",
   "web.issues.report.error.unavailable": "यह टाइटल अब आपके लिए उपलब्ध नहीं है।",
   "web.issues.report.noteLabel": "जानकारी (वैकल्पिक)",

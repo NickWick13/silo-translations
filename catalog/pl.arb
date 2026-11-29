@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Daj znać administratorom, co jest nie tak. Inne osoby na tym serwerze tego nie widzą.",
   "web.issues.report.error.disabled": "Zgłoszenia są wyłączone na tym serwerze.",
   "web.issues.report.error.generic": "Nie udało się wysłać zgłoszenia. Spróbuj ponownie.",
+  "web.issues.report.error.later": "Nie możesz teraz zgłosić kolejnych problemów. Spróbuj ponownie później.",
   "web.issues.report.error.quota": "Masz zbyt wiele otwartych zgłoszeń. Możesz zgłosić kolejne, gdy część z nich zostanie rozwiązana.",
   "web.issues.report.error.unavailable": "Ten tytuł nie jest już dla ciebie dostępny.",
   "web.issues.report.noteLabel": "Szczegóły (opcjonalnie)",

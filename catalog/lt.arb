@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Praneškite administratoriams, kas negerai. Kiti šio serverio naudotojai to nemato.",
   "web.issues.report.error.disabled": "Pranešimai apie problemas šiame serveryje išjungti.",
   "web.issues.report.error.generic": "Nepavyko pranešti apie šią problemą. Bandykite dar kartą.",
+  "web.issues.report.error.later": "Šiuo metu negalite pranešti apie daugiau problemų. Bandykite dar kartą vėliau.",
   "web.issues.report.error.quota": "Turite per daug atvirų problemų. Daugiau pranešti galėsite, kai kai kurios bus išspręstos.",
   "web.issues.report.error.unavailable": "Šis kūrinys jums nebepasiekiamas.",
   "web.issues.report.noteLabel": "Išsami informacija (neprivaloma)",

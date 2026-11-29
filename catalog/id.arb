@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Beri tahu admin apa masalahnya. Orang lain di server ini tidak dapat melihatnya.",
   "web.issues.report.error.disabled": "Laporan masalah dinonaktifkan di server ini.",
   "web.issues.report.error.generic": "Tidak dapat melaporkan masalah ini. Coba lagi.",
+  "web.issues.report.error.later": "Anda tidak dapat melaporkan masalah lagi saat ini. Coba lagi nanti.",
   "web.issues.report.error.quota": "Terlalu banyak masalah Anda yang masih terbuka. Anda dapat melaporkan lagi setelah beberapa di antaranya diselesaikan.",
   "web.issues.report.error.unavailable": "Judul ini tidak lagi tersedia untuk Anda.",
   "web.issues.report.noteLabel": "Detail (opsional)",

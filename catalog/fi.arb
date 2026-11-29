@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Kerro järjestelmänvalvojille, mikä on vialla. Muut tämän palvelimen käyttäjät eivät näe sitä.",
   "web.issues.report.error.disabled": "Ongelmailmoitukset ovat pois käytöstä tällä palvelimella.",
   "web.issues.report.error.generic": "Ongelmasta ilmoittaminen epäonnistui. Yritä uudelleen.",
+  "web.issues.report.error.later": "Et voi ilmoittaa enempää ongelmia juuri nyt. Yritä myöhemmin uudelleen.",
   "web.issues.report.error.quota": "Sinulla on liian monta avointa ongelmaa. Voit ilmoittaa lisää, kun osa niistä on ratkaistu.",
   "web.issues.report.error.unavailable": "Tämä kohde ei ole enää käytettävissäsi.",
   "web.issues.report.noteLabel": "Lisätiedot (valinnainen)",

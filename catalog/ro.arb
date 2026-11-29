@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Spuneți-le administratorilor ce nu este în regulă. Celelalte persoane de pe acest server nu o văd.",
   "web.issues.report.error.disabled": "Raportarea problemelor este dezactivată pe acest server.",
   "web.issues.report.error.generic": "Nu s-a putut raporta această problemă. Încercați din nou.",
+  "web.issues.report.error.later": "Momentan nu puteți raporta alte probleme. Încercați din nou mai târziu.",
   "web.issues.report.error.quota": "Aveți prea multe probleme deschise. Veți putea raporta altele după ce unele sunt rezolvate.",
   "web.issues.report.error.unavailable": "Acest titlu nu mai este disponibil pentru dvs.",
   "web.issues.report.noteLabel": "Detalii (opțional)",

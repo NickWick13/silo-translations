@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Teile den Admins mit, was nicht stimmt. Andere Personen auf diesem Server sehen es nicht.",
   "web.issues.report.error.disabled": "Probleme sind auf diesem Server deaktiviert.",
   "web.issues.report.error.generic": "Dieses Problem konnte nicht gemeldet werden. Versuche es erneut.",
+  "web.issues.report.error.later": "Du kannst gerade keine weiteren Probleme melden. Versuche es später erneut.",
   "web.issues.report.error.quota": "Du hast zu viele offene Probleme. Du kannst weitere melden, sobald einige behoben sind.",
   "web.issues.report.error.unavailable": "Dieser Titel ist für dich nicht mehr verfügbar.",
   "web.issues.report.noteLabel": "Details (optional)",

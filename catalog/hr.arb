@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Javite administratorima što nije u redu. Ostali korisnici ovog poslužitelja to ne vide.",
   "web.issues.report.error.disabled": "Prijave problema isključene su na ovom poslužitelju.",
   "web.issues.report.error.generic": "Nije moguće prijaviti ovaj problem. Pokušajte ponovno.",
+  "web.issues.report.error.later": "Trenutačno ne možete prijaviti nove probleme. Pokušajte ponovno kasnije.",
   "web.issues.report.error.quota": "Imate previše otvorenih problema. Moći ćete prijaviti nove kada neki budu riješeni.",
   "web.issues.report.error.unavailable": "Ovaj vam naslov više nije dostupan.",
   "web.issues.report.noteLabel": "Detalji (nije obavezno)",

@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Fai sapere agli admin qual è il problema. Le altre persone su questo server non la vedono.",
   "web.issues.report.error.disabled": "Le segnalazioni sono disattivate su questo server.",
   "web.issues.report.error.generic": "Impossibile inviare la segnalazione. Riprova.",
+  "web.issues.report.error.later": "Al momento non puoi inviare altre segnalazioni. Riprova più tardi.",
   "web.issues.report.error.quota": "Hai troppe segnalazioni aperte. Potrai inviarne altre quando alcune saranno risolte.",
   "web.issues.report.error.unavailable": "Questo titolo non è più disponibile per te.",
   "web.issues.report.noteLabel": "Dettagli (facoltativi)",

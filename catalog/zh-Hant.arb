@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "讓管理員知道哪裡有問題。此伺服器上的其他人看不到。",
   "web.issues.report.error.disabled": "此伺服器已關閉問題回報功能。",
   "web.issues.report.error.generic": "無法回報此問題。請再試一次。",
+  "web.issues.report.error.later": "你目前無法再回報更多問題。請稍後再試。",
   "web.issues.report.error.quota": "你有太多未解決的問題。待部分問題解決後即可再回報。",
   "web.issues.report.error.unavailable": "你已無法存取此作品。",
   "web.issues.report.noteLabel": "詳細資訊（選填）",

@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Berätta för administratörerna vad som är fel. Andra på den här servern ser det inte.",
   "web.issues.report.error.disabled": "Problemrapporter är avstängda på den här servern.",
   "web.issues.report.error.generic": "Det gick inte att rapportera problemet. Försök igen.",
+  "web.issues.report.error.later": "Du kan inte rapportera fler problem just nu. Försök igen senare.",
   "web.issues.report.error.quota": "Du har för många öppna problem. Du kan rapportera fler när några har lösts.",
   "web.issues.report.error.unavailable": "Den här titeln är inte längre tillgänglig för dig.",
   "web.issues.report.noteLabel": "Detaljer (valfritt)",

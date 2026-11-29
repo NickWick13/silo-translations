@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Cuéntales a los administradores qué pasa. Las demás personas de este servidor no lo ven.",
   "web.issues.report.error.disabled": "Los problemas están desactivados en este servidor.",
   "web.issues.report.error.generic": "No se pudo reportar este problema. Vuelve a intentarlo.",
+  "web.issues.report.error.later": "No puedes reportar más problemas ahora. Vuelve a intentarlo más tarde.",
   "web.issues.report.error.quota": "Tienes demasiados problemas abiertos. Podrás reportar más cuando se resuelvan algunos.",
   "web.issues.report.error.unavailable": "Este título ya no está disponible para ti.",
   "web.issues.report.noteLabel": "Detalles (opcional)",
