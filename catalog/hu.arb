@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Jelezze a rendszergazdáknak, mi a probléma. Ezen a szerveren mások nem látják.",
   "web.issues.report.error.disabled": "A problémabejelentés ki van kapcsolva ezen a szerveren.",
   "web.issues.report.error.generic": "Nem sikerült bejelenteni ezt a problémát. Próbálja újra.",
+  "web.issues.report.error.later": "Jelenleg nem jelenthet be több problémát. Próbálja újra később.",
   "web.issues.report.error.quota": "Túl sok nyitott problémája van. Továbbiakat akkor jelenthet be, ha néhányat megoldottak.",
   "web.issues.report.error.unavailable": "Ez az elem már nem érhető el az Ön számára.",
   "web.issues.report.noteLabel": "Részletek (nem kötelező)",

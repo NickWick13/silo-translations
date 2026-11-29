@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "แจ้งผู้ดูแลระบบว่าเกิดปัญหาอะไร ผู้ใช้อื่นบนเซิร์ฟเวอร์นี้จะไม่เห็นปัญหานี้",
   "web.issues.report.error.disabled": "ปิดการรายงานปัญหาบนเซิร์ฟเวอร์นี้อยู่",
   "web.issues.report.error.generic": "รายงานปัญหานี้ไม่ได้ โปรดลองอีกครั้ง",
+  "web.issues.report.error.later": "คุณรายงานปัญหาเพิ่มในขณะนี้ไม่ได้ โปรดลองอีกครั้งในภายหลัง",
   "web.issues.report.error.quota": "คุณมีปัญหาที่เปิดอยู่มากเกินไป คุณรายงานเพิ่มได้เมื่อมีการแก้ไขปัญหาบางรายการแล้ว",
   "web.issues.report.error.unavailable": "เรื่องนี้ไม่พร้อมให้คุณใช้งานแล้ว",
   "web.issues.report.noteLabel": "รายละเอียด (ไม่บังคับ)",

@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Fortæl administratorerne, hvad der er galt. Andre på denne server kan ikke se det.",
   "web.issues.report.error.disabled": "Problemrapporter er slået fra på denne server.",
   "web.issues.report.error.generic": "Kunne ikke rapportere dette problem. Prøv igen.",
+  "web.issues.report.error.later": "Du kan ikke rapportere flere problemer lige nu. Prøv igen senere.",
   "web.issues.report.error.quota": "Du har for mange åbne problemer. Du kan rapportere flere, når nogle af dem er løst.",
   "web.issues.report.error.unavailable": "Denne titel er ikke længere tilgængelig for dig.",
   "web.issues.report.noteLabel": "Detaljer (valgfrit)",

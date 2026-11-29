@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Dajte správcom vedieť, čo je zle. Ostatní ľudia na tomto serveri to nevidia.",
   "web.issues.report.error.disabled": "Hlásenie problémov je na tomto serveri vypnuté.",
   "web.issues.report.error.generic": "Nepodarilo sa nahlásiť tento problém. Skúste to znova.",
+  "web.issues.report.error.later": "Momentálne nemôžete nahlásiť ďalšie problémy. Skúste to znova neskôr.",
   "web.issues.report.error.quota": "Máte príliš veľa otvorených problémov. Ďalšie budete môcť nahlásiť, keď sa niektoré vyriešia.",
   "web.issues.report.error.unavailable": "Tento titul už pre vás nie je dostupný.",
   "web.issues.report.noteLabel": "Podrobnosti (voliteľné)",

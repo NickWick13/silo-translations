@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Beritahu pentadbir apa yang tidak kena. Pengguna lain di pelayan ini tidak dapat melihatnya.",
   "web.issues.report.error.disabled": "Isu dimatikan di pelayan ini.",
   "web.issues.report.error.generic": "Tidak dapat melaporkan isu ini. Sila cuba lagi.",
+  "web.issues.report.error.later": "Anda tidak boleh melaporkan lebih banyak isu buat masa ini. Sila cuba lagi kemudian.",
   "web.issues.report.error.quota": "Anda mempunyai terlalu banyak isu terbuka. Anda boleh melaporkan lagi setelah sebahagiannya diselesaikan.",
   "web.issues.report.error.unavailable": "Tajuk ini tidak lagi tersedia untuk anda.",
   "web.issues.report.noteLabel": "Butiran (pilihan)",

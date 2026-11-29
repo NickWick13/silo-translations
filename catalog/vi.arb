@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Cho quản trị viên biết có vấn đề gì. Người khác trên máy chủ này không thấy nội dung này.",
   "web.issues.report.error.disabled": "Máy chủ này đã tắt tính năng báo cáo sự cố.",
   "web.issues.report.error.generic": "Không thể báo cáo sự cố này. Vui lòng thử lại.",
+  "web.issues.report.error.later": "Hiện bạn không thể báo cáo thêm sự cố. Vui lòng thử lại sau.",
   "web.issues.report.error.quota": "Bạn có quá nhiều sự cố đang mở. Bạn có thể báo cáo thêm khi một số sự cố được giải quyết.",
   "web.issues.report.error.unavailable": "Nội dung này không còn khả dụng với bạn.",
   "web.issues.report.noteLabel": "Chi tiết (không bắt buộc)",

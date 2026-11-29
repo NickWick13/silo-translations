@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Yöneticilere sorunun ne olduğunu bildirin. Bu sunucudaki diğer kişiler bunu görmez.",
   "web.issues.report.error.disabled": "Bu sunucuda sorun bildirimi kapalı.",
   "web.issues.report.error.generic": "Bu sorun bildirilemedi. Tekrar deneyin.",
+  "web.issues.report.error.later": "Şu anda daha fazla sorun bildiremezsiniz. Daha sonra tekrar deneyin.",
   "web.issues.report.error.quota": "Çok fazla açık sorununuz var. Bazıları çözüldüğünde daha fazla bildirebilirsiniz.",
   "web.issues.report.error.unavailable": "Bu içerik artık kullanımınıza açık değil.",
   "web.issues.report.noteLabel": "Ayrıntılar (isteğe bağlı)",

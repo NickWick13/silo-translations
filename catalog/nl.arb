@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Laat de beheerders weten wat er mis is. Andere mensen op deze server zien het niet.",
   "web.issues.report.error.disabled": "Probleemmeldingen staan uit op deze server.",
   "web.issues.report.error.generic": "Kan dit probleem niet melden. Probeer het opnieuw.",
+  "web.issues.report.error.later": "Je kunt nu geen problemen meer melden. Probeer het later opnieuw.",
   "web.issues.report.error.quota": "Je hebt te veel openstaande problemen. Je kunt meer melden zodra er een paar zijn opgelost.",
   "web.issues.report.error.unavailable": "Deze titel is niet meer voor je beschikbaar.",
   "web.issues.report.noteLabel": "Details (optioneel)",

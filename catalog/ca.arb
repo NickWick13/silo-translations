@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Explica als administradors quin és el problema. Les altres persones d’aquest servidor no ho veuen.",
   "web.issues.report.error.disabled": "Les incidències estan desactivades en aquest servidor.",
   "web.issues.report.error.generic": "No s’ha pogut notificar aquesta incidència. Torna-ho a provar.",
+  "web.issues.report.error.later": "Ara mateix no pots notificar més incidències. Torna-ho a provar més tard.",
   "web.issues.report.error.quota": "Tens massa incidències obertes. En podràs notificar més quan se’n resolguin algunes.",
   "web.issues.report.error.unavailable": "Aquest títol ja no està disponible per a tu.",
   "web.issues.report.noteLabel": "Detalls (opcional)",

@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Andke administraatoritele teada, mis on valesti. Teised selle serveri kasutajad seda ei näe.",
   "web.issues.report.error.disabled": "Probleemidest teatamine on selles serveris välja lülitatud.",
   "web.issues.report.error.generic": "Sellest probleemist ei õnnestunud teatada. Proovige uuesti.",
+  "web.issues.report.error.later": "Praegu ei saa te rohkem probleemidest teatada. Proovige hiljem uuesti.",
   "web.issues.report.error.quota": "Teil on liiga palju avatud probleeme. Saate uutest teatada, kui mõni neist on lahendatud.",
   "web.issues.report.error.unavailable": "See pealkiri pole teile enam saadaval.",
   "web.issues.report.noteLabel": "Üksikasjad (valikuline)",

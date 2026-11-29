@@ -18372,6 +18372,7 @@
   "web.issues.report.description": "Indiquez aux administrateurs ce qui ne va pas. Les autres personnes sur ce serveur ne le voient pas.",
   "web.issues.report.error.disabled": "Les signalements sont désactivés sur ce serveur.",
   "web.issues.report.error.generic": "Impossible de signaler ce problème. Réessayez.",
+  "web.issues.report.error.later": "Vous ne pouvez pas signaler d’autres problèmes pour le moment. Réessayez plus tard.",
   "web.issues.report.error.quota": "Vous avez trop de signalements ouverts. Vous pourrez en faire d’autres une fois certains résolus.",
   "web.issues.report.error.unavailable": "Ce titre ne vous est plus disponible.",
   "web.issues.report.noteLabel": "Détails (facultatif)",
