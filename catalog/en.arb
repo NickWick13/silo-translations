@@ -152500,6 +152500,21 @@
       "web"
     ]
   },
+  "web.item.arrangeSeasons.fromCode": "from <mono>{provider} {episode}</mono>",
+  "@web.item.arrangeSeasons.fromCode": {
+    "description": "Web, episode order dialog and season arranger: after an episode's new code (S01E13), the code the provider gives it. {provider} is TVDB or TMDB; {episode} is a code such as S02E01. The mono tag shows its text in a monospace font.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.arrangeSeasons.fromProvider": "From {provider} season {number}",
   "@web.item.arrangeSeasons.fromProvider": {
     "description": "Web, season arranger: marks a title or description taken from the provider's season. {provider} is TVDB or TMDB; {number} is that provider's season number.",
@@ -152518,6 +152533,21 @@
   "web.item.arrangeSeasons.keepEditing": "Keep editing",
   "@web.item.arrangeSeasons.keepEditing": {
     "description": "Web, season arranger: button that returns to the arranger.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.arrangeSeasons.metaNoteNoProvider": "{provider} has no details for season {number}. A title, description or poster you add here stays with this season wherever it moves.",
+  "@web.item.arrangeSeasons.metaNoteNoProvider": {
+    "description": "Web, season arranger: note under the details of a season the provider has no season for, such as a season the admin added. {provider} is TVDB or TMDB; {number} is the season's number.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -152741,6 +152771,13 @@
   "web.item.arrangeSeasons.startOverBody": "Your changes are lost, and the seasons start again from the order.",
   "@web.item.arrangeSeasons.startOverBody": {
     "description": "Body of the confirmation shown before starting the season arranger over, or switching it to another order, discards unsaved changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.arrangeSeasons.titleDefault": "Default",
+  "@web.item.arrangeSeasons.titleDefault": {
+    "description": "Web, season arranger: marks a season title that is the default name, such as Season 4, because neither the admin nor the provider gave it one.",
     "x-platforms": [
       "web"
     ]
@@ -153289,6 +153326,24 @@
       "web"
     ]
   },
+  "web.item.editMetadata.resetReorderedSeries": "This series uses its own episode order, so {reset} works only on the whole series. To change the order, open the series and choose {manage} → {episode_order}.",
+  "@web.item.editMetadata.resetReorderedSeries": {
+    "description": "Web, Edit Metadata dialog of a season or episode: why Reset to Provider is unavailable. {reset} is the Reset to Provider button's label; {manage} and {episode_order} are the series page menu labels Manage and Episode Order.",
+    "placeholders": {
+      "reset": {
+        "type": "String"
+      },
+      "manage": {
+        "type": "String"
+      },
+      "episode_order": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.editMetadata.resetToProvider": "Reset to Provider",
   "@web.item.editMetadata.resetToProvider": {
     "description": "Web: button in the Edit Metadata footer, and title of its confirmation dialog, that unlocks all fields and refreshes from metadata providers.",
@@ -153480,7 +153535,7 @@
   },
   "web.item.episodeOrder.airedOrder": "aired order",
   "@web.item.episodeOrder.airedOrder": {
-    "description": "Web, series page: the episode order summary for TVDB's default order, after the provider name (TVDB aired order).",
+    "description": "Web, episode order dialog, season arranger and series page: a provider's default order, after the provider name (TVDB aired order, TMDB aired order).",
     "x-platforms": [
       "web"
     ]
@@ -153535,16 +153590,9 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.basedOn": "Base order",
-  "@web.item.episodeOrder.basedOn": {
-    "description": "Web, episode order dialog: caption of the order picker in the Custom layout, where the order is what the arranged seasons start from.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.item.episodeOrder.change": "Change",
   "@web.item.episodeOrder.change": {
-    "description": "Web, series page: link next to the episode order summary that opens the Episode order dialog.",
+    "description": "Web: on the series page, the link next to the episode order summary that opens the Episode order dialog; in that dialog, the end of the File naming line that shows the File naming picker.",
     "x-platforms": [
       "web"
     ]
@@ -153556,9 +153604,14 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.defaultOrder": "default order",
-  "@web.item.episodeOrder.defaultOrder": {
-    "description": "Web, series page: the episode order summary for a provider's default order, after the provider name (TMDB default order).",
+  "web.item.episodeOrder.conflictInlineNow": "Someone else changed this series' episode order since you opened it. It's now {order}. Review your choice, then apply again to replace it.",
+  "@web.item.episodeOrder.conflictInlineNow": {
+    "description": "Web, Episode order dialog: warning shown when applying failed because another admin saved the order in the meantime. {order} is the order saved now, for example TVDB “DVD Order” · one season. The dialog keeps the admin's choice.",
+    "placeholders": {
+      "order": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -153579,7 +153632,7 @@
   },
   "web.item.episodeOrder.files.compact": "File naming: {naming}",
   "@web.item.episodeOrder.files.compact": {
-    "description": "Web, Episode order dialog: a link in place of the File naming picker when every file fits; selecting it shows the picker. {naming} names the order the files follow, for example TVDB aired order.",
+    "description": "Web, Episode order dialog: a button in place of the File naming picker, followed by Change; selecting it shows the picker. {naming} names the order the files follow, for example TVDB aired order.",
     "placeholders": {
       "naming": {
         "type": "String"
@@ -153625,13 +153678,6 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.files.order": "Same as the episode order",
-  "@web.item.episodeOrder.files.order": {
-    "description": "Web, Episode order dialog: File naming option for files named in the order chosen above itself (for example S02E05 is season 2, episode 5 of that DVD order), rather than in a provider's default order.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.item.episodeOrder.files.titlesMatch": "{matches} of {titled} file titles match",
   "@web.item.episodeOrder.files.titlesMatch": {
     "description": "Web, Episode order dialog: under the chosen order, how many of the files whose names carry an episode title name the episode they land on, for example 58 of 60 file titles match.",
@@ -153643,20 +153689,6 @@
         "type": "int"
       }
     },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.item.episodeOrder.files.tmdb": "TMDB seasons",
-  "@web.item.episodeOrder.files.tmdb": {
-    "description": "Web, Episode order dialog: file naming option, TMDB's default seasons.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.item.episodeOrder.files.tvdb": "TVDB aired order",
-  "@web.item.episodeOrder.files.tvdb": {
-    "description": "Web, Episode order dialog: file naming option, TVDB's default (aired) order.",
     "x-platforms": [
       "web"
     ]
@@ -153793,6 +153825,13 @@
       "web"
     ]
   },
+  "web.item.episodeOrder.order.defaultName": "Aired order",
+  "@web.item.episodeOrder.order.defaultName": {
+    "description": "Web, Episode order dialog: name of a provider's default order in the list of its orders. The picker names the same order TVDB aired order or TMDB aired order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.episodeOrder.order.episodes": "{count, plural, one {# episode} other {# episodes}}",
   "@web.item.episodeOrder.order.episodes": {
     "description": "Web, Episode order dialog: episode count of an episode order in the Order picker.",
@@ -153909,7 +153948,7 @@
   },
   "web.item.episodeOrder.preview.readAs": "Read files as {order}",
   "@web.item.episodeOrder.preview.readAs": {
-    "description": "Web, Episode order dialog: button that switches File naming to the order that places more files. {order} is TVDB aired order or TMDB seasons.",
+    "description": "Web, Episode order dialog: button that switches File naming to the order whose numbers or titles fit the files better. {order} names that order, for example TVDB aired order or TVDB “DVD Order”.",
     "placeholders": {
       "order": {
         "type": "String"
@@ -153926,9 +153965,24 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.specialsCount": "{count, plural, one {# special} other {# specials}}",
-  "@web.item.episodeOrder.preview.specialsCount": {
-    "description": "Web, Episode order dialog: count of the show's special episodes (season 0), beside the season and episode counts.",
+  "web.item.episodeOrder.preview.specialsWithFile": "{linked} of {count, plural, one {# special has a file} other {# specials have a file}}",
+  "@web.item.episodeOrder.preview.specialsWithFile": {
+    "description": "Web, Episode order dialog: how many of the specials (season 0) link to a file, for example 0 of 8 specials have a file.",
+    "placeholders": {
+      "linked": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.preview.titleMismatch": "{count, plural, one {# file would play under a different episode's title} other {# files would play under a different episode's title}}",
+  "@web.item.episodeOrder.preview.titleMismatch": {
+    "description": "Web, Episode order dialog: warning title when the chosen order places files on episodes whose titles differ from the titles in the file names.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -153938,9 +153992,16 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.unmatchedTitle": "{count, plural, one {# file doesn't fit this order and won't be linked} other {# files don't fit this order and won't be linked}}",
+  "web.item.episodeOrder.preview.titleMismatchBody": "Their numbers fit this order, but the titles in their names belong to other episodes. They are probably named in another order.",
+  "@web.item.episodeOrder.preview.titleMismatchBody": {
+    "description": "Web, Episode order dialog: explanation under the warning that files would play under a different episode's title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.episodeOrder.preview.unmatchedTitle": "{count, plural, one {# file doesn't fit this order and won't be placed} other {# files don't fit this order and won't be placed}}",
   "@web.item.episodeOrder.preview.unmatchedTitle": {
-    "description": "Web, Episode order dialog: warning title when files name episodes the chosen order does not have; those files link to no episode.",
+    "description": "Web, Episode order dialog: warning title when files name episodes the chosen order does not have; those files are placed on no episode.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -153967,7 +154028,7 @@
   },
   "web.item.episodeOrder.providerOrder": "{provider} {order}",
   "@web.item.episodeOrder.providerOrder": {
-    "description": "Web, episode order summary and season arranger: a provider's default order, for example TVDB aired order. {provider} is TVDB or TMDB; {order} is aired order or default order.",
+    "description": "Web, episode order dialog, season arranger and series page: a provider's default order, for example TVDB aired order. {provider} is TVDB or TMDB; {order} is aired order.",
     "placeholders": {
       "provider": {
         "type": "String"
@@ -154101,7 +154162,7 @@
   },
   "web.item.episodeOrder.summaryFiles": "{order} · files named in {files}",
   "@web.item.episodeOrder.summaryFiles": {
-    "description": "Web, series page: the episode order summary when the files are named in another provider's order. {order} names the order; {files} is TVDB aired order or TMDB seasons.",
+    "description": "Web, series page: the episode order summary when the files are named in another provider's order. {order} names the order; {files} names the order the files follow, for example TMDB aired order.",
     "placeholders": {
       "order": {
         "type": "String"
@@ -154128,7 +154189,7 @@
   },
   "web.item.episodeOrder.title": "Episode order",
   "@web.item.episodeOrder.title": {
-    "description": "Web, series page: title of the Arrange series dialog, which picks the episode order and season layout and arranges seasons.",
+    "description": "Web, series page: title of the Episode order dialog, which picks the episode order and season layout and arranges seasons. Also the caption over the dialog's order picker.",
     "x-platforms": [
       "web"
     ]

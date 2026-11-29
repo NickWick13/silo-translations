@@ -109614,12 +109614,6 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.item.episodeOrder.basedOn": {
-    "source": "ba33a45a2c20c1f0",
-    "value": "29eb7e4efcc5d5aa",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.item.episodeOrder.change": {
     "source": "f312763a6515fabf",
     "value": "b322167924121f7b",
@@ -109629,12 +109623,6 @@
   "web.item.episodeOrder.conflictInline": {
     "source": "f01dc63ccfe97aed",
     "value": "b62535a3602542fe",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.item.episodeOrder.defaultOrder": {
-    "source": "5f0dbb7c784d1e9f",
-    "value": "44f25d8bd6303ca6",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -109680,27 +109668,9 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
-  "web.item.episodeOrder.files.order": {
-    "source": "1414f93165ff0668",
-    "value": "8f9d8c129c073acb",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.item.episodeOrder.files.titlesMatch": {
     "source": "dbcd7afdf7cedff1",
     "value": "979268344ee94d5f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.item.episodeOrder.files.tmdb": {
-    "source": "122650f7d44b81b5",
-    "value": "ff82c96be89ed119",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.item.episodeOrder.files.tvdb": {
-    "source": "352be0de816c79a1",
-    "value": "30c8f0738f8d9c75",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -109893,12 +109863,6 @@
   "web.item.episodeOrder.preview.showFiles": {
     "source": "2ad72c818587540c",
     "value": "75dc4aaad59d2ef1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.item.episodeOrder.preview.specialsCount": {
-    "source": "3e3009246a7b5bc2",
-    "value": "8511d10599221cdf",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
