@@ -154165,6 +154165,13 @@
       "web"
     ]
   },
+  "web.issues.report.error.later": "You can't report more issues right now. Try again later.",
+  "@web.issues.report.error.later": {
+    "description": "Report an issue dialog: error when the account made many issue reports and updates in the last day, or sent too many requests; it clears with time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.issues.report.error.quota": "You have too many open issues. You can report more once some are resolved.",
   "@web.issues.report.error.quota": {
     "description": "Report an issue dialog: error when the account has reached its limit of open issues.",
