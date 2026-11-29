@@ -110052,8 +110052,8 @@
     "model": "claude-opus-5-5"
   },
   "web.issues.detail.withdrawHint": {
-    "source": "188ad53584431fe5",
-    "value": "2e086b6732ba3d95",
+    "source": "dd08a187a4fd0c75",
+    "value": "b3aacd5b1ff5691c",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -110214,8 +110214,8 @@
     "model": "claude-opus-5-5"
   },
   "web.issues.report.description": {
-    "source": "22790b703badd37a",
-    "value": "b736aec1460347b1",
+    "source": "8a301a4605799ca9",
+    "value": "0fcdff3bc65bfa0a",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
