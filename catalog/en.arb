@@ -154167,7 +154167,7 @@
   },
   "web.issues.report.error.later": "You can't report more issues right now. Try again later.",
   "@web.issues.report.error.later": {
-    "description": "Report an issue dialog: error when the account made many issue reports and updates in the last day, or sent too many requests; it clears with time.",
+    "description": "Report an issue dialog: error when the account made many issue reports and updates in the last day, or sent too many requests. It clears with time, which can take hours for the daily limit, so say \"later\", not \"in a moment\".",
     "x-platforms": [
       "web"
     ]
