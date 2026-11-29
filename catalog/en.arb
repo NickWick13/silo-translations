@@ -153905,7 +153905,7 @@
       "web"
     ]
   },
-  "web.issues.detail.withdrawHint": "Deletes the issue and your comments, as if you never reported it.",
+  "web.issues.detail.withdrawHint": "Removes your report and your comments from this server.",
   "@web.issues.detail.withdrawHint": {
     "description": "Issue page: hint under the Withdraw issue button, telling it apart from It's fixed for me.",
     "x-platforms": [
@@ -154144,7 +154144,7 @@
       "web"
     ]
   },
-  "web.issues.report.description": "Let the admins know what's wrong. Only you and the admins see it.",
+  "web.issues.report.description": "Let the admins know what's wrong. Other people on this server don't see it.",
   "@web.issues.report.description": {
     "description": "Report an issue dialog: line under the title explaining who reads the issue.",
     "x-platforms": [
