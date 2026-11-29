@@ -154151,6 +154151,13 @@
       "web"
     ]
   },
+  "web.issues.report.descriptionTracker": "Let the admins know what's wrong. Other people on this server don't see it. It's also sent, with your name, to the issue tracker the admins use.",
+  "@web.issues.report.descriptionTracker": {
+    "description": "Report an issue dialog: line under the title explaining who reads the issue, shown instead of web.issues.report.description when the server sends new issues to an outside issue tracker (such as a project board) along with the reporter's profile name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.issues.report.error.disabled": "Issues are turned off on this server.",
   "@web.issues.report.error.disabled": {
     "description": "Report an issue dialog: error when the administrator turned issues off.",
