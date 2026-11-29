@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Titul, který už nemůžete otevřít",
   "web.issues.report.categoryLabel": "Co je špatně?",
   "web.issues.report.description": "Dejte správcům vědět, co je špatně. Ostatní uživatelé na tomto serveru hlášení nevidí.",
+  "web.issues.report.descriptionTracker": "Dejte správcům vědět, co je špatně. Ostatní uživatelé na tomto serveru hlášení nevidí. Hlášení se spolu s vaším jménem odešle také do systému pro sledování problémů, který správci používají.",
   "web.issues.report.error.disabled": "Hlášení problémů je na tomto serveru vypnuto.",
   "web.issues.report.error.generic": "Problém se nepodařilo nahlásit. Zkuste to znovu.",
   "web.issues.report.error.later": "Teď nemůžete nahlásit další problémy. Zkuste to znovu později.",

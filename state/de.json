@@ -110194,6 +110194,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.issues.report.descriptionTracker": {
+    "source": "900d18cf3e5be2c4",
+    "value": "c15284441955bca5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.issues.report.error.disabled": {
     "source": "d36310b00da86d9d",
     "value": "2c270b15c6735fb4",

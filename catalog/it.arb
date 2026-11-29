@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Un titolo che non puoi più aprire",
   "web.issues.report.categoryLabel": "Qual è il problema?",
   "web.issues.report.description": "Fai sapere agli admin qual è il problema. Le altre persone su questo server non la vedono.",
+  "web.issues.report.descriptionTracker": "Fai sapere agli admin qual è il problema. Le altre persone su questo server non la vedono. Viene anche inviata, con il tuo nome, al sistema di tracciamento delle segnalazioni usato dagli admin.",
   "web.issues.report.error.disabled": "Le segnalazioni sono disattivate su questo server.",
   "web.issues.report.error.generic": "Impossibile inviare la segnalazione. Riprova.",
   "web.issues.report.error.later": "Al momento non puoi inviare altre segnalazioni. Riprova più tardi.",

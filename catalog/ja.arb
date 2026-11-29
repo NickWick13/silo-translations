@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "開けなくなったタイトル",
   "web.issues.report.categoryLabel": "どのような問題ですか？",
   "web.issues.report.description": "問題の内容を管理者に伝えます。このサーバーの他のユーザーには表示されません。",
+  "web.issues.report.descriptionTracker": "問題の内容を管理者に伝えます。このサーバーの他のユーザーには表示されません。また、管理者が使用している問題管理ツールにも名前付きで送信されます。",
   "web.issues.report.error.disabled": "このサーバーでは問題報告がオフになっています。",
   "web.issues.report.error.generic": "問題を報告できませんでした。もう一度お試しください。",
   "web.issues.report.error.later": "現在、これ以上問題を報告できません。時間をおいてからもう一度お試しください。",

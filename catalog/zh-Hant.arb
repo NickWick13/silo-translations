@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "你已無法開啟的作品",
   "web.issues.report.categoryLabel": "哪裡有問題？",
   "web.issues.report.description": "讓管理員知道哪裡有問題。此伺服器上的其他人看不到。",
+  "web.issues.report.descriptionTracker": "讓管理員知道哪裡有問題。此伺服器上的其他人看不到。此問題也會連同你的名稱，一併傳送至管理員使用的問題追蹤系統。",
   "web.issues.report.error.disabled": "此伺服器已關閉問題回報功能。",
   "web.issues.report.error.generic": "無法回報此問題。請再試一次。",
   "web.issues.report.error.later": "你目前無法再回報更多問題。請稍後再試。",

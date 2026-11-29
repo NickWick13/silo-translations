@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Naslov, ki ga ne morete več odpreti",
   "web.issues.report.categoryLabel": "Kaj je narobe?",
   "web.issues.report.description": "Sporočite skrbnikom, kaj je narobe. Drugi uporabniki na tem strežniku je ne vidijo.",
+  "web.issues.report.descriptionTracker": "Sporočite skrbnikom, kaj je narobe. Drugi uporabniki na tem strežniku je ne vidijo. Skupaj z vašim imenom se pošlje tudi v sistem za sledenje težavam, ki ga uporabljajo skrbniki.",
   "web.issues.report.error.disabled": "Prijavljanje težav je na tem strežniku izklopljeno.",
   "web.issues.report.error.generic": "Te težave ni bilo mogoče prijaviti. Poskusite znova.",
   "web.issues.report.error.later": "Trenutno ne morete prijaviti več težav. Poskusite znova pozneje.",

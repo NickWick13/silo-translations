@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Tytuł, do którego nie masz już dostępu",
   "web.issues.report.categoryLabel": "Co jest nie tak?",
   "web.issues.report.description": "Daj znać administratorom, co jest nie tak. Inne osoby na tym serwerze tego nie widzą.",
+  "web.issues.report.descriptionTracker": "Daj znać administratorom, co jest nie tak. Inne osoby na tym serwerze tego nie widzą. Zgłoszenie trafia też, razem z twoją nazwą, do systemu zgłoszeń używanego przez administratorów.",
   "web.issues.report.error.disabled": "Zgłoszenia są wyłączone na tym serwerze.",
   "web.issues.report.error.generic": "Nie udało się wysłać zgłoszenia. Spróbuj ponownie.",
   "web.issues.report.error.later": "Nie możesz teraz zgłosić kolejnych problemów. Spróbuj ponownie później.",

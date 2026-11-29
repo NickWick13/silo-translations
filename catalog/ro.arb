@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Un titlu pe care nu îl mai puteți deschide",
   "web.issues.report.categoryLabel": "Care este problema?",
   "web.issues.report.description": "Spuneți-le administratorilor ce nu este în regulă. Celelalte persoane de pe acest server nu o văd.",
+  "web.issues.report.descriptionTracker": "Spuneți-le administratorilor ce nu este în regulă. Celelalte persoane de pe acest server nu o văd. Problema este trimisă, împreună cu numele dvs., și în sistemul de urmărire a problemelor pe care îl folosesc administratorii.",
   "web.issues.report.error.disabled": "Raportarea problemelor este dezactivată pe acest server.",
   "web.issues.report.error.generic": "Nu s-a putut raporta această problemă. Încercați din nou.",
   "web.issues.report.error.later": "Momentan nu puteți raporta alte probleme. Încercați din nou mai târziu.",

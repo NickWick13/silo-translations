@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Már nem megnyitható elem",
   "web.issues.report.categoryLabel": "Mi a probléma?",
   "web.issues.report.description": "Jelezze a rendszergazdáknak, mi a probléma. Ezen a szerveren mások nem látják.",
+  "web.issues.report.descriptionTracker": "Jelezze a rendszergazdáknak, mi a probléma. Ezen a szerveren mások nem látják. A bejelentést az Ön nevével együtt a rendszergazdák által használt hibakövető rendszerbe is elküldjük.",
   "web.issues.report.error.disabled": "A problémabejelentés ki van kapcsolva ezen a szerveren.",
   "web.issues.report.error.generic": "Nem sikerült bejelenteni ezt a problémát. Próbálja újra.",
   "web.issues.report.error.later": "Jelenleg nem jelenthet be több problémát. Próbálja újra később.",
