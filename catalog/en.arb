@@ -71864,6 +71864,13 @@
       "web"
     ]
   },
+  "web.admin.common.title.header.issues": "Issues",
+  "@web.admin.common.title.header.issues": {
+    "description": "Web admin, page name in the phone header bar of the Issues queue page; the tab title is “Admin Issues”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.title.header.libraries": "Libraries",
   "@web.admin.common.title.header.libraries": {
     "description": "Web admin, page name in the phone header bar of the Libraries page; the tab title is “Admin Libraries”.",
@@ -72091,6 +72098,13 @@
   "web.admin.common.title.tab.insights": "Admin Insights",
   "@web.admin.common.title.tab.insights": {
     "description": "Web admin, browser tab title (the server name follows it) of the Insights page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.title.tab.issues": "Admin Issues",
+  "@web.admin.common.title.tab.issues": {
+    "description": "Web admin, browser tab title (the server name follows it) of the Issues queue page.",
     "x-platforms": [
       "web"
     ]
@@ -88477,6 +88491,1222 @@
         "type": "String"
       }
     }
+  },
+  "web.admin.issues.activity.reporter": "Reporter",
+  "@web.admin.issues.activity.reporter": {
+    "description": "Web admin, issue detail panel (opened from the queue), timeline: stands in for a reporter whose name isn't known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.activity.tracker": "Issue tracker",
+  "@web.admin.issues.activity.tracker": {
+    "description": "Web admin, issue detail panel (opened from the queue), timeline: author of an entry that came from the issue tracker the server sends issues to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.audience.admins": "Admins only",
+  "@web.admin.issues.audience.admins": {
+    "description": "Web admin, issue detail panel (opened from the queue), timeline: badge on an entry only administrators see.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.audience.everyone": "All reporters",
+  "@web.admin.issues.audience.everyone": {
+    "description": "Web admin, issue detail panel (opened from the queue), timeline: badge on an entry every reporter of the issue sees.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.audience.oneReporter": "Only {name}",
+  "@web.admin.issues.audience.oneReporter": {
+    "description": "Web admin, issue detail panel (opened from the queue), timeline: badge on an entry only one reporter (and admins) sees. {name}: that reporter's profile name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.errors.reloadFirst": "Reload this page before making changes.",
+  "@web.admin.issues.errors.reloadFirst": {
+    "description": "Web admin, issues: error when a change can't be sent because the page has no current copy of the record to guard it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.nav.openBadge": "{count, plural, one {, {count_text} open issue} other {, {count_text} open issues}}",
+  "@web.admin.issues.nav.openBadge": {
+    "description": "Web admin, admin sidebar: screen-reader text after the Issues queue item, read after the visible count badge. Starts with a comma because it follows the item's name. {count}: number of open issues (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.observations.decodeEngine": "Decoder",
+  "@web.admin.issues.observations.decodeEngine": {
+    "description": "Web admin, issue detail panel (opened from the queue), what the app saw: label of which decoder played the stream.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.observations.droppedFrames": "Dropped frames",
+  "@web.admin.issues.observations.droppedFrames": {
+    "description": "Web admin, issue detail panel (opened from the queue), what the app saw: label of the number of video frames the browser dropped.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.observations.ms": "{ms} ms",
+  "@web.admin.issues.observations.ms": {
+    "description": "Web admin, issue detail panel (opened from the queue), what the app saw: a duration in milliseconds. {ms}: milliseconds (may be negative).",
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.observations.subtitleDelay": "Subtitle delay",
+  "@web.admin.issues.observations.subtitleDelay": {
+    "description": "Web admin, issue detail panel (opened from the queue), what the app saw: label of the subtitle delay the viewer set.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.page.settingsLink": "Settings",
+  "@web.admin.issues.page.settingsLink": {
+    "description": "Web admin, Issues queue: button that opens the Issues settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.page.subtitle": "Issues reported with titles in your library. Reporters see your replies and status changes, never each other's reports.",
+  "@web.admin.issues.page.subtitle": {
+    "description": "Web admin, Issues queue: line under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.page.title": "Issues",
+  "@web.admin.issues.page.title": {
+    "description": "Web admin, Issues queue: page heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.adaptation": "Adaptation reasons",
+  "@web.admin.issues.playback.adaptation": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the reasons the server changed the stream.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.audioDecision": "Audio",
+  "@web.admin.issues.playback.audioDecision": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of what was done with the audio (copy or convert).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.audioTrack": "Audio track",
+  "@web.admin.issues.playback.audioTrack": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the audio track number.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.client": "App",
+  "@web.admin.issues.playback.client": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the app name and version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.container": "Container",
+  "@web.admin.issues.playback.container": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the output container.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.endReason": "End reason",
+  "@web.admin.issues.playback.endReason": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of why the session ended.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.hardwareAccel": "Hardware acceleration",
+  "@web.admin.issues.playback.hardwareAccel": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the hardware acceleration used.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.kbps": "{kbps} kbps",
+  "@web.admin.issues.playback.kbps": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: a bitrate. {kbps}: kilobits per second.",
+    "placeholders": {
+      "kbps": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.planId": "Plan",
+  "@web.admin.issues.playback.planId": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the playback plan's id.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.platform": "Platform",
+  "@web.admin.issues.playback.platform": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the device platform.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.playMethod": "Play method",
+  "@web.admin.issues.playback.playMethod": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of how it played (direct, remux or transcode).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.protocol": "Protocol",
+  "@web.admin.issues.playback.protocol": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the streaming protocol.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.session": "Session",
+  "@web.admin.issues.playback.session": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the playback session's id.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.targetAudio": "Audio codec sent",
+  "@web.admin.issues.playback.targetAudio": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the audio codec sent to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.targetBitrate": "Bitrate sent",
+  "@web.admin.issues.playback.targetBitrate": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the bitrate sent to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.targetResolution": "Resolution sent",
+  "@web.admin.issues.playback.targetResolution": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the resolution sent to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.targetVideo": "Video codec sent",
+  "@web.admin.issues.playback.targetVideo": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the video codec sent to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.toneMap": "Tone mapping",
+  "@web.admin.issues.playback.toneMap": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of the HDR tone-mapping mode.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.playback.videoDecision": "Video",
+  "@web.admin.issues.playback.videoDecision": {
+    "description": "Web admin, issue detail panel (opened from the queue), a report's playback details: label of what was done with the video (copy or convert).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.allCategories": "All categories",
+  "@web.admin.issues.queue.allCategories": {
+    "description": "Web admin, Issues queue: category filter option that shows every category.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.allClear": "All clear",
+  "@web.admin.issues.queue.allClear": {
+    "description": "Web admin, Issues queue: heading of the empty state when a tab has no issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.categoryLabel": "Category",
+  "@web.admin.issues.queue.categoryLabel": {
+    "description": "Web admin, Issues queue: accessible name of the category filter.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.clearTitleFilter": "Show all titles",
+  "@web.admin.issues.queue.clearTitleFilter": {
+    "description": "Web admin, Issues queue: accessible name of the button that clears the one-title filter.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.disabled": "Issues are turned off, so nobody can report new ones. Turn them on in <link>Settings</link>.",
+  "@web.admin.issues.queue.disabled": {
+    "description": "Web admin, Issues queue: notice shown when reporting is switched off. <link>…</link>: a link to the Issues settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.empty.dismissed": "No dismissed issues.",
+  "@web.admin.issues.queue.empty.dismissed": {
+    "description": "Web admin, Issues queue: empty state of the Dismissed tab.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.empty.open": "No open issues right now.",
+  "@web.admin.issues.queue.empty.open": {
+    "description": "Web admin, Issues queue: empty state of the Open tab.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.empty.resolved": "No resolved issues yet.",
+  "@web.admin.issues.queue.empty.resolved": {
+    "description": "Web admin, Issues queue: empty state of the Resolved tab.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.listLabel": "Issues",
+  "@web.admin.issues.queue.listLabel": {
+    "description": "Web admin, Issues queue: accessible name of the list of issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.loadFailed": "Couldn't load issues",
+  "@web.admin.issues.queue.loadFailed": {
+    "description": "Web admin, Issues queue: heading shown when the queue failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.loadMore": "Load more",
+  "@web.admin.issues.queue.loadMore": {
+    "description": "Web admin, Issues queue: button that loads the next page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.loadingMore": "Loading…",
+  "@web.admin.issues.queue.loadingMore": {
+    "description": "Web admin, Issues queue: Load more button's label while loading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.moreFailed": "Couldn't load more issues.",
+  "@web.admin.issues.queue.moreFailed": {
+    "description": "Web admin, Issues queue: error when the next page failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.noMatches": "No matches",
+  "@web.admin.issues.queue.noMatches": {
+    "description": "Web admin, Issues queue: heading when the search or filters match nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.noMatchesDetail": "Try another search or filter.",
+  "@web.admin.issues.queue.noMatchesDetail": {
+    "description": "Web admin, Issues queue: detail when the search or filters match nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.refresh": "Refresh",
+  "@web.admin.issues.queue.refresh": {
+    "description": "Web admin, Issues queue: button that reads the queue again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.reportCount": "{count, plural, one {# report} other {# reports}}",
+  "@web.admin.issues.queue.reportCount": {
+    "description": "Web admin, Issues queue: how many people reported an issue, on its row. {count}: number of reports.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.searchLabel": "Search issues",
+  "@web.admin.issues.queue.searchLabel": {
+    "description": "Web admin, Issues queue: accessible name of the search box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.searchPlaceholder": "Search by title",
+  "@web.admin.issues.queue.searchPlaceholder": {
+    "description": "Web admin, Issues queue: placeholder in the search box, which matches title and episode names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.tabsLabel": "Issue status",
+  "@web.admin.issues.queue.tabsLabel": {
+    "description": "Web admin, Issues queue: accessible name of the Open / Resolved / Dismissed tabs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.queue.titleFilter": "Issues for {title}",
+  "@web.admin.issues.queue.titleFilter": {
+    "description": "Web admin, Issues queue: chip shown while the queue is filtered to one title (opened from a title's page); its button clears the filter. {title}: the title's name, with the season or episode when the filter is one, such as 1883 · S1E2 · Behind Us, a Cliff.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.queue.titleFilterUnknown": "Filtered to one title",
+  "@web.admin.issues.queue.titleFilterUnknown": {
+    "description": "Web admin, Issues queue: chip shown while the queue is filtered to one title whose name isn't known yet; its button clears the filter.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.everyone": "All reporters",
+  "@web.admin.issues.reply.everyone": {
+    "description": "Web admin, issue detail panel (opened from the queue): reply picker option that sends the reply to everyone who reported the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.label": "Reply",
+  "@web.admin.issues.reply.label": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of the reply box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.onlyReporter": "Only {name}",
+  "@web.admin.issues.reply.onlyReporter": {
+    "description": "Web admin, issue detail panel (opened from the queue): reply picker option that sends the reply to one reporter. {name}: the reporter's profile name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.placeholder": "Reporters are notified of your reply",
+  "@web.admin.issues.reply.placeholder": {
+    "description": "Web admin, issue detail panel (opened from the queue): placeholder in the reply box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.send": "Send reply",
+  "@web.admin.issues.reply.send": {
+    "description": "Web admin, issue detail panel (opened from the queue): button that sends the reply.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.to": "To",
+  "@web.admin.issues.reply.to": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of the picker that chooses who gets the reply.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.reply.tooLong": "Keep it under {max} characters.",
+  "@web.admin.issues.reply.tooLong": {
+    "description": "Web admin, issue detail panel (opened from the queue): error when the reply or note is too long. {max}: the character limit.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.connectionOff": "{name} (disabled)",
+  "@web.admin.issues.settings.general.connectionOff": {
+    "description": "Web admin, Issues settings page: Send issues to option for a tracker connection that is disabled. {name}: the connection's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.destination": "Send issues to",
+  "@web.admin.issues.settings.general.destination": {
+    "description": "Web admin, Issues settings page: label of the picker that chooses where new issues go.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.destinationDescription": "Silo always keeps every issue. A connected tracker also gets a copy and syncs status changes.",
+  "@web.admin.issues.settings.general.destinationDescription": {
+    "description": "Web admin, Issues settings page: description of the Send issues to picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.enabled": "Allow issues",
+  "@web.admin.issues.settings.general.enabled": {
+    "description": "Web admin, Issues settings page: label of the switch that lets people report issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.enabledDescription": "Let people report issues with movies, series, seasons, and episodes from a title's page or the player.",
+  "@web.admin.issues.settings.general.enabledDescription": {
+    "description": "Web admin, Issues settings page: description of the Allow issues switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.label": "General",
+  "@web.admin.issues.settings.general.label": {
+    "description": "Web admin, Issues settings page: heading of the general settings group.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.general.siloOnly": "Silo only",
+  "@web.admin.issues.settings.general.siloOnly": {
+    "description": "Web admin, Issues settings page: Send issues to option that keeps issues in Silo without a tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.loadFailed": "Couldn't load the settings.",
+  "@web.admin.issues.settings.loadFailed": {
+    "description": "Web admin, Issues settings page: shown when the settings failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.queueLink": "Open queue",
+  "@web.admin.issues.settings.queueLink": {
+    "description": "Web admin, Issues settings page: button that opens the Issues queue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.saveFailed": "Couldn't save the settings.",
+  "@web.admin.issues.settings.saveFailed": {
+    "description": "Web admin, Issues settings page: error when saving failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.saved": "Settings saved",
+  "@web.admin.issues.settings.saved": {
+    "description": "Web admin, Issues settings page: confirmation after saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.settings.title": "Issues",
+  "@web.admin.issues.settings.title": {
+    "description": "Web admin, Issues settings page: page heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.created": "First reported",
+  "@web.admin.issues.sheet.created": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of when the issue was first reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.delete": "Delete",
+  "@web.admin.issues.sheet.delete": {
+    "description": "Web admin, issue detail panel (opened from the queue): button that deletes the issue and its reports; also the confirm button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.deleteConfirm.description": "The issue, its reports, and its timeline will be deleted. Any copy in the issue tracker stays.",
+  "@web.admin.issues.sheet.deleteConfirm.description": {
+    "description": "Web admin, issue detail panel (opened from the queue): text of the dialog confirming deletion.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.deleteConfirm.title": "Delete this issue?",
+  "@web.admin.issues.sheet.deleteConfirm.title": {
+    "description": "Web admin, issue detail panel (opened from the queue): title of the dialog confirming deletion.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.dismiss": "Dismiss",
+  "@web.admin.issues.sheet.dismiss": {
+    "description": "Web admin, issue detail panel (opened from the queue): button that closes the issue without fixing it (asks for an optional note first); also the confirm button of that dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.forward": "Send to tracker again",
+  "@web.admin.issues.sheet.forward": {
+    "description": "Web admin, issue detail panel (opened from the queue), tracker section: button that sends a failed or refused issue to the tracker again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.loadFailed": "Couldn't load this issue.",
+  "@web.admin.issues.sheet.loadFailed": {
+    "description": "Web admin, issue detail panel (opened from the queue): shown when loading failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.loadingTitle": "Issue",
+  "@web.admin.issues.sheet.loadingTitle": {
+    "description": "Web admin, issue detail panel (opened from the queue): heading while the issue loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.noActivity": "No replies or status changes yet.",
+  "@web.admin.issues.sheet.noActivity": {
+    "description": "Web admin, issue detail panel (opened from the queue): shown when the timeline has no replies or status changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.noDescription": "No description",
+  "@web.admin.issues.sheet.noDescription": {
+    "description": "Web admin, issue detail panel (opened from the queue): shown on a report whose reporter wrote nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.notFound": "This issue was deleted.",
+  "@web.admin.issues.sheet.notFound": {
+    "description": "Web admin, issue detail panel (opened from the queue): shown when the issue no longer exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.note": "Note to reporters",
+  "@web.admin.issues.sheet.note": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of the note left when the issue was resolved or dismissed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.observations": "Client details",
+  "@web.admin.issues.sheet.observations": {
+    "description": "Web admin, issue detail panel (opened from the queue): toggle that shows details the reporter's app sent (subtitle delay, dropped frames, decoder).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.playback": "Playback details",
+  "@web.admin.issues.sheet.playback": {
+    "description": "Web admin, issue detail panel (opened from the queue): toggle that shows what the server knew about the reporter's playback session.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.playbackEnded": "Playback details (session had ended)",
+  "@web.admin.issues.sheet.playbackEnded": {
+    "description": "Web admin, issue detail panel (opened from the queue): toggle that shows playback details, when the session had already ended when the report was made.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.reopen": "Reopen",
+  "@web.admin.issues.sheet.reopen": {
+    "description": "Web admin, issue detail panel (opened from the queue): button that reopens a resolved or dismissed issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.replyToReport": "Reply",
+  "@web.admin.issues.sheet.replyToReport": {
+    "description": "Web admin, issue detail panel (opened from the queue): button on one report that addresses the reply box to that reporter only.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.reportedAtPosition": "{date} · at {position}",
+  "@web.admin.issues.sheet.reportedAtPosition": {
+    "description": "Web admin, issue detail panel (opened from the queue): when a report was made and where playback was. {date}: date and time; {position}: playback position, such as 12:34.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "position": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.reports": "Reports",
+  "@web.admin.issues.sheet.reports": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of how many people reported the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.reportsHeading": "Reports",
+  "@web.admin.issues.sheet.reportsHeading": {
+    "description": "Web admin, issue detail panel (opened from the queue): heading of the list of individual reports.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.resolve": "Resolve",
+  "@web.admin.issues.sheet.resolve": {
+    "description": "Web admin, issue detail panel (opened from the queue): button that marks the issue fixed (asks for an optional note first); also the confirm button of that dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.timeline": "Timeline",
+  "@web.admin.issues.sheet.timeline": {
+    "description": "Web admin, issue detail panel (opened from the queue): heading of the issue's full timeline.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.tracker": "Issue tracker",
+  "@web.admin.issues.sheet.tracker": {
+    "description": "Web admin, issue detail panel (opened from the queue): heading of the section about the issue's copy in the issue tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.trackerError": "Last error: {error}",
+  "@web.admin.issues.sheet.trackerError": {
+    "description": "Web admin, issue detail panel (opened from the queue), tracker section: the last error the tracker returned. {error}: the error, as the tracker or plugin wrote it.",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.trackerId": "Tracker issue",
+  "@web.admin.issues.sheet.trackerId": {
+    "description": "Web admin, issue detail panel (opened from the queue), tracker section: label of the issue's id in the tracker, which links to it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.trackerState": "State",
+  "@web.admin.issues.sheet.trackerState": {
+    "description": "Web admin, issue detail panel (opened from the queue), tracker section: label of where the issue stands in the tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.trackerSynced": "Last checked",
+  "@web.admin.issues.sheet.trackerSynced": {
+    "description": "Web admin, issue detail panel (opened from the queue), tracker section: label of when the server last checked the tracker's copy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.updated": "Last update",
+  "@web.admin.issues.sheet.updated": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of when the issue last changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.version": "Version",
+  "@web.admin.issues.sheet.version": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of the version (file) the issue is about, or All versions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.statusDialog.description": "Reporters are notified and see any note you add.",
+  "@web.admin.issues.statusDialog.description": {
+    "description": "Web admin, issue detail panel (opened from the queue): text of the resolve or dismiss dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.statusDialog.dismissTitle": "Dismiss this issue?",
+  "@web.admin.issues.statusDialog.dismissTitle": {
+    "description": "Web admin, issue detail panel (opened from the queue): title of the dialog that asks for an optional note before dismissing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.statusDialog.noteLabel": "Note (optional)",
+  "@web.admin.issues.statusDialog.noteLabel": {
+    "description": "Web admin, issue detail panel (opened from the queue): label of the note box in the resolve or dismiss dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.statusDialog.resolveTitle": "Resolve this issue?",
+  "@web.admin.issues.statusDialog.resolveTitle": {
+    "description": "Web admin, issue detail panel (opened from the queue): title of the dialog that asks for an optional note before resolving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.toast.deleteFailed": "Couldn't delete the issue.",
+  "@web.admin.issues.toast.deleteFailed": {
+    "description": "Web admin, issues: error when deleting an issue failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.toast.deleted": "Issue deleted",
+  "@web.admin.issues.toast.deleted": {
+    "description": "Web admin, issues: confirmation after an issue was deleted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.toast.failed": "Couldn't update the issue.",
+  "@web.admin.issues.toast.failed": {
+    "description": "Web admin, issues: error when an action on an issue failed for an unknown reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.tracker.state.detached": "No longer in tracker",
+  "@web.admin.issues.tracker.state.detached": {
+    "description": "Web admin, issues: the issue is no longer mirrored (the tracker lost it, or its connection was deleted or now points at a different tracker).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.tracker.state.failed": "Tracker failed",
+  "@web.admin.issues.tracker.state.failed": {
+    "description": "Web admin, issues: sending to the issue tracker failed and the server stopped retrying; the admin can send it again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.tracker.state.none": "Not in tracker",
+  "@web.admin.issues.tracker.state.none": {
+    "description": "Web admin, issues: the issue isn't mirrored to an issue tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.tracker.state.pending": "Sending to tracker",
+  "@web.admin.issues.tracker.state.pending": {
+    "description": "Web admin, issues: the issue is waiting to be filed in the issue tracker, or for a status change to be sent.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.tracker.state.sent": "In tracker",
+  "@web.admin.issues.tracker.state.sent": {
+    "description": "Web admin, issues: the issue is mirrored in the issue tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.tracker.state.unsupported": "Unsupported by tracker",
+  "@web.admin.issues.tracker.state.unsupported": {
+    "description": "Web admin, issues: the issue tracker doesn't support this title (for example it has no entry for it). The server retries daily for a week.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.active": "Active",
+  "@web.admin.issues.trackers.active": {
+    "description": "Web admin, Issues settings page: badge on the tracker connection new issues are sent to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.add": "Add tracker",
+  "@web.admin.issues.trackers.add": {
+    "description": "Web admin, Issues settings page: button that adds a tracker connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.checkFailed": "Connection failed {when}: {message}",
+  "@web.admin.issues.trackers.checkFailed": {
+    "description": "Web admin, Issues settings page: result of the last connection test when it failed. {when}: how long ago, such as 5m ago; {message}: the plugin's error.",
+    "placeholders": {
+      "when": {
+        "type": "String"
+      },
+      "message": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.checkPassed": "Connected {when}",
+  "@web.admin.issues.trackers.checkPassed": {
+    "description": "Web admin, Issues settings page: result of the last connection test when it worked. {when}: how long ago, such as 5m ago.",
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.delete": "Delete",
+  "@web.admin.issues.trackers.delete": {
+    "description": "Web admin, Issues settings page: button that deletes a connection; also the confirm button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.deleteConfirm.description": "Issues sent to {name} will stop syncing with it. Existing issues stay in Silo and in the tracker.",
+  "@web.admin.issues.trackers.deleteConfirm.description": {
+    "description": "Web admin, Issues settings page: text of the dialog confirming that a connection is deleted. {name}: the connection's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.deleteConfirm.title": "Delete this tracker?",
+  "@web.admin.issues.trackers.deleteConfirm.title": {
+    "description": "Web admin, Issues settings page: title of the dialog confirming that a connection is deleted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.description": "External issue trackers provided by plugins.",
+  "@web.admin.issues.trackers.description": {
+    "description": "Web admin, Issues settings page: description of the tracker connections group.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.edit": "Edit",
+  "@web.admin.issues.trackers.edit": {
+    "description": "Web admin, Issues settings page: button that edits a connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.addTitle": "Add issue tracker",
+  "@web.admin.issues.trackers.editor.addTitle": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): title when adding a connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.apiKey": "API key",
+  "@web.admin.issues.trackers.editor.apiKey": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the tracker's API key.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.apiKeyKeep": "Leave blank to keep the stored key.",
+  "@web.admin.issues.trackers.editor.apiKeyKeep": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): hint under the API key box when a key is already stored.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.apiKeyOptional": "API key (optional)",
+  "@web.admin.issues.trackers.editor.apiKeyOptional": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the tracker's API key when the plugin doesn't need one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.apiKeyStored": "Stored",
+  "@web.admin.issues.trackers.editor.apiKeyStored": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): placeholder in the API key box when a key is already stored.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.description": "Issues are copied to the tracker and their status syncs both ways.",
+  "@web.admin.issues.trackers.editor.description": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): description under the title, used when the plugin gives none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.editTitle": "Edit issue tracker",
+  "@web.admin.issues.trackers.editor.editTitle": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): title when editing a connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.enabled": "Enabled",
+  "@web.admin.issues.trackers.editor.enabled": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the switch that enables or disables the connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.enabledDescription": "Disabling this tracker pauses syncing its issues until you enable it again.",
+  "@web.admin.issues.trackers.editor.enabledDescription": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Enabled switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.kind": "Tracker",
+  "@web.admin.issues.trackers.editor.kind": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the picker of tracker types the installed plugins provide.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.kindMissing": "The plugin {plugin} isn't enabled, so its settings can't be shown.",
+  "@web.admin.issues.trackers.editor.kindMissing": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): shown when the connection's plugin is missing or disabled. {plugin}: the plugin's id.",
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.kindPlaceholder": "Choose a tracker",
+  "@web.admin.issues.trackers.editor.kindPlaceholder": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): placeholder of the tracker type picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.matchByEmail": "Match reporters by email",
+  "@web.admin.issues.trackers.editor.matchByEmail": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the switch that files issues under the tracker account with the reporter's email address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.matchByEmailDescription": "Share reporters' email addresses with the tracker so issues are filed under their matching tracker accounts.",
+  "@web.admin.issues.trackers.editor.matchByEmailDescription": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Match reporters by email switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.name": "Name",
+  "@web.admin.issues.trackers.editor.name": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the connection's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.requestServer": "Reuse a request server's URL and API key",
+  "@web.admin.issues.trackers.editor.requestServer": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the picker that lets the connection borrow the URL and API key of a request server of the same plugin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.requestServerDescription": "Only request servers from the same plugin are listed. Changes to that server apply here too.",
+  "@web.admin.issues.trackers.editor.requestServerDescription": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): description of the request server picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.requestServerNone": "No, enter them here",
+  "@web.admin.issues.trackers.editor.requestServerNone": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): request server picker option for entering the URL and key in this dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.save": "Save",
+  "@web.admin.issues.trackers.editor.save": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): button that saves the connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.saveFailed": "Couldn't save the tracker.",
+  "@web.admin.issues.trackers.editor.saveFailed": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): error when saving failed for an unknown reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.saving": "Saving…",
+  "@web.admin.issues.trackers.editor.saving": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): the save button's label while saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.url": "URL",
+  "@web.admin.issues.trackers.editor.url": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the tracker's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.urlOptional": "URL (optional)",
+  "@web.admin.issues.trackers.editor.urlOptional": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the tracker's address when the plugin doesn't need one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.empty": "No trackers yet. Issues stay in Silo.",
+  "@web.admin.issues.trackers.empty": {
+    "description": "Web admin, Issues settings page: shown when there are no tracker connections.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.label": "Issue trackers",
+  "@web.admin.issues.trackers.label": {
+    "description": "Web admin, Issues settings page: heading of the tracker connections group.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.loadFailed": "Couldn't load the tracker connections.",
+  "@web.admin.issues.trackers.loadFailed": {
+    "description": "Web admin, Issues settings page: shown when the connections failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.noPlugin": "No issue tracker plugins are installed. Find one in <link>Plugins</link>.",
+  "@web.admin.issues.trackers.noPlugin": {
+    "description": "Web admin, Issues settings page: shown when no issue tracker plugin is installed. <link>…</link>: a link to the Plugins page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.off": "Disabled",
+  "@web.admin.issues.trackers.off": {
+    "description": "Web admin, Issues settings page: badge on a tracker connection that is disabled.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.pluginUnavailable": "Tracker plugin unavailable",
+  "@web.admin.issues.trackers.pluginUnavailable": {
+    "description": "Web admin, Issues settings page: shown under a tracker connection's name in place of the tracker type when the plugin that provides it is missing or disabled.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.test": "Test",
+  "@web.admin.issues.trackers.test": {
+    "description": "Web admin, Issues settings page: button that tests a connection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.toast.deleteFailed": "Couldn't delete the tracker.",
+  "@web.admin.issues.trackers.toast.deleteFailed": {
+    "description": "Web admin, Issues settings page: error when deleting a connection failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.toast.deleted": "Tracker deleted",
+  "@web.admin.issues.trackers.toast.deleted": {
+    "description": "Web admin, Issues settings page: confirmation after a connection was deleted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.toast.saved": "Tracker saved",
+  "@web.admin.issues.trackers.toast.saved": {
+    "description": "Web admin, Issues settings page: confirmation after a connection was saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.toast.testFailed": "Connection failed",
+  "@web.admin.issues.trackers.toast.testFailed": {
+    "description": "Web admin, Issues settings page: error after a failed connection test.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.toast.testFailedReason": "Connection failed: {reason}",
+  "@web.admin.issues.trackers.toast.testFailedReason": {
+    "description": "Web admin, Issues settings page: error after a failed connection test. {reason}: the plugin's error.",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.toast.testPassed": "Connected",
+  "@web.admin.issues.trackers.toast.testPassed": {
+    "description": "Web admin, Issues settings page: confirmation after a successful connection test.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.admin.libraries.activeWork.cancelRefresh": "Cancel metadata refresh",
   "@web.admin.libraries.activeWork.cancelRefresh": {
@@ -113539,6 +114769,20 @@
       "web"
     ]
   },
+  "web.admin.settings.search.issues.description": "Turn issues on or off and connect an issue tracker.",
+  "@web.admin.settings.search.issues.description": {
+    "description": "Web admin, settings search: one-line summary of the Issues settings page, under its name in admin search results and at the top of the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.search.issues.label": "Issues",
+  "@web.admin.settings.search.issues.label": {
+    "description": "Web admin, settings search and sidebar: name of the Issues settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.search.library.description": "Title versions, fallback language, scanning, maturity limits, ratings, and subtitle sync.",
   "@web.admin.settings.search.library.description": {
     "description": "Web admin, settings search: one-line summary of the Library & Metadata settings page, under its name in admin search results and at the top of the page.",
@@ -118638,6 +119882,20 @@
       "web"
     ]
   },
+  "web.admin.shell.nav.page.issues.description": "Review reported issues and reply to reporters.",
+  "@web.admin.shell.nav.page.issues.description": {
+    "description": "Web admin, admin search (⌘K): one-line summary of the Issues queue page, under its name in the search results.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.shell.nav.page.issues.label": "Issues",
+  "@web.admin.shell.nav.page.issues.label": {
+    "description": "Web admin, admin search (⌘K): name of the Issues queue page, where admins handle issues people reported with titles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.shell.nav.page.libraries.description": "Media libraries, paths, scanning, and catalog import.",
   "@web.admin.shell.nav.page.libraries.description": {
     "description": "Web admin, admin search (⌘K): one-line summary of the Libraries admin page, under its name in the search results.",
@@ -118947,6 +120205,13 @@
   "web.admin.shell.nav.topic.integrations": "Integrations",
   "@web.admin.shell.nav.topic.integrations": {
     "description": "Web admin sidebar: a topic that opens to list the Integrations pages; also a group heading in the admin search (⌘K) results.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.shell.nav.topic.issues": "Issues",
+  "@web.admin.shell.nav.topic.issues": {
+    "description": "Web admin sidebar: a topic that opens to list the Issues pages (the queue and its settings); also a group heading in the admin search (⌘K) results.",
     "x-platforms": [
       "web"
     ]
@@ -120697,6 +121962,20 @@
   "web.admin.tasks.task.generate_extra_stills.name": "Generate Extra Thumbnails",
   "@web.admin.tasks.task.generate_extra_stills.name": {
     "description": "Web admin, Tasks page and Server activity: name of the scheduled task with id `generate_extra_stills`. Shown only when the interface language has it; otherwise the server's English name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.issue_work.description": "Notifies reporters about issue updates and syncs status with the issue tracker",
+  "@web.admin.tasks.task.issue_work.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `issue_work`. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.issue_work.name": "Process Issues",
+  "@web.admin.tasks.task.issue_work.name": {
+    "description": "Web admin, Tasks page and Server activity: name of the scheduled task with id `issue_work`. Shown only when the interface language has it; otherwise the server's English name.",
     "x-platforms": [
       "web"
     ]
@@ -152308,6 +153587,826 @@
   "web.home.tasteSeed.title": "Pick what you love",
   "@web.home.tasteSeed.title": {
     "description": "Web: heading and browser tab title of the screen where a new profile picks favorite titles to shape its recommendations.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.actions.reportProblem": "Report an issue",
+  "@web.issues.actions.reportProblem": {
+    "description": "Menu item on a movie, series, season or episode page's More menu, and in the player's More menu, that opens the Report an issue dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.actions.viewProblemReports": "View issues",
+  "@web.issues.actions.viewProblemReports": {
+    "description": "Admin-only item in the Manage menu of a title's page: opens the admin Issues queue filtered to this title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.author.admin": "Admin",
+  "@web.issues.activity.author.admin": {
+    "description": "Issue page, timeline: author of an entry by a server administrator whose name isn't shown, or one that came from the admins' issue tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.author.system": "Server",
+  "@web.issues.activity.author.system": {
+    "description": "Issue page, timeline: author of an entry the server made itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.author.you": "You",
+  "@web.issues.activity.author.you": {
+    "description": "Issue page, timeline: author of an entry the user wrote.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.byline": "{author} · {date}",
+  "@web.issues.activity.byline": {
+    "description": "Issue page, timeline: who wrote an entry and when. {author}: You, the administrator's name, Admin or Server; {date}: date and time.",
+    "placeholders": {
+      "author": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.dismissed": "Dismissed",
+  "@web.issues.activity.dismissed": {
+    "description": "Issue page, timeline: entry recording that the issue was dismissed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.reopened": "Reopened",
+  "@web.issues.activity.reopened": {
+    "description": "Issue page, timeline: entry recording that the issue was reopened.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.resolved": "Resolved",
+  "@web.issues.activity.resolved": {
+    "description": "Issue page, timeline: entry recording that the issue was resolved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.statusChanged": "Status changed to {status}",
+  "@web.issues.activity.statusChanged": {
+    "description": "Issue page, timeline: entry recording a status change this client has no wording for. {status}: the new status.",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.activity.updated": "Updated",
+  "@web.issues.activity.updated": {
+    "description": "Issue page, timeline: entry recording a change without a known status.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.category.audio": "Audio",
+  "@web.issues.category.audio": {
+    "description": "Issues: name of the category for issues with the sound (out of sync, missing, wrong language). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.category.metadata": "Details or artwork",
+  "@web.issues.category.metadata": {
+    "description": "Issues: name of the category for wrong details about a title, such as its description, cast or poster. Shown on a choice chip in the Report an issue dialog and as a label on issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.category.otherProblem": "Other",
+  "@web.issues.category.otherProblem": {
+    "description": "Issues: name of the category for any other issue; an issue in it must say what is wrong. Shown on a choice chip in the Report an issue dialog and as a label on issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.category.subtitles": "Subtitles",
+  "@web.issues.category.subtitles": {
+    "description": "Issues: name of the category for issues with subtitles (missing, out of sync, wrong language). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.category.version": "Wrong version or edition",
+  "@web.issues.category.version": {
+    "description": "Issues: name of the category for a file that is the wrong cut or edition of the title (for example a theatrical cut labelled as the director's cut). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.category.video": "Video",
+  "@web.issues.category.video": {
+    "description": "Issues: name of the category for issues with the picture (glitches, wrong aspect ratio, artifacts). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.actionFailed": "Something went wrong. Try again.",
+  "@web.issues.detail.actionFailed": {
+    "description": "Issue page: error when an action on the issue failed for an unknown reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.adminNote": "Admin note",
+  "@web.issues.detail.adminNote": {
+    "description": "Issue page: heading above the note the server's administrator left when resolving or dismissing the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.back": "All issues",
+  "@web.issues.detail.back": {
+    "description": "Issue page: link back to the list of the user's issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.commentLabel": "Add a comment",
+  "@web.issues.detail.commentLabel": {
+    "description": "Issue page: label of the box where the user writes a comment for the server's administrators.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.commentPlaceholder": "Only you and the admins see comments",
+  "@web.issues.detail.commentPlaceholder": {
+    "description": "Issue page: placeholder in the comment box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.commentSend": "Send comment",
+  "@web.issues.detail.commentSend": {
+    "description": "Issue page: button that sends the comment.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.dismissedAt": "Dismissed",
+  "@web.issues.detail.dismissedAt": {
+    "description": "Issue page: label of the date the server's administrator dismissed the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.fixedForMe": "It's fixed for me",
+  "@web.issues.detail.fixedForMe": {
+    "description": "Issue page: button the user presses when the issue no longer happens for them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.fixedForMeHint": "Tells the admins it works for you now.",
+  "@web.issues.detail.fixedForMeHint": {
+    "description": "Issue page: hint under the It's fixed for me button, telling it apart from Withdraw issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.fixedThanks": "Thanks. We let the admins know.",
+  "@web.issues.detail.fixedThanks": {
+    "description": "Issue page: confirmation after the user pressed It's fixed for me. Deliberately neutral: it does not say whether the issue was closed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.loadFailed": "Couldn't load this issue.",
+  "@web.issues.detail.loadFailed": {
+    "description": "Issue page: shown when the issue failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.notFound": "This issue doesn't exist or was withdrawn.",
+  "@web.issues.detail.notFound": {
+    "description": "Issue page: shown when the issue can't be found.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.playbackAttached": "Playback details were included.",
+  "@web.issues.detail.playbackAttached": {
+    "description": "Issue page: note that the issue carries details about the user's playback, because it was reported from the player.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.position": "Timestamp",
+  "@web.issues.detail.position": {
+    "description": "Issue page: label of the playback position where the user reported the issue from the player, such as 12:34.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.reopen": "Reopen",
+  "@web.issues.detail.reopen": {
+    "description": "Issue page: button that reopens a resolved or dismissed issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.reopenConflict": "Another open issue already covers this.",
+  "@web.issues.detail.reopenConflict": {
+    "description": "Issue page: error when reopening is refused because another open issue covers the same title, version and category.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.reopenHint": "Still happening? Reopen it.",
+  "@web.issues.detail.reopenHint": {
+    "description": "Issue page: line above the comment box on a resolved or dismissed issue, pointing the user to the Reopen button next to it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.reopened": "Issue reopened",
+  "@web.issues.detail.reopened": {
+    "description": "Issue page: confirmation after the issue was reopened.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.reported": "Reported",
+  "@web.issues.detail.reported": {
+    "description": "Issue page: label of the date the user reported the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.resolvedAt": "Resolved",
+  "@web.issues.detail.resolvedAt": {
+    "description": "Issue page: label of the date the issue was resolved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.timeline": "Updates",
+  "@web.issues.detail.timeline": {
+    "description": "Issue page: heading of the issue's timeline (replies, status changes, the user's comments).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.updated": "Last update",
+  "@web.issues.detail.updated": {
+    "description": "Issue page: label of the date the issue last changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.version": "Version",
+  "@web.issues.detail.version": {
+    "description": "Issue page: label of the version (file) the issue is about.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.withdraw": "Withdraw issue",
+  "@web.issues.detail.withdraw": {
+    "description": "Issue page: button, and the confirm dialog's confirm button, that withdraws (deletes) the user's issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.withdrawConfirm.description": "Your issue and comments will be deleted.",
+  "@web.issues.detail.withdrawConfirm.description": {
+    "description": "Issue page: text of the dialog confirming that the user wants to withdraw their issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.withdrawConfirm.title": "Withdraw this issue?",
+  "@web.issues.detail.withdrawConfirm.title": {
+    "description": "Issue page: title of the dialog confirming that the user wants to withdraw their issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.withdrawHint": "Deletes the issue and your comments, as if you never reported it.",
+  "@web.issues.detail.withdrawHint": {
+    "description": "Issue page: hint under the Withdraw issue button, telling it apart from It's fixed for me.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.withdrawn": "Issue withdrawn",
+  "@web.issues.detail.withdrawn": {
+    "description": "Issue page: confirmation after the issue was withdrawn.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.yourDescription": "What you said",
+  "@web.issues.detail.yourDescription": {
+    "description": "Issue page: heading above the description the user wrote.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.empty.detail": "If something doesn't play right or looks wrong, choose Report an issue from a title's menu or the player.",
+  "@web.issues.list.empty.detail": {
+    "description": "Issues page: explanation in the empty state, telling the user where to report an issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.empty.title": "No issues yet",
+  "@web.issues.list.empty.title": {
+    "description": "Issues page: heading of the empty state when the user has reported nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.filter.all": "All",
+  "@web.issues.list.filter.all": {
+    "description": "Issues page: status filter button that shows every issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.filter.label": "Filter by status",
+  "@web.issues.list.filter.label": {
+    "description": "Issues page: accessible name of the row of status filter buttons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.loadFailed": "Couldn't load your issues.",
+  "@web.issues.list.loadFailed": {
+    "description": "Issues page: shown when the list failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.loadMore": "Load more",
+  "@web.issues.list.loadMore": {
+    "description": "Issues page: button that loads the next page of issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.loadingMore": "Loading…",
+  "@web.issues.list.loadingMore": {
+    "description": "Issues page: the Load more button's label while the next page loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.noMatches": "No issues with this status",
+  "@web.issues.list.noMatches": {
+    "description": "Issues page: shown when a status filter matches none of the user's issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.rowDetail": "{detail} · {category} · {date}",
+  "@web.issues.list.rowDetail": {
+    "description": "Issues page: second line of an issue row. {detail}: the season or episode (such as S1E3 · Pilot); {category}: the issue's category; {date}: when it was reported.",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.list.rowDetailNoTarget": "{category} · {date}",
+  "@web.issues.list.rowDetailNoTarget": {
+    "description": "Issues page: second line of an issue row about a movie or series. {category}: the issue's category; {date}: when it was reported.",
+    "placeholders": {
+      "category": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.dismissed": "Your issue was dismissed",
+  "@web.issues.notice.dismissed": {
+    "description": "Notification inbox and pop-up: an administrator dismissed (closed without fixing) an issue the user reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.dismissedNote": "Dismissed: {note}",
+  "@web.issues.notice.dismissedNote": {
+    "description": "Notification inbox and pop-up: an administrator dismissed an issue the user reported and left a note. {note}: the administrator's note.",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.reply": "An admin replied to your issue",
+  "@web.issues.notice.reply": {
+    "description": "Notification inbox and pop-up: an administrator replied to an issue the user reported, when the reply itself isn't shown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.replyNote": "Admin replied: {note}",
+  "@web.issues.notice.replyNote": {
+    "description": "Notification inbox and pop-up: an administrator replied to an issue the user reported. {note}: the reply.",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.resolved": "Your issue was resolved",
+  "@web.issues.notice.resolved": {
+    "description": "Notification inbox and pop-up: an administrator resolved an issue the user reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.resolvedNote": "Resolved: {note}",
+  "@web.issues.notice.resolvedNote": {
+    "description": "Notification inbox and pop-up: an administrator resolved an issue the user reported and left a note. {note}: the administrator's note.",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.subjectEpisode": "{title} · {code}",
+  "@web.issues.notice.subjectEpisode": {
+    "description": "Notification inbox and pop-up: heading of a notice about an issue the user reported with an episode. {title}: the series title; {code}: the episode code, such as S1E3.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.subjectSeason": "{title} · Season {season}",
+  "@web.issues.notice.subjectSeason": {
+    "description": "Notification inbox and pop-up: heading of a notice about an issue the user reported with a season. {title}: the series title; {season}: the season number.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "season": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.notice.untitled": "An issue you reported",
+  "@web.issues.notice.untitled": {
+    "description": "Notification inbox and pop-up: heading of a notice about an issue the user reported, when they can no longer open the title so it isn't named.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.page.subtitle": "Issues you reported on this server.",
+  "@web.issues.page.subtitle": {
+    "description": "Issues page: line under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.page.title": "Issues",
+  "@web.issues.page.title": {
+    "description": "Issues page (the user's own issues): page heading and browser tab title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.receipt.detail": "You can no longer open this title, so only the issue's status is shown.",
+  "@web.issues.receipt.detail": {
+    "description": "Issue page: explanation shown on an issue about a title the user can no longer open.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.receipt.title": "A title you can no longer open",
+  "@web.issues.receipt.title": {
+    "description": "Issues: stands in for the title of an issue about a title the user can no longer open, or one that left the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.categoryLabel": "What's wrong?",
+  "@web.issues.report.categoryLabel": {
+    "description": "Report an issue dialog: label above the category choice chips (Video, Audio, Subtitles…).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.description": "Let the admins know what's wrong. Only you and the admins see it.",
+  "@web.issues.report.description": {
+    "description": "Report an issue dialog: line under the title explaining who reads the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.error.disabled": "Issues are turned off on this server.",
+  "@web.issues.report.error.disabled": {
+    "description": "Report an issue dialog: error when the administrator turned issues off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.error.generic": "Couldn't report this issue. Try again.",
+  "@web.issues.report.error.generic": {
+    "description": "Report an issue dialog: error when reporting failed for another reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.error.quota": "You have too many open issues. You can report more once some are resolved.",
+  "@web.issues.report.error.quota": {
+    "description": "Report an issue dialog: error when the account has reached its limit of open issues.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.error.unavailable": "This title isn't available to you anymore.",
+  "@web.issues.report.error.unavailable": {
+    "description": "Report an issue dialog: error when the server says the user can no longer open the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.noteLabel": "Details (optional)",
+  "@web.issues.report.noteLabel": {
+    "description": "Report an issue dialog: label of the text box for describing the issue, when describing it is optional.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.noteLabelRequired": "Details",
+  "@web.issues.report.noteLabelRequired": {
+    "description": "Report an issue dialog: label of the text box for describing the issue, when the Other category is chosen and a description is required.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.notePlaceholder": "For example, the audio is out of sync after the opening credits",
+  "@web.issues.report.notePlaceholder": {
+    "description": "Report an issue dialog: placeholder text in the description box, an example of a useful description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.noteRequiredHint": "Describe the issue to report it under Other.",
+  "@web.issues.report.noteRequiredHint": {
+    "description": "Report an issue dialog: hint under the Details box when the Other category is chosen and the box is empty; the Report issue button stays disabled until the user writes something.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.noteTooLong": "Keep it under {max} characters.",
+  "@web.issues.report.noteTooLong": {
+    "description": "Report an issue dialog: error under the description box when the text is too long. {max}: the character limit.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.playbackIncluded": "Playback details (version and timestamp) are included for the admins.",
+  "@web.issues.report.playbackIncluded": {
+    "description": "Report an issue dialog opened from the player: note that playback details (the playing version and the timestamp) are sent with the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.send": "Report issue",
+  "@web.issues.report.send": {
+    "description": "Report an issue dialog: button that reports the issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.sending": "Sending…",
+  "@web.issues.report.sending": {
+    "description": "Report an issue dialog: the Report issue button's label while the issue is being sent.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.sent.description": "Thanks. You'll be notified when an admin replies or updates it.",
+  "@web.issues.report.sent.description": {
+    "description": "Report an issue dialog: line shown after the issue was reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.sent.title": "Issue reported",
+  "@web.issues.report.sent.title": {
+    "description": "Report an issue dialog: title shown after the issue was reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.sent.view": "View issue",
+  "@web.issues.report.sent.view": {
+    "description": "Report an issue dialog: button shown after reporting that opens the issue the user just reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.subjectAtPosition": "{subject} · at {position}",
+  "@web.issues.report.subjectAtPosition": {
+    "description": "Report an issue dialog opened from the player: names what is being reported and where playback was. {subject}: the title, with the episode when there is one, such as 1883 · S1E2 · Behind Us, a Cliff; {position}: the playback position, such as 12:34.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "subject": {
+        "type": "String"
+      },
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "web.issues.report.title": "Report an issue",
+  "@web.issues.report.title": {
+    "description": "Report an issue dialog, opened from a title's page or the player: title of the dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.versionLabel": "Version",
+  "@web.issues.report.versionLabel": {
+    "description": "Report an issue dialog: label of the picker that chooses which version (file) of the movie or episode the issue is about.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.sidebar.label": "Issues",
+  "@web.issues.sidebar.label": {
+    "description": "Main sidebar, Your Stuff section: link to the page listing the issues the user reported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.status.dismissed": "Dismissed",
+  "@web.issues.status.dismissed": {
+    "description": "Issues: status of a reported issue the server's administrator closed without fixing it. Shown as a badge on the user's issues and in the admin queue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.status.open": "Open",
+  "@web.issues.status.open": {
+    "description": "Issues: status of a reported issue nobody has resolved or closed yet. Shown as a badge on the user's issues and in the admin queue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.status.resolved": "Resolved",
+  "@web.issues.status.resolved": {
+    "description": "Issues: status of a reported issue that was fixed. Shown as a badge on the user's issues and in the admin queue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.target.episodeWithTitle": "{code} · {title}",
+  "@web.issues.target.episodeWithTitle": {
+    "description": "Issues: which episode of a series an issue is about, shown under the series title. {code}: the episode code, such as S1E3; {title}: the episode's title.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.target.season": "Season {season}",
+  "@web.issues.target.season": {
+    "description": "Issues: which season of a series an issue is about, shown under the series title. {season}: the season number.",
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.target.titleWithDetail": "{title} · {detail}",
+  "@web.issues.target.titleWithDetail": {
+    "description": "Issues: a title with the season or episode an issue is about, such as 1883 · S1E2 · Behind Us, a Cliff. Shown in the Report an issue dialog and the admin Issues queue's title filter. {title}: the movie's or series' title; {detail}: the season or episode, such as Season 2 or S1E2 · Pilot.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "web.issues.target.untitled": "Untitled",
+  "@web.issues.target.untitled": {
+    "description": "Issues: stands in for a title's name when an issue kept none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.version.all": "All versions",
+  "@web.issues.version.all": {
+    "description": "Issues: the issue is about every version of the title rather than one file. Shown as an option of the version picker in the Report an issue dialog and as the version of an issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.version.editionQuality": "{edition} · {quality}",
+  "@web.issues.version.editionQuality": {
+    "description": "Report an issue dialog, version picker: one version's label. {edition}: the edition as the file names it, such as Director's Cut; {quality}: resolution and codecs, such as 2160p · HEVC · HDR10.",
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      },
+      "quality": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.version.part": "{label} · Part {part}",
+  "@web.issues.version.part": {
+    "description": "Report an issue dialog, version picker: label of one part of a title split across files. {label}: the version's label; {part}: the part number.",
+    "placeholders": {
+      "part": {
+        "type": "int"
+      },
+      "label": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.version.unnamed": "Specific version",
+  "@web.issues.version.unnamed": {
+    "description": "Issues: the version of an issue when the server gave it no label.",
     "x-platforms": [
       "web"
     ]
