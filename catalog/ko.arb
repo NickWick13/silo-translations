@@ -18372,7 +18372,7 @@
   "web.issues.report.description": "어떤 문제가 있는지 관리자에게 알려 주세요. 이 서버의 다른 사용자는 볼 수 없어요.",
   "web.issues.report.error.disabled": "이 서버에서는 문제 신고 기능이 꺼져 있어요.",
   "web.issues.report.error.generic": "이 문제를 신고할 수 없어요. 다시 시도해 주세요.",
-  "web.issues.report.error.later": "지금은 문제를 더 신고할 수 없어요. 잠시 후 다시 시도해 주세요.",
+  "web.issues.report.error.later": "지금은 문제를 더 신고할 수 없어요. 나중에 다시 시도해 주세요.",
   "web.issues.report.error.quota": "열려 있는 문제가 너무 많아요. 일부가 해결되면 더 신고할 수 있어요.",
   "web.issues.report.error.unavailable": "이 작품은 더 이상 이용할 수 없어요.",
   "web.issues.report.noteLabel": "세부 정보(선택 사항)",

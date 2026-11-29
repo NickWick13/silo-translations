@@ -18372,7 +18372,7 @@
   "web.issues.report.description": "問題の内容を管理者に伝えます。このサーバーの他のユーザーには表示されません。",
   "web.issues.report.error.disabled": "このサーバーでは問題報告がオフになっています。",
   "web.issues.report.error.generic": "問題を報告できませんでした。もう一度お試しください。",
-  "web.issues.report.error.later": "現在、これ以上問題を報告できません。しばらくしてからもう一度お試しください。",
+  "web.issues.report.error.later": "現在、これ以上問題を報告できません。時間をおいてからもう一度お試しください。",
   "web.issues.report.error.quota": "未解決の問題報告が多すぎます。いくつか解決されると、さらに報告できるようになります。",
   "web.issues.report.error.unavailable": "このタイトルは利用できなくなりました。",
   "web.issues.report.noteLabel": "詳細（任意）",
