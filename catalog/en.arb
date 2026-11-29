@@ -153965,9 +153965,9 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.specialsWithFile": "{linked} of {count, plural, one {# special has a file} other {# specials have a file}}",
+  "web.item.episodeOrder.preview.specialsWithFile": "Files for {linked} of {count, plural, one {# special} other {# specials}}",
   "@web.item.episodeOrder.preview.specialsWithFile": {
-    "description": "Web, Episode order dialog: how many of the specials (season 0) link to a file, for example 0 of 8 specials have a file.",
+    "description": "Web, Episode order dialog: how many of the specials (season 0) link to a file, for example Files for 0 of 8 specials.",
     "placeholders": {
       "linked": {
         "type": "int"
@@ -154011,9 +154011,9 @@
       "web"
     ]
   },
-  "web.item.episodeOrder.preview.withFile": "{linked} of {count, plural, one {# episode has a file} other {# episodes have a file}}",
+  "web.item.episodeOrder.preview.withFile": "Files for {linked} of {count, plural, one {# episode} other {# episodes}}",
   "@web.item.episodeOrder.preview.withFile": {
-    "description": "Web, Episode order dialog: how many of the episodes shown, in the whole show or one season, link to a file, for example 30 of 36 episodes have a file.",
+    "description": "Web, Episode order dialog: how many of the episodes shown, in the whole show or one season, link to a file, for example Files for 30 of 36 episodes.",
     "placeholders": {
       "linked": {
         "type": "int"
