@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "פריט שכבר אין לך גישה אליו",
   "web.issues.report.categoryLabel": "מה הבעיה?",
   "web.issues.report.description": "אפשר לספר למנהלים מה הבעיה. משתמשים אחרים בשרת הזה לא רואים את הדיווח.",
+  "web.issues.report.descriptionTracker": "אפשר לספר למנהלים מה הבעיה. משתמשים אחרים בשרת הזה לא רואים את הדיווח. הדיווח נשלח גם, יחד עם השם שלך, למערכת מעקב הבעיות שבה המנהלים משתמשים.",
   "web.issues.report.error.disabled": "הדיווח על בעיות כבוי בשרת הזה.",
   "web.issues.report.error.generic": "לא ניתן היה לדווח על הבעיה. אפשר לנסות שוב.",
   "web.issues.report.error.later": "כרגע לא ניתן לדווח על בעיות נוספות. אפשר לנסות שוב מאוחר יותר.",

@@ -110198,6 +110198,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.issues.report.descriptionTracker": {
+    "source": "900d18cf3e5be2c4",
+    "value": "057fb18ee26ea6e5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.issues.report.error.disabled": {
     "source": "d36310b00da86d9d",
     "value": "bdfd2cd22bfc21ba",

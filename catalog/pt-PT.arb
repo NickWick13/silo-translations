@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Um título que já não pode abrir",
   "web.issues.report.categoryLabel": "Qual é o problema?",
   "web.issues.report.description": "Informe os administradores sobre o que está errado. As outras pessoas neste servidor não o veem.",
+  "web.issues.report.descriptionTracker": "Informe os administradores sobre o que está errado. As outras pessoas neste servidor não o veem. Também é enviado, com o seu nome, para o sistema de registo de problemas que os administradores usam.",
   "web.issues.report.error.disabled": "Os problemas estão desativados neste servidor.",
   "web.issues.report.error.generic": "Não foi possível comunicar este problema. Tente novamente.",
   "web.issues.report.error.later": "Não pode comunicar mais problemas neste momento. Tente novamente mais tarde.",

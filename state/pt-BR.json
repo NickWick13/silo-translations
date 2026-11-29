@@ -110202,6 +110202,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.issues.report.descriptionTracker": {
+    "source": "900d18cf3e5be2c4",
+    "value": "a237807b9617d80d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.issues.report.error.disabled": {
     "source": "d36310b00da86d9d",
     "value": "f7a8d6ba4dd4bb3f",

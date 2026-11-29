@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "Pealkiri, mida te enam avada ei saa",
   "web.issues.report.categoryLabel": "Mis on valesti?",
   "web.issues.report.description": "Andke administraatoritele teada, mis on valesti. Teised selle serveri kasutajad seda ei näe.",
+  "web.issues.report.descriptionTracker": "Andke administraatoritele teada, mis on valesti. Teised selle serveri kasutajad seda ei näe. See saadetakse koos teie nimega ka probleemide jälgimise süsteemi, mida administraatorid kasutavad.",
   "web.issues.report.error.disabled": "Probleemidest teatamine on selles serveris välja lülitatud.",
   "web.issues.report.error.generic": "Sellest probleemist ei õnnestunud teatada. Proovige uuesti.",
   "web.issues.report.error.later": "Praegu ei saa te rohkem probleemidest teatada. Proovige hiljem uuesti.",

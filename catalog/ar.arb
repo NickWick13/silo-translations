@@ -18370,6 +18370,7 @@
   "web.issues.receipt.title": "عمل لم يعد بإمكانك فتحه",
   "web.issues.report.categoryLabel": "ما المشكلة؟",
   "web.issues.report.description": "أخبر المسؤولين بما هو خاطئ. لا يراه الآخرون على هذا الخادم.",
+  "web.issues.report.descriptionTracker": "أخبر المسؤولين بما هو خاطئ. لا يراه الآخرون على هذا الخادم. ويُرسل أيضًا، مع اسمك، إلى متتبّع المشكلات الذي يستخدمه المسؤولون.",
   "web.issues.report.error.disabled": "المشكلات معطّلة على هذا الخادم.",
   "web.issues.report.error.generic": "تعذّر الإبلاغ عن هذه المشكلة. حاول مرة أخرى.",
   "web.issues.report.error.later": "لا يمكنك الإبلاغ عن مزيد من المشكلات الآن. حاول مرة أخرى لاحقًا.",
