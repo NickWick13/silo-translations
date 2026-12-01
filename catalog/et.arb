@@ -19976,6 +19976,7 @@
   "web.search.typeEpisode": "Osa",
   "web.search.typeManga": "Manga",
   "web.search.typeMovie": "Film",
+  "web.search.typePodcast": "Taskuhääling",
   "web.search.typeSeason": "Hooaeg",
   "web.search.typeSeries": "Sari",
   "web.search.yearAndType": "{year} · {type}",
