@@ -78215,6 +78215,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.settings.playback.transcoding.allowAv1": {
+    "source": "5334082a2522fe04",
+    "value": "417d2f35b4ac5611",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.playback.transcoding.allowAv1Description": {
+    "source": "119a51f71d062b93",
+    "value": "3f40d1807eca68f6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.settings.playback.transcoding.allowHevc": {
     "source": "67a8c8eef8932761",
     "value": "d1d65a8439917956",
@@ -82526,6 +82538,12 @@
   "web.admin.settings.search.playback.setting.allow4kTranscoding": {
     "source": "53697a726efd07ec",
     "value": "697220af0950d2b3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.search.playback.setting.allowAv1Encoding": {
+    "source": "835056435601cba1",
+    "value": "417d2f35b4ac5611",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
