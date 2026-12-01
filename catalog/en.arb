@@ -109401,6 +109401,20 @@
       "web"
     ]
   },
+  "web.admin.settings.playback.transcoding.allowAv1": "Allow AV1 encoding",
+  "@web.admin.settings.playback.transcoding.allowAv1": {
+    "description": "Web admin, Playback settings page: switch that allows transcoding to AV1 (a video codec name) on servers and transcode nodes with a hardware AV1 encoder.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Use AV1 for clients that support AV1 over HLS, on servers and transcode nodes with a hardware AV1 encoder. Other playback keeps HEVC or H.264.",
+  "@web.admin.settings.playback.transcoding.allowAv1Description": {
+    "description": "Web admin, Playback settings page: help under \"Allow AV1 encoding\". AV1, HLS, HEVC and H.264 are format names; a transcode node is a separate server that converts video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.playback.transcoding.allowHevc": "Allow HEVC encoding",
   "@web.admin.settings.playback.transcoding.allowHevc": {
     "description": "Web admin, Playback settings page: switch that allows transcoding to HEVC (a video codec name).",
@@ -115350,6 +115364,13 @@
   },
   "web.admin.settings.search.playback.setting.allow4kTranscoding": "Allow 4K transcoding",
   "@web.admin.settings.search.playback.setting.allow4kTranscoding": {
+    "description": "Web admin, settings search: a group heading or setting on the Playback settings page, as the admin search indexes it and lists it under a matching result. Use the wording the page itself shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.search.playback.setting.allowAv1Encoding": "Allow AV1 encoding",
+  "@web.admin.settings.search.playback.setting.allowAv1Encoding": {
     "description": "Web admin, settings search: a group heading or setting on the Playback settings page, as the admin search indexes it and lists it under a matching result. Use the wording the page itself shows.",
     "x-platforms": [
       "web"
