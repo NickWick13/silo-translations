@@ -34680,6 +34680,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "upNext.finishedTitle": {
+    "source": "31aea04bcbf2ec8a",
+    "value": "e07e1d145a4b8b3a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "upNext.heading": {
     "source": "d0166f69be2197e3",
     "value": "f2f5516bf28163bc",
@@ -34791,6 +34797,12 @@
   "upNext.pickAnotherFailed": {
     "source": "a4299ade2bf44d85",
     "value": "d9f62dfc1b1afdfe",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "upNext.pickFromOnDeck": {
+    "source": "303e6bd2830cb732",
+    "value": "38448b9432d2334d",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
