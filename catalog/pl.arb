@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Zezwalaj na transkodowanie 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Duże obciążenie dla większości sprzętu.",
   "web.admin.settings.playback.transcoding.allowAv1": "Zezwalaj na kodowanie AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Używaj AV1 dla klientów obsługujących AV1 przez HLS, na serwerach i węzłach transkodowania ze sprzętowym koderem AV1. W pozostałych przypadkach odtwarzanie nadal korzysta z HEVC lub H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Gdy ta opcja jest włączona, transkodowanie używa AV1 dla klientów obsługujących AV1 przez HLS, na serwerach i węzłach transkodowania ze sprzętowym koderem AV1. Pozostałe transkodowania używają HEVC lub H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Zezwalaj na kodowanie HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Używaj HEVC dla klientów obsługujących HEVC przez HLS. Pozostali klienci nadal otrzymują H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Bufor wsteczny transkodowania",

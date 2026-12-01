@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "อนุญาตการแปลงรหัส 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "สร้างภาระหนักให้ฮาร์ดแวร์ส่วนใหญ่",
   "web.admin.settings.playback.transcoding.allowAv1": "อนุญาตการเข้ารหัส AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "ใช้ AV1 สำหรับไคลเอนต์ที่รองรับ AV1 ผ่าน HLS บนเซิร์ฟเวอร์และโหนดแปลงรหัสที่มีตัวเข้ารหัส AV1 แบบฮาร์ดแวร์ การเล่นอื่น ๆ ยังคงใช้ HEVC หรือ H.264",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "เมื่อเปิด การแปลงรหัสจะใช้ AV1 สำหรับไคลเอนต์ที่รองรับ AV1 ผ่าน HLS บนเซิร์ฟเวอร์และโหนดแปลงรหัสที่มีตัวเข้ารหัส AV1 แบบฮาร์ดแวร์ การแปลงรหัสอื่น ๆ ใช้ HEVC หรือ H.264",
   "web.admin.settings.playback.transcoding.allowHevc": "อนุญาตการเข้ารหัส HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "ใช้ HEVC สำหรับไคลเอ็นต์ที่รองรับ HEVC ผ่าน HLS ไคลเอ็นต์อื่นยังคงใช้ H.264",
   "web.admin.settings.playback.transcoding.backBuffer": "บัฟเฟอร์ย้อนหลังของการแปลงรหัส",

@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Cho phép chuyển mã 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Tải nặng trên hầu hết phần cứng.",
   "web.admin.settings.playback.transcoding.allowAv1": "Cho phép mã hóa AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Dùng AV1 cho các ứng dụng hỗ trợ AV1 qua HLS, trên máy chủ và node chuyển mã có bộ mã hóa AV1 phần cứng. Các lần phát khác vẫn dùng HEVC hoặc H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Khi bật, các lượt chuyển mã dùng AV1 cho ứng dụng hỗ trợ AV1 qua HLS, trên máy chủ và node chuyển mã có bộ mã hóa AV1 phần cứng. Các lượt chuyển mã khác dùng HEVC hoặc H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Cho phép mã hóa HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Dùng HEVC cho ứng dụng khách hỗ trợ HEVC qua HLS. Các ứng dụng khách khác vẫn dùng H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Bộ đệm phía sau khi chuyển mã",

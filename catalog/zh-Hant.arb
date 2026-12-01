@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "允許 4K 轉碼",
   "web.admin.settings.playback.transcoding.allow4kDescription": "對大多數硬體而言負載很重。",
   "web.admin.settings.playback.transcoding.allowAv1": "允許 AV1 編碼",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "在具備 AV1 硬體編碼器的伺服器和轉碼節點上，為支援透過 HLS 播放 AV1 的用戶端使用 AV1。其他播放仍會使用 HEVC 或 H.264。",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "開啟時，若伺服器或轉碼節點具備 AV1 硬體編碼器，轉碼會為支援透過 HLS 播放 AV1 的用戶端使用 AV1。其他轉碼則使用 HEVC 或 H.264。",
   "web.admin.settings.playback.transcoding.allowHevc": "允許 HEVC 編碼",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "為支援透過 HLS 播放 HEVC 的用戶端使用 HEVC。其他用戶端維持使用 H.264。",
   "web.admin.settings.playback.transcoding.backBuffer": "轉碼回溯緩衝",

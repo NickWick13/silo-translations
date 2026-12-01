@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Autoriser le transcodage 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Charge élevée sur la plupart des matériels.",
   "web.admin.settings.playback.transcoding.allowAv1": "Autoriser l’encodage AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Utilise AV1 pour les clients qui prennent en charge AV1 via HLS, sur les serveurs et les nœuds de transcodage dotés d’un encodeur AV1 matériel. Les autres lectures restent en HEVC ou H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Lorsque cette option est activée, les transcodages utilisent AV1 pour les clients qui prennent en charge AV1 via HLS, sur les serveurs et les nœuds de transcodage dotés d’un encodeur AV1 matériel. Les autres transcodages utilisent HEVC ou H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Autoriser l’encodage HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Utilise HEVC pour les clients qui prennent en charge HEVC via HLS. Les autres clients restent en H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Tampon arrière du transcodage",

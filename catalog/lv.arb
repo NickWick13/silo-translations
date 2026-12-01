@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Atļaut 4K pārkodēšanu",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Liela slodze lielākajai daļai aparatūras.",
   "web.admin.settings.playback.transcoding.allowAv1": "Atļaut AV1 kodēšanu",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Izmantot AV1 klientiem, kas atbalsta AV1, izmantojot HLS, serveros un pārkodēšanas mezglos ar aparatūras AV1 kodētāju. Pārējā atskaņošanā joprojām tiek izmantots HEVC vai H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Ja šis iestatījums ir ieslēgts, pārkodēšanā tiek izmantots AV1 klientiem, kas atbalsta AV1 ar HLS, serveros un pārkodēšanas mezglos ar aparatūras AV1 kodētāju. Citā pārkodēšanā tiek izmantots HEVC vai H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Atļaut HEVC kodēšanu",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Izmantot HEVC klientiem, kas atbalsta HEVC caur HLS. Citi klienti turpina izmantot H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Pārkodēšanas atpakaļējais buferis",

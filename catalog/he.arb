@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "התרת המרת קידוד של 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "עומס כבד על רוב החומרה.",
   "web.admin.settings.playback.transcoding.allowAv1": "התרת קידוד AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "שימוש ב-AV1 עבור לקוחות שתומכים ב-AV1 על גבי HLS, בשרתים ובצמתי המרת קידוד עם מקודד AV1 בחומרה. שאר ההפעלות נשארות ב-HEVC או ב-H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "כשהאפשרות מופעלת, המרות הקידוד משתמשות ב-AV1 עבור לקוחות שתומכים ב-AV1 על גבי HLS, בשרתים ובצמתי המרת קידוד עם מקודד AV1 בחומרה. המרות קידוד אחרות משתמשות ב-HEVC או ב-H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "התרת קידוד HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "שימוש ב-HEVC ללקוחות שתומכים ב-HEVC דרך HLS. לקוחות אחרים ממשיכים עם H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "מאגר זמני לאחור של המרת הקידוד",

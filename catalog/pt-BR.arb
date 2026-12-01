@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Permitir transcodificação em 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Carga pesada na maioria dos hardwares.",
   "web.admin.settings.playback.transcoding.allowAv1": "Permitir codificação AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Usa AV1 para clientes compatíveis com AV1 via HLS, em servidores e nós de transcodificação com codificador AV1 por hardware. As demais reproduções continuam em HEVC ou H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Quando ativado, as transcodificações usam AV1 para clientes compatíveis com AV1 via HLS, em servidores e nós de transcodificação com codificador AV1 por hardware. As demais transcodificações usam HEVC ou H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Permitir codificação em HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Usa HEVC para clientes compatíveis com HEVC via HLS. Os demais clientes continuam com H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Buffer anterior da transcodificação",

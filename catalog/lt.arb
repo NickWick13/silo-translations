@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Leisti perkoduoti 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Didelė apkrova daugumai aparatinės įrangos.",
   "web.admin.settings.playback.transcoding.allowAv1": "Leisti AV1 kodavimą",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Naudoti AV1 klientams, kurie palaiko AV1 per HLS, serveriuose ir perkodavimo mazguose su aparatiniu AV1 koduotuvu. Kitas atkūrimas išlaiko HEVC arba H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Kai įjungta, perkoduojant naudojamas AV1 klientams, kurie palaiko AV1 per HLS, serveriuose ir perkodavimo mazguose su aparatiniu AV1 koduotuvu. Kitais atvejais perkoduojant naudojamas HEVC arba H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Leisti HEVC kodavimą",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Naudoti HEVC klientams, kurie palaiko HEVC per HLS. Kiti klientai lieka su H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Perkodavimo atgalinis buferis",

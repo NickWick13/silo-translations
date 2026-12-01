@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "السماح بتحويل الترميز لـ 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "يشكّل حملًا ثقيلًا على معظم العتاد.",
   "web.admin.settings.playback.transcoding.allowAv1": "السماح بترميز AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "استخدم AV1 للعملاء الذين يدعمون AV1 عبر HLS، على الخوادم وعقد تحويل الترميز المزودة بمرمّز AV1 عتادي. يبقى التشغيل الآخر على HEVC أو H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "عند التفعيل، تستخدم عمليات تحويل الترميز AV1 للعملاء الذين يدعمون AV1 عبر HLS، على الخوادم وعقد تحويل الترميز المزودة بمرمّز AV1 عتادي. وتستخدم عمليات تحويل الترميز الأخرى HEVC أو H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "السماح بالترميز إلى HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "استخدام HEVC للعملاء الذين يدعمون HEVC عبر HLS. يبقى العملاء الآخرون على H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "المخزن المؤقت الخلفي لتحويل الترميز",

@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Dovoli prekodiranje 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Večino strojne opreme močno obremeni.",
   "web.admin.settings.playback.transcoding.allowAv1": "Dovoli kodiranje AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Uporabi AV1 za odjemalce, ki podpirajo AV1 prek HLS, na strežnikih in vozliščih za prekodiranje s strojnim kodirnikom AV1. Drugo predvajanje ohrani HEVC ali H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Ko je to vklopljeno, prekodiranje uporablja AV1 za odjemalce, ki podpirajo AV1 prek HLS, na strežnikih in vozliščih za prekodiranje s strojnim kodirnikom AV1. Drugo prekodiranje uporablja HEVC ali H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Dovoli kodiranje HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Uporabi HEVC za odjemalce, ki podpirajo HEVC prek HLS. Drugi odjemalci ostanejo pri H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Medpomnilnik prekodiranja za nazaj",

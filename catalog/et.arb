@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Luba 4K transkodeerimine",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Koormab enamikku riistvara tugevalt.",
   "web.admin.settings.playback.transcoding.allowAv1": "Luba AV1-kodeerimine",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Kasutage koodekit AV1 klientide jaoks, mis toetavad AV1-voogedastust HLS-i kaudu, serverites ja transkodeerimissõlmedes, millel on riistvaraline AV1-kooder. Muu esitus kasutab endiselt koodekit HEVC või H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Kui see on sees, kasutab transkodeerimine koodekit AV1 nende klientide jaoks, mis toetavad AV1-t HLS-i kaudu, serverites ja transkodeerimissõlmedes, millel on riistvaraline AV1-kooder. Muu transkodeerimine kasutab koodekit HEVC või H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Luba HEVC-kodeerimine",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "HEVC-d kasutatakse klientides, mis toetavad HEVC-d HLS-i kaudu. Muud kliendid kasutavad edasi H.264-t.",
   "web.admin.settings.playback.transcoding.backBuffer": "Transkodeerimise tagapuhver",

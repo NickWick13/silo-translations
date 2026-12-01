@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Tillåt omkodning av 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Hög belastning på de flesta hårdvaror.",
   "web.admin.settings.playback.transcoding.allowAv1": "Tillåt AV1-kodning",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Använd AV1 för klienter som stöder AV1 via HLS, på servrar och omkodningsnoder med en AV1-kodare i hårdvara. Annan uppspelning behåller HEVC eller H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "När det är på använder omkodningar AV1 för klienter som stöder AV1 via HLS, på servrar och omkodningsnoder med en AV1-kodare i hårdvara. Andra omkodningar använder HEVC eller H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Tillåt HEVC-kodning",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Använd HEVC för klienter som stöder HEVC via HLS. Andra klienter behåller H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Bakåtbuffert för omkodning",

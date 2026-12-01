@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "4K kod dönüştürmeye izin ver",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Çoğu donanımda ağır yük oluşturur.",
   "web.admin.settings.playback.transcoding.allowAv1": "AV1 kodlamaya izin ver",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Donanımsal AV1 kodlayıcısı olan sunucularda ve kod dönüştürme düğümlerinde, HLS üzerinden AV1 destekleyen istemciler için AV1 kullanın. Diğer oynatmalarda HEVC veya H.264 kullanılmaya devam eder.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Açık olduğunda, donanımsal AV1 kodlayıcısı olan sunucularda ve dönüştürme düğümlerinde, HLS üzerinden AV1 destekleyen istemciler için kod dönüştürmede AV1 kullanılır. Diğer kod dönüştürmelerde HEVC veya H.264 kullanılır.",
   "web.admin.settings.playback.transcoding.allowHevc": "HEVC kodlamaya izin ver",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "HLS üzerinden HEVC destekleyen istemciler için HEVC kullanılır. Diğer istemciler H.264 kullanmaya devam eder.",
   "web.admin.settings.playback.transcoding.backBuffer": "Kod dönüştürme geri arabelleği",

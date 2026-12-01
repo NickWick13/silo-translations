@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Izinkan transkode 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Beban berat bagi sebagian besar perangkat keras.",
   "web.admin.settings.playback.transcoding.allowAv1": "Izinkan encoding AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Gunakan AV1 untuk klien yang mendukung AV1 melalui HLS, di server dan node transkode yang memiliki encoder AV1 hardware. Pemutaran lainnya tetap menggunakan HEVC atau H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Jika aktif, transkode menggunakan AV1 untuk klien yang mendukung AV1 melalui HLS, di server dan node transkode yang memiliki encoder AV1 hardware. Transkode lainnya menggunakan HEVC atau H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Izinkan encoding HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Gunakan HEVC untuk klien yang mendukung HEVC melalui HLS. Klien lain tetap memakai H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Buffer mundur transkode",

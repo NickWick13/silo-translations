@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Να επιτρέπεται η διακωδικοποίηση 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Μεγάλη επιβάρυνση για τα περισσότερα συστήματα.",
   "web.admin.settings.playback.transcoding.allowAv1": "Να επιτρέπεται η κωδικοποίηση AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Χρήση AV1 για προγράμματα-πελάτες που υποστηρίζουν AV1 μέσω HLS, σε διακομιστές και κόμβους διακωδικοποίησης με κωδικοποιητή υλικού AV1. Η υπόλοιπη αναπαραγωγή διατηρεί το HEVC ή το H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Όταν η επιλογή είναι ενεργή, οι διακωδικοποιήσεις χρησιμοποιούν AV1 για προγράμματα-πελάτες που υποστηρίζουν AV1 μέσω HLS, σε διακομιστές και κόμβους διακωδικοποίησης με κωδικοποιητή υλικού AV1. Οι υπόλοιπες διακωδικοποιήσεις χρησιμοποιούν HEVC ή H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Να επιτρέπεται η κωδικοποίηση HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Χρήση HEVC για τα προγράμματα-πελάτες που υποστηρίζουν HEVC μέσω HLS. Τα άλλα προγράμματα-πελάτες διατηρούν το H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Πίσω προσωρινή μνήμη διακωδικοποίησης",

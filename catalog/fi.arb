@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Salli 4K-transkoodaus",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Kuormittaa useimpia laitteistoja raskaasti.",
   "web.admin.settings.playback.transcoding.allowAv1": "Salli AV1-koodaus",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Käytä AV1:tä asiakasohjelmille, jotka tukevat AV1:tä HLS:n kautta, palvelimilla ja transkoodaussolmuilla, joissa on AV1-laitteistokooderi. Muu toisto käyttää edelleen HEVC:tä tai H.264:ää.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Kun asetus on päällä, transkoodaus käyttää AV1:tä asiakasohjelmille, jotka tukevat AV1:tä HLS:n kautta, palvelimilla ja transkoodaussolmuilla, joissa on AV1-laitteistokooderi. Muu transkoodaus käyttää HEVC:tä tai H.264:ää.",
   "web.admin.settings.playback.transcoding.allowHevc": "Salli HEVC-koodaus",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Käytä HEVC:tä asiakasohjelmille, jotka tukevat HEVC:tä HLS:n kautta. Muut asiakasohjelmat käyttävät edelleen H.264:ää.",
   "web.admin.settings.playback.transcoding.backBuffer": "Transkoodauksen takapuskuri",

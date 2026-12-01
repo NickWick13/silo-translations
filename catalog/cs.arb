@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Povolit překódování 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Pro většinu hardwaru velká zátěž.",
   "web.admin.settings.playback.transcoding.allowAv1": "Povolit kódování AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Používat AV1 pro klienty, kteří podporují AV1 přes HLS, na serverech a uzlech pro překódování s hardwarovým kodérem AV1. Ostatní přehrávání zůstává u HEVC nebo H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Když je tato možnost zapnutá, překódování používá AV1 pro klienty, kteří podporují AV1 přes HLS, na serverech a uzlech pro překódování s hardwarovým kodérem AV1. Ostatní překódování používá HEVC nebo H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Povolit kódování HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Použít HEVC pro klienty, kteří podporují HEVC přes HLS. Ostatní klienti zůstanou u H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Zpětná vyrovnávací paměť překódování",

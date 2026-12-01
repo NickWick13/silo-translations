@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "4Kのトランスコードを許可",
   "web.admin.settings.playback.transcoding.allow4kDescription": "ほとんどのハードウェアで高い負荷がかかります。",
   "web.admin.settings.playback.transcoding.allowAv1": "AV1エンコードを許可",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "ハードウェアAV1エンコーダーを搭載したサーバーとトランスコードノードで、HLS経由のAV1に対応するクライアントにAV1を使用します。それ以外の再生ではHEVCまたはH.264のままです。",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "オンにすると、ハードウェアAV1エンコーダーを搭載したサーバーとトランスコードノードで、HLS経由のAV1に対応するクライアント向けのトランスコードにAV1を使用します。それ以外のトランスコードではHEVCまたはH.264を使用します。",
   "web.admin.settings.playback.transcoding.allowHevc": "HEVCエンコードを許可",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "HLSでHEVCに対応したクライアントにはHEVCを使用します。その他のクライアントはH.264のままです。",
   "web.admin.settings.playback.transcoding.backBuffer": "トランスコードのバックバッファー",

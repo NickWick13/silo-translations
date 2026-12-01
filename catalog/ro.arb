@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "Permiteți transcodarea 4K",
   "web.admin.settings.playback.transcoding.allow4kDescription": "Încărcare mare pentru majoritatea echipamentelor hardware.",
   "web.admin.settings.playback.transcoding.allowAv1": "Permiteți codarea AV1",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "Folosiți AV1 pentru clienții care acceptă AV1 prin HLS, pe serverele și nodurile de transcodare cu un encoder AV1 hardware. Restul redărilor rămân la HEVC sau H.264.",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "Când opțiunea este activată, transcodările folosesc AV1 pentru clienții care acceptă AV1 prin HLS, pe serverele și nodurile de transcodare cu un encoder AV1 hardware. Celelalte transcodări folosesc HEVC sau H.264.",
   "web.admin.settings.playback.transcoding.allowHevc": "Permiteți codarea HEVC",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "Se folosește HEVC pentru clienții care acceptă HEVC prin HLS. Ceilalți clienți păstrează H.264.",
   "web.admin.settings.playback.transcoding.backBuffer": "Buffer în urmă pentru transcodare",

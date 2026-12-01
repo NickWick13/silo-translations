@@ -13037,7 +13037,7 @@
   "web.admin.settings.playback.transcoding.allow4k": "4K ट्रांसकोडिंग की अनुमति दें",
   "web.admin.settings.playback.transcoding.allow4kDescription": "ज़्यादातर हार्डवेयर पर भारी लोड।",
   "web.admin.settings.playback.transcoding.allowAv1": "AV1 एन्कोडिंग की अनुमति",
-  "web.admin.settings.playback.transcoding.allowAv1Description": "हार्डवेयर AV1 एन्कोडर वाले सर्वर और ट्रांसकोड नोड पर, HLS के ज़रिए AV1 सपोर्ट करने वाले क्लाइंट के लिए AV1 इस्तेमाल करें। बाकी प्लेबैक में HEVC या H.264 ही रहता है।",
+  "web.admin.settings.playback.transcoding.allowAv1Description": "चालू होने पर, हार्डवेयर AV1 एन्कोडर वाले सर्वर और ट्रांसकोड नोड पर, HLS के ज़रिए AV1 सपोर्ट करने वाले क्लाइंट के लिए ट्रांसकोड में AV1 इस्तेमाल होता है। बाकी ट्रांसकोड में HEVC या H.264 इस्तेमाल होता है।",
   "web.admin.settings.playback.transcoding.allowHevc": "HEVC एन्कोडिंग की अनुमति दें",
   "web.admin.settings.playback.transcoding.allowHevcDescription": "जो क्लाइंट HLS पर HEVC सपोर्ट करते हैं, उनके लिए HEVC इस्तेमाल करें। दूसरे क्लाइंट H.264 पर रहते हैं।",
   "web.admin.settings.playback.transcoding.backBuffer": "ट्रांसकोड बैक बफ़र",
