@@ -48004,6 +48004,18 @@
       "roku"
     ]
   },
+  "upNext.finishedTitle": "You've finished {title}",
+  "@upNext.finishedTitle": {
+    "description": "Apple iOS and tvOS: headline on the player's Up Next screen when the series or movie that just ended has nothing after it. {title}: the series title for an episode, or the movie title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "upNext.heading": "Up Next",
   "@upNext.heading": {
     "description": "Heading of the Up Next panel on Roku, Android phone and Android TV, shown near the end of an episode above the next episode's card. Android phone shows it in capitals. Apple iOS/tvOS: eyebrow on the player's Up Next screen (shown in capitals).",
@@ -48134,6 +48146,13 @@
   "upNext.pickAnotherFailed": "Couldn't pick another.",
   "@upNext.pickAnotherFailed": {
     "description": "Notice shown when the Pick Another button failed to choose a new random item, on Roku, Android phone and TV, and in the web player's shuffle Playing Next screen. On Apple iOS, tvOS and macOS it appears in the Up Next panel during shuffle."
+  },
+  "upNext.pickFromOnDeck": "Pick something to watch next from On Deck.",
+  "@upNext.pickFromOnDeck": {
+    "description": "Apple tvOS: message on the player's Up Next screen after a movie ends, above the On Deck row of in-progress and next-up titles.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "upNext.picking": "Picking at random",
   "@upNext.picking": {
