@@ -122108,7 +122108,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.contribute_markers.description": "Sends eligible intros and credits detected on this server to providers with automatic sharing enabled, and manual corrections a save could not deliver to providers that accept corrections.",
+  "web.admin.tasks.task.contribute_markers.description": "Sends eligible intros and credits detected on this server to providers with automatic sharing enabled, and resends manual markers a save could not deliver.",
   "@web.admin.tasks.task.contribute_markers.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `contribute_markers`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
