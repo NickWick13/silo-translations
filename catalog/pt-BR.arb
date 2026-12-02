@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Limpar imagens de mídia removida",
   "web.admin.tasks.task.cleanup_task_history.description": "Remove o histórico antigo de execuções de tarefas em segundo plano",
   "web.admin.tasks.task.cleanup_task_history.name": "Limpar histórico de tarefas",
-  "web.admin.tasks.task.contribute_markers.description": "Envia as aberturas e os créditos qualificados detectados neste servidor aos provedores com compartilhamento automático ativado, além das correções manuais que um salvamento não conseguiu entregar aos provedores que aceitam correções.",
+  "web.admin.tasks.task.contribute_markers.description": "Envia as aberturas e os créditos qualificados detectados neste servidor aos provedores com compartilhamento automático ativado e reenvia os marcadores manuais que um salvamento não conseguiu entregar.",
   "web.admin.tasks.task.contribute_markers.name": "Compartilhar marcadores detectados",
   "web.admin.tasks.task.database_maintenance.description": "Remove logs de atividades e de políticas expirados, histórico de tarefas, eventos do Autoscan, sessões de login, solicitações de login de dispositivos, fluxos de login OAuth, eventos do índice de pesquisa e notificações, e prepara as próximas partições de log",
   "web.admin.tasks.task.database_maintenance.name": "Manutenção do banco de dados",

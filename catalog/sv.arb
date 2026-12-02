@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Rensa bilder för borttagna medier",
   "web.admin.tasks.task.cleanup_task_history.description": "Rensar gammal körningshistorik för bakgrundsuppgifter",
   "web.admin.tasks.task.cleanup_task_history.name": "Rensa uppgiftshistorik",
-  "web.admin.tasks.task.contribute_markers.description": "Skickar godkända intron och eftertexter som identifierats på den här servern till leverantörer med automatisk delning aktiverad, samt manuella korrigeringar som inte kunde levereras när de sparades till leverantörer som tar emot korrigeringar.",
+  "web.admin.tasks.task.contribute_markers.description": "Skickar godkända intron och eftertexter som identifierats på den här servern till leverantörer med automatisk delning aktiverad, och skickar om manuella markörer som inte kunde levereras när de sparades.",
   "web.admin.tasks.task.contribute_markers.name": "Dela identifierade markörer",
   "web.admin.tasks.task.database_maintenance.description": "Rensar utgångna aktivitets- och policyloggar, uppgiftshistorik, Autoscan-händelser, inloggningssessioner, inloggningsförfrågningar från enheter, OAuth-inloggningsflöden, sökindexhändelser och aviseringar, och förbereder kommande loggpartitioner",
   "web.admin.tasks.task.database_maintenance.name": "Databasunderhåll",

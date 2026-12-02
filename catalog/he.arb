@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "ניקוי תמונות של מדיה שהוסרה",
   "web.admin.tasks.task.cleanup_task_history.description": "מחיקת היסטוריה ישנה של הרצת משימות ברקע",
   "web.admin.tasks.task.cleanup_task_history.name": "ניקוי היסטוריית המשימות",
-  "web.admin.tasks.task.contribute_markers.description": "שליחת פתיחים וקרדיטים מתאימים שזוהו בשרת הזה לספקים שהשיתוף האוטומטי מופעל אצלם, ושליחת תיקונים ידניים ששמירה לא הצליחה למסור לספקים שמקבלים תיקונים.",
+  "web.admin.tasks.task.contribute_markers.description": "שליחת פתיחים וקרדיטים מתאימים שזוהו בשרת הזה לספקים שהשיתוף האוטומטי מופעל אצלם, ושליחה חוזרת של סימונים ידניים שלא נמסרו בעת השמירה.",
   "web.admin.tasks.task.contribute_markers.name": "שיתוף סמנים שזוהו",
   "web.admin.tasks.task.database_maintenance.description": "מחיקת יומני פעילות ומדיניות שפג תוקפם, היסטוריית משימות, אירועי Autoscan, סשנים של התחברות, בקשות התחברות ממכשירים, תהליכי התחברות OAuth, אירועי אינדקס החיפוש והתראות, והכנת מחיצות יומן עתידיות",
   "web.admin.tasks.task.database_maintenance.name": "תחזוקת מסד הנתונים",

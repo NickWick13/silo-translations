@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Dọn dẹp hình ảnh của nội dung đã xóa",
   "web.admin.tasks.task.cleanup_task_history.description": "Xóa bớt lịch sử thực thi tác vụ nền cũ",
   "web.admin.tasks.task.cleanup_task_history.name": "Dọn dẹp lịch sử tác vụ",
-  "web.admin.tasks.task.contribute_markers.description": "Gửi các đoạn mở đầu và đoạn danh đề đủ điều kiện được phát hiện trên máy chủ này đến các nhà cung cấp đã bật chia sẻ tự động, cùng các chỉnh sửa thủ công mà lần lưu không gửi được đến các nhà cung cấp chấp nhận chỉnh sửa.",
+  "web.admin.tasks.task.contribute_markers.description": "Gửi các đoạn mở đầu và đoạn danh đề đủ điều kiện được phát hiện trên máy chủ này đến các nhà cung cấp đã bật chia sẻ tự động, đồng thời gửi lại các điểm đánh dấu thủ công mà lần lưu không gửi được.",
   "web.admin.tasks.task.contribute_markers.name": "Chia sẻ điểm đánh dấu đã phát hiện",
   "web.admin.tasks.task.database_maintenance.description": "Xóa bớt nhật ký hoạt động và chính sách, lịch sử tác vụ, sự kiện Autoscan, phiên đăng nhập, yêu cầu đăng nhập thiết bị, quy trình đăng nhập OAuth, sự kiện chỉ mục tìm kiếm và thông báo đã hết hạn, đồng thời chuẩn bị các phân vùng nhật ký sắp tới",
   "web.admin.tasks.task.database_maintenance.name": "Bảo trì cơ sở dữ liệu",

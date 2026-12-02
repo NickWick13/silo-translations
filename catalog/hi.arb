@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "हटाए गए मीडिया की इमेज की सफ़ाई",
   "web.admin.tasks.task.cleanup_task_history.description": "बैकग्राउंड टास्क चलने का पुराना इतिहास हटाता है",
   "web.admin.tasks.task.cleanup_task_history.name": "टास्क इतिहास की सफ़ाई",
-  "web.admin.tasks.task.contribute_markers.description": "इस सर्वर पर पहचाने गए योग्य इंट्रो और क्रेडिट उन प्रोवाइडर को भेजता है जिनके लिए ऑटोमैटिक शेयरिंग चालू है, और वे मैन्युअल सुधार भी जिन्हें सेव करते समय सुधार स्वीकार करने वाले प्रोवाइडर तक नहीं पहुँचाया जा सका।",
+  "web.admin.tasks.task.contribute_markers.description": "इस सर्वर पर पहचाने गए योग्य इंट्रो और क्रेडिट उन प्रोवाइडर को भेजता है जिनके लिए ऑटोमैटिक शेयरिंग चालू है, और वे मैन्युअल मार्कर फिर से भेजता है जिन्हें सेव करते समय नहीं भेजा जा सका।",
   "web.admin.tasks.task.contribute_markers.name": "पहचाने गए मार्कर शेयर करना",
   "web.admin.tasks.task.database_maintenance.description": "समय-सीमा पार कर चुके गतिविधि और नीति लॉग, टास्क इतिहास, Autoscan इवेंट, लॉगिन सेशन, डिवाइस साइन-इन अनुरोध, OAuth साइन-इन फ़्लो, खोज इंडेक्स इवेंट और सूचनाएँ हटाता है, और आने वाले लॉग पार्टिशन तैयार करता है",
   "web.admin.tasks.task.database_maintenance.name": "डेटाबेस का रखरखाव",

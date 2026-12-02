@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Neteja d’imatges de contingut eliminat",
   "web.admin.tasks.task.cleanup_task_history.description": "Elimina l’historial antic d’execucions de tasques en segon pla",
   "web.admin.tasks.task.cleanup_task_history.name": "Neteja de l’historial de tasques",
-  "web.admin.tasks.task.contribute_markers.description": "Envia les introduccions i els crèdits aptes detectats en aquest servidor als proveïdors que tenen activada la compartició automàtica, i les correccions manuals que no s’han pogut lliurar en desar-les als proveïdors que accepten correccions.",
+  "web.admin.tasks.task.contribute_markers.description": "Envia les introduccions i els crèdits aptes detectats en aquest servidor als proveïdors que tenen activada la compartició automàtica, i torna a enviar els marcadors manuals que no s’han pogut lliurar en desar-los.",
   "web.admin.tasks.task.contribute_markers.name": "Compartició de marcadors detectats",
   "web.admin.tasks.task.database_maintenance.description": "Elimina els registres d’activitat i de polítiques, l’historial de tasques, els esdeveniments d’Autoscan, les sessions d’inici de sessió, les sol·licituds d’inici de sessió de dispositius, els fluxos d’inici de sessió OAuth, els esdeveniments de l’índex de cerca i les notificacions que han caducat, i prepara les properes particions dels registres",
   "web.admin.tasks.task.database_maintenance.name": "Manteniment de la base de dades",

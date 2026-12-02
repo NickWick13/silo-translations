@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Czyszczenie obrazów usuniętych multimediów",
   "web.admin.tasks.task.cleanup_task_history.description": "Usuwa starą historię wykonywania zadań w tle",
   "web.admin.tasks.task.cleanup_task_history.name": "Czyszczenie historii zadań",
-  "web.admin.tasks.task.contribute_markers.description": "Wysyła kwalifikujące się czołówki i napisy końcowe wykryte na tym serwerze do dostawców z włączonym automatycznym udostępnianiem, a ręczne poprawki, których nie udało się dostarczyć przy zapisie, do dostawców przyjmujących poprawki.",
+  "web.admin.tasks.task.contribute_markers.description": "Wysyła kwalifikujące się czołówki i napisy końcowe wykryte na tym serwerze do dostawców z włączonym automatycznym udostępnianiem oraz ponownie wysyła ręczne znaczniki, których nie udało się dostarczyć przy zapisie.",
   "web.admin.tasks.task.contribute_markers.name": "Udostępnianie wykrytych znaczników",
   "web.admin.tasks.task.database_maintenance.description": "Usuwa wygasłe logi aktywności i zasad, historię zadań, zdarzenia Autoscan, sesje logowania, żądania logowania z urządzeń, przepływy logowania OAuth, zdarzenia indeksu wyszukiwania i powiadomienia oraz przygotowuje nadchodzące partycje logów",
   "web.admin.tasks.task.database_maintenance.name": "Konserwacja bazy danych",

@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Eltávolított média képeinek tisztítása",
   "web.admin.tasks.task.cleanup_task_history.description": "Törli a háttérfeladatok régi futási előzményeit",
   "web.admin.tasks.task.cleanup_task_history.name": "Feladatelőzmények tisztítása",
-  "web.admin.tasks.task.contribute_markers.description": "Elküldi az ezen a szerveren észlelt, megosztható intrókat és stáblistákat az automatikus megosztást engedélyező szolgáltatóknak, valamint azokat a kézi javításokat, amelyeket mentéskor nem sikerült eljuttatni a javításokat fogadó szolgáltatóknak.",
+  "web.admin.tasks.task.contribute_markers.description": "Elküldi az ezen a szerveren észlelt, megosztható intrókat és stáblistákat azoknak a szolgáltatóknak, amelyeknél be van kapcsolva az automatikus megosztás, és újraküldi azokat a kézi jelölőket, amelyeket mentéskor nem sikerült eljuttatni.",
   "web.admin.tasks.task.contribute_markers.name": "Észlelt jelölők megosztása",
   "web.admin.tasks.task.database_maintenance.description": "Törli a lejárt tevékenység- és szabályzati naplókat, feladatelőzményeket, Autoscan-eseményeket, bejelentkezési munkameneteket, eszközbejelentkezési kéréseket, OAuth-bejelentkezési folyamatokat, keresésiindex-eseményeket és értesítéseket, valamint előkészíti a következő naplópartíciókat",
   "web.admin.tasks.task.database_maintenance.name": "Adatbázis-karbantartás",

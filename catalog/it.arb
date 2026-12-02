@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Pulizia immagini dei contenuti rimossi",
   "web.admin.tasks.task.cleanup_task_history.description": "Elimina la vecchia cronologia di esecuzione delle attività in background",
   "web.admin.tasks.task.cleanup_task_history.name": "Pulizia cronologia attività",
-  "web.admin.tasks.task.contribute_markers.description": "Invia le intro e i titoli di coda idonei rilevati su questo server ai provider con la condivisione automatica attiva, e le correzioni manuali che un salvataggio non è riuscito a consegnare ai provider che accettano correzioni.",
+  "web.admin.tasks.task.contribute_markers.description": "Invia le intro e i titoli di coda idonei rilevati su questo server ai provider con la condivisione automatica attiva e invia di nuovo i marcatori manuali che un salvataggio non è riuscito a consegnare.",
   "web.admin.tasks.task.contribute_markers.name": "Condivisione marcatori rilevati",
   "web.admin.tasks.task.database_maintenance.description": "Elimina log di attività e criteri scaduti, cronologia delle attività, eventi Autoscan, sessioni di accesso, richieste di accesso dei dispositivi, flussi di accesso OAuth, eventi dell’indice di ricerca e notifiche, e prepara le prossime partizioni dei log",
   "web.admin.tasks.task.database_maintenance.name": "Manutenzione del database",
