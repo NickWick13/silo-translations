@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "제거된 미디어 이미지 정리",
   "web.admin.tasks.task.cleanup_task_history.description": "오래된 백그라운드 작업 실행 기록을 정리해요.",
   "web.admin.tasks.task.cleanup_task_history.name": "작업 기록 정리",
-  "web.admin.tasks.task.contribute_markers.description": "이 서버에서 감지한 공유 가능한 인트로와 크레딧을 자동 공유가 켜진 제공자에게 보내고, 저장 시 전달하지 못한 수동 수정 사항을 수정을 받는 제공자에게 보내요.",
+  "web.admin.tasks.task.contribute_markers.description": "이 서버에서 감지한 공유 가능한 인트로와 크레딧을 자동 공유가 켜진 제공자에게 보내고, 저장할 때 전달하지 못한 수동 마커를 다시 보내요.",
   "web.admin.tasks.task.contribute_markers.name": "감지한 마커 공유",
   "web.admin.tasks.task.database_maintenance.description": "만료된 활동 및 정책 로그, 작업 기록, Autoscan 이벤트, 로그인 세션, 기기 로그인 요청, OAuth 로그인 흐름, 검색 인덱스 이벤트, 알림을 정리하고 다가오는 로그 파티션을 준비해요.",
   "web.admin.tasks.task.database_maintenance.name": "데이터베이스 유지 관리",

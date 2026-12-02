@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Noņemtās multivides attēlu tīrīšana",
   "web.admin.tasks.task.cleanup_task_history.description": "Dzēš vecu fona uzdevumu izpildes vēsturi",
   "web.admin.tasks.task.cleanup_task_history.name": "Uzdevumu vēstures tīrīšana",
-  "web.admin.tasks.task.contribute_markers.description": "Nosūta piemērotos šajā serverī noteiktos ievadus un titrus nodrošinātājiem, kuriem ir ieslēgta automātiskā kopīgošana, kā arī manuālos labojumus, kurus saglabāšanas laikā neizdevās nosūtīt nodrošinātājiem, kas pieņem labojumus.",
+  "web.admin.tasks.task.contribute_markers.description": "Nosūta piemērotos šajā serverī noteiktos ievadus un titrus nodrošinātājiem, kuriem ir ieslēgta automātiskā kopīgošana, un atkārtoti nosūta manuālās atzīmes, kuras saglabāšanas laikā neizdevās nosūtīt.",
   "web.admin.tasks.task.contribute_markers.name": "Noteikto marķieru kopīgošana",
   "web.admin.tasks.task.database_maintenance.description": "Dzēš novecojušos darbību un politiku žurnālus, uzdevumu vēsturi, Autoscan notikumus, pierakstīšanās sesijas, ierīču pierakstīšanās pieprasījumus, OAuth pierakstīšanās plūsmas, meklēšanas indeksa notikumus un paziņojumus, kā arī sagatavo nākamos žurnālu nodalījumus",
   "web.admin.tasks.task.database_maintenance.name": "Datubāzes uzturēšana",

@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Rydd opp i bilder for fjernede medier",
   "web.admin.tasks.task.cleanup_task_history.description": "Fjerner gammel kjøringshistorikk for bakgrunnsoppgaver",
   "web.admin.tasks.task.cleanup_task_history.name": "Rydd opp i oppgavehistorikken",
-  "web.admin.tasks.task.contribute_markers.description": "Sender kvalifiserte intro- og rulletekstmarkører oppdaget på denne serveren til leverandører med automatisk deling slått på, og manuelle rettelser som en lagring ikke kunne levere, til leverandører som tar imot rettelser.",
+  "web.admin.tasks.task.contribute_markers.description": "Sender kvalifiserte intro- og rulletekstmarkører som er oppdaget på denne serveren, til leverandører med automatisk deling slått på, og sender manuelle markører som en lagring ikke kunne levere, på nytt.",
   "web.admin.tasks.task.contribute_markers.name": "Del oppdagede markører",
   "web.admin.tasks.task.database_maintenance.description": "Fjerner utløpte aktivitets- og policylogger, oppgavehistorikk, Autoscan-hendelser, påloggingsøkter, påloggingsforespørsler fra enheter, OAuth-påloggingsflyter, hendelser for søkeindeksen og varsler, og forbereder kommende loggpartisjoner",
   "web.admin.tasks.task.database_maintenance.name": "Databasevedlikehold",

@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "清理已移除媒體的圖片",
   "web.admin.tasks.task.cleanup_task_history.description": "清除舊的背景任務執行歷史記錄",
   "web.admin.tasks.task.cleanup_task_history.name": "清理任務歷史記錄",
-  "web.admin.tasks.task.contribute_markers.description": "將此伺服器偵測到的合格片頭與片尾傳送至已啟用自動分享的提供者，並將儲存時未能傳送的手動修正傳送至接受修正的提供者。",
+  "web.admin.tasks.task.contribute_markers.description": "將此伺服器偵測到的合格片頭與片尾傳送至已啟用自動分享的提供者，並重新傳送儲存時未能送出的手動標記。",
   "web.admin.tasks.task.contribute_markers.name": "分享偵測到的標記",
   "web.admin.tasks.task.database_maintenance.description": "清除過期的活動與原則記錄、任務歷史記錄、Autoscan 事件、登入工作階段、裝置登入請求、OAuth 登入流程、搜尋索引事件和通知，並準備即將使用的記錄分割區",
   "web.admin.tasks.task.database_maintenance.name": "資料庫維護",

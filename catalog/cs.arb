@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Vyčistit obrázky odebraných médií",
   "web.admin.tasks.task.cleanup_task_history.description": "Odstraňuje starou historii spouštění úloh na pozadí",
   "web.admin.tasks.task.cleanup_task_history.name": "Vyčištění historie úloh",
-  "web.admin.tasks.task.contribute_markers.description": "Odesílá způsobilé úvody a závěrečné titulky rozpoznané na tomto serveru poskytovatelům se zapnutým automatickým sdílením a ruční opravy, které se při uložení nepodařilo doručit, poskytovatelům, kteří opravy přijímají.",
+  "web.admin.tasks.task.contribute_markers.description": "Odesílá způsobilé úvody a závěrečné titulky rozpoznané na tomto serveru poskytovatelům se zapnutým automatickým sdílením a znovu odesílá ruční značky, které se při uložení nepodařilo doručit.",
   "web.admin.tasks.task.contribute_markers.name": "Sdílet rozpoznané značky",
   "web.admin.tasks.task.database_maintenance.description": "Odstraňuje prošlé protokoly aktivit a zásad, historii úloh, události Autoscan, přihlašovací relace, žádosti o přihlášení zařízení, přihlašovací toky OAuth, události indexu vyhledávání a oznámení a připravuje nadcházející oddíly protokolů",
   "web.admin.tasks.task.database_maintenance.name": "Údržba databáze",

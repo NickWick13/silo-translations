@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Bersihkan gambar media yang dihapus",
   "web.admin.tasks.task.cleanup_task_history.description": "Memangkas riwayat eksekusi tugas latar belakang yang lama",
   "web.admin.tasks.task.cleanup_task_history.name": "Bersihkan riwayat tugas",
-  "web.admin.tasks.task.contribute_markers.description": "Mengirim intro dan kredit yang memenuhi syarat yang terdeteksi di server ini ke penyedia yang mengaktifkan berbagi otomatis, serta koreksi manual yang tidak dapat dikirim saat disimpan ke penyedia yang menerima koreksi.",
+  "web.admin.tasks.task.contribute_markers.description": "Mengirim intro dan kredit yang memenuhi syarat dan terdeteksi di server ini ke penyedia yang mengaktifkan berbagi otomatis, serta mengirim ulang penanda manual yang tidak dapat dikirim saat disimpan.",
   "web.admin.tasks.task.contribute_markers.name": "Bagikan penanda yang terdeteksi",
   "web.admin.tasks.task.database_maintenance.description": "Memangkas log aktivitas dan kebijakan, riwayat tugas, peristiwa Autoscan, sesi login, permintaan masuk perangkat, alur masuk OAuth, peristiwa indeks pencarian, dan notifikasi yang kedaluwarsa, serta menyiapkan partisi log mendatang",
   "web.admin.tasks.task.database_maintenance.name": "Pemeliharaan database",

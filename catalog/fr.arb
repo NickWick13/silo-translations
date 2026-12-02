@@ -14640,7 +14640,7 @@
   "web.admin.tasks.task.cleanup_removed_media_images.name": "Nettoyer les images des médias retirés",
   "web.admin.tasks.task.cleanup_task_history.description": "Supprime l’ancien historique d’exécution des tâches en arrière-plan",
   "web.admin.tasks.task.cleanup_task_history.name": "Nettoyer l’historique des tâches",
-  "web.admin.tasks.task.contribute_markers.description": "Envoie les génériques de début et de fin admissibles détectés sur ce serveur aux fournisseurs dont le partage automatique est activé, ainsi que les corrections manuelles qu’un enregistrement n’a pas pu transmettre aux fournisseurs qui acceptent les corrections.",
+  "web.admin.tasks.task.contribute_markers.description": "Envoie les génériques de début et de fin admissibles détectés sur ce serveur aux fournisseurs dont le partage automatique est activé, et renvoie les marqueurs manuels qu’un enregistrement n’a pas pu transmettre.",
   "web.admin.tasks.task.contribute_markers.name": "Partager les marqueurs détectés",
   "web.admin.tasks.task.database_maintenance.description": "Supprime les journaux d’activité et de stratégie expirés, l’historique des tâches, les événements Autoscan, les sessions de connexion, les demandes de connexion d’appareil, les flux de connexion OAuth, les événements de l’index de recherche et les notifications, et prépare les prochaines partitions de journal",
   "web.admin.tasks.task.database_maintenance.name": "Maintenance de la base de données",
