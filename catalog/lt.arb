@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Buferis į priekį",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Pilni grojaraščiai kopijuojamam vaizdo įrašui",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Eksperimentinė funkcija. Iš anksto pagal pagrindinius kadrus sukuria visą vaizdo kopijavimo grojaraštį, o ne pildo jį atkūrimo metu. Padeda išvengti „Safari“ strigimo atkūrimo viduryje; persukus toli į priekį, kopijavimas pradedamas iš naujo nuo tos vietos.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Pilni grojaraščiai kopijuojamam vaizdo įrašui MPEG-TS formatu",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Eksperimentinis nustatymas. Tas pats taikoma vaizdo įrašams, kuriuos „Silo“ kopijuoja į MPEG-TS – šį formatą leidžia „Roku“ programa. Tada „Roku“ pradeda leisti nuo pradžios, o ne nuo kelių sekundžių.",
   "web.admin.settings.playback.transcoding.dir": "Perkodavimo katalogas",
   "web.admin.settings.playback.transcoding.dirDescription": "Naudokite greitą vietinę saugyklą su laisvos vietos atsarga. Palikite tuščią, kad būtų naudojamas {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Vaizdo įrašų perkodavimas",

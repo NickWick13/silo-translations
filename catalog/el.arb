@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Προσωρινή μνήμη μπροστά",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Πλήρεις λίστες αναπαραγωγής για αντιγραμμένο βίντεο",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Πειραματικό. Δημιουργεί εξαρχής ολόκληρη τη λίστα αναπαραγωγής αντιγραφής βίντεο από τα καρέ-κλειδιά, αντί να την επεκτείνει κατά την αναπαραγωγή. Βοηθά στην αποφυγή παγώματος του Safari στη μέση της αναπαραγωγής. Η μετάβαση πολύ μπροστά ξεκινά ξανά την αντιγραφή από εκεί.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Πλήρεις λίστες αναπαραγωγής για αντιγραμμένο βίντεο σε MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Πειραματική επιλογή. Κάνει το ίδιο για βίντεο που το Silo αντιγράφει σε MPEG-TS, τη μορφή που αναπαράγει η εφαρμογή Roku. Έτσι, το Roku ξεκινά από την αρχή αντί για μερικά δευτερόλεπτα αργότερα.",
   "web.admin.settings.playback.transcoding.dir": "Φάκελος διακωδικοποίησης",
   "web.admin.settings.playback.transcoding.dirDescription": "Χρησιμοποιήστε γρήγορο τοπικό αποθηκευτικό χώρο με άφθονο ελεύθερο χώρο. Αφήστε το κενό για χρήση της διαδρομής {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Διακωδικοποίηση βίντεο",

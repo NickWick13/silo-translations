@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Bufor do przodu",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Pełne playlisty dla kopiowanego wideo",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Funkcja eksperymentalna. Tworzy pełną playlistę kopiowanego wideo od razu na podstawie klatek kluczowych zamiast rozszerzać ją w trakcie odtwarzania. Pomaga zapobiegać zawieszaniu się Safari podczas odtwarzania; przewinięcie daleko do przodu uruchamia kopiowanie od tego miejsca.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Pełne playlisty dla kopiowanego wideo w MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Eksperymentalne. To samo dla wideo, które Silo kopiuje do formatu MPEG-TS, odtwarzanego przez aplikację Roku. Urządzenie Roku zaczyna wtedy odtwarzanie od początku, a nie kilka sekund później.",
   "web.admin.settings.playback.transcoding.dir": "Katalog transkodowania",
   "web.admin.settings.playback.transcoding.dirDescription": "Użyj szybkiego dysku lokalnego z zapasem miejsca. Pozostaw puste, aby użyć ścieżki {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Transkodowanie wideo",

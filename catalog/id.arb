@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Buffer ke depan",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Playlist lengkap untuk video yang disalin",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Eksperimental. Membuat playlist salinan video secara lengkap sejak awal dari keyframe, bukan menambahkannya selama pemutaran. Membantu mencegah Safari macet di tengah pemutaran; melompat jauh ke depan akan memulai ulang penyalinan dari posisi itu.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Playlist lengkap untuk video yang disalin dalam MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Eksperimental. Sama seperti opsi di atas, untuk video yang disalin Silo ke MPEG-TS, yang diputar aplikasi Roku. Dengan begitu, Roku mulai dari awal, bukan dari beberapa detik setelahnya.",
   "web.admin.settings.playback.transcoding.dir": "Direktori transkode",
   "web.admin.settings.playback.transcoding.dirDescription": "Gunakan penyimpanan lokal yang cepat dengan ruang yang cukup. Kosongkan untuk menggunakan {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Transkode video",

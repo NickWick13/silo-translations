@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "التخزين المؤقت المسبق",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "قوائم تشغيل كاملة للفيديو المنسوخ",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "تجريبي. يبني قائمة تشغيل نسخ الفيديو الكاملة مسبقًا من الإطارات المفتاحية بدلًا من توسيعها أثناء التشغيل. يساعد على منع تجمّد Safari في منتصف التشغيل؛ ويعيد التنقل بعيدًا إلى الأمام بدء النسخ من تلك النقطة.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "قوائم تشغيل كاملة للفيديو المنسوخ بتنسيق MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "تجريبي. الإعداد نفسه للفيديو الذي ينسخه Silo إلى MPEG-TS، وهو ما يشغّله تطبيق Roku. عندها يبدأ Roku التشغيل من البداية بدلًا من بعد عدة ثوانٍ.",
   "web.admin.settings.playback.transcoding.dir": "دليل تحويل الترميز",
   "web.admin.settings.playback.transcoding.dirDescription": "استخدم تخزينًا محليًا سريعًا بمساحة كافية. اتركه فارغًا لاستخدام {path}.",
   "web.admin.settings.playback.transcoding.enabled": "تحويل ترميز الفيديو",

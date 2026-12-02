@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "İleri arabellek",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Kopyalanan video için tam oynatma listeleri",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Deneysel. Oynatma sırasında büyütmek yerine video kopyalama oynatma listesinin tamamını anahtar karelerden baştan oluşturur. Safari’nin oynatma ortasında donmasını önlemeye yardımcı olur; çok ileri sarma işlemi kopyalamayı oradan yeniden başlatır.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "MPEG-TS biçiminde kopyalanan video için tam oynatma listeleri",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Deneysel. Aynı işlemi, Silo’nun MPEG-TS biçimine kopyaladığı videolara uygular; Roku uygulaması bu videoları oynatır. Böylece Roku birkaç saniye ileriden değil, en baştan başlar.",
   "web.admin.settings.playback.transcoding.dir": "Kod dönüştürme dizini",
   "web.admin.settings.playback.transcoding.dirDescription": "Bol boş alanı olan hızlı yerel depolama kullanın. {path} yolunu kullanmak için boş bırakın.",
   "web.admin.settings.playback.transcoding.enabled": "Video kod dönüştürme",

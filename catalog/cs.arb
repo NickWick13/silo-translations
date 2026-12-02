@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Načítat dopředu",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Úplné playlisty pro kopírované video",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Experimentální. Celý playlist pro kopírování videa se sestaví předem podle klíčových snímků, místo aby rostl během přehrávání. Pomáhá zabránit zamrzání Safari během přehrávání; posunutí daleko dopředu spustí kopírování znovu od daného místa.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Úplné playlisty pro kopírované video v MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Experimentální. Totéž pro video, které Silo kopíruje do formátu MPEG-TS, jenž přehrává aplikace Roku. Roku pak začne přehrávat od začátku, ne až o několik sekund později.",
   "web.admin.settings.playback.transcoding.dir": "Adresář pro překódování",
   "web.admin.settings.playback.transcoding.dirDescription": "Použijte rychlé místní úložiště s dostatkem volného místa. Ponechte prázdné, chcete-li použít {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Překódování videa",

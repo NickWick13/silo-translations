@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Buffer à frente",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Playlists completas para vídeo copiado",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Experimental. Gera a playlist completa de cópia de vídeo antecipadamente a partir dos quadros-chave em vez de ampliá-la durante a reprodução. Ajuda a evitar que o Safari trave no meio da reprodução; avançar muito à frente reinicia a cópia a partir desse ponto.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Playlists completas para vídeo copiado em MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Experimental. Faz o mesmo para o vídeo que o Silo copia em MPEG-TS, formato reproduzido pelo app do Roku. Assim, o Roku começa do início em vez de vários segundos depois.",
   "web.admin.settings.playback.transcoding.dir": "Diretório de transcodificação",
   "web.admin.settings.playback.transcoding.dirDescription": "Use um armazenamento local rápido e com bastante espaço livre. Deixe em branco para usar {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Transcodificação de vídeo",
