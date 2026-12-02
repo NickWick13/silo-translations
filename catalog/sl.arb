@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Medpomnilnik vnaprej",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Popolni seznami predvajanja za kopiran video",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Poskusno. Že vnaprej sestavi celoten seznam predvajanja za kopiranje videa na podlagi ključnih sličic, namesto da bi ga dopolnjeval med predvajanjem. Pomaga preprečiti zamrzovanje brskalnika Safari sredi predvajanja; previjanje daleč naprej znova začne kopiranje od tam.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Popolni seznami predvajanja za kopirani video v MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Eksperimentalno. Enako velja za video, ki ga Silo kopira v format MPEG-TS, ki ga predvaja aplikacija Roku. Roku nato začne predvajanje na začetku namesto nekaj sekund pozneje.",
   "web.admin.settings.playback.transcoding.dir": "Mapa za prekodiranje",
   "web.admin.settings.playback.transcoding.dirDescription": "Uporabite hitro lokalno shrambo z dovolj prostora. Pustite prazno, da se uporabi {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Prekodiranje videa",

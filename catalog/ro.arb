@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Buffer înainte",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Playlisturi complete pentru video copiat",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Experimental. Construiește dinainte întregul playlist de copiere video din cadrele cheie, în loc să îl extindă în timpul redării. Ajută la prevenirea blocării Safari la jumătatea redării; derularea mult înainte repornește copierea din acel punct.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Liste de redare complete pentru conținutul video copiat în MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Opțiune experimentală. Același comportament pentru conținutul video pe care Silo îl copiază în MPEG-TS, formatul redat de aplicația Roku. Astfel, aplicația Roku redă de la început, în loc să sară peste primele câteva secunde.",
   "web.admin.settings.playback.transcoding.dir": "Dosar de transcodare",
   "web.admin.settings.playback.transcoding.dirDescription": "Folosiți un spațiu de stocare local rapid, cu loc suficient. Lăsați gol pentru a folosi {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Transcodare video",

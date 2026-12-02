@@ -13169,6 +13169,8 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "מאגר זמני קדימה",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "רשימות השמעה מלאות לווידאו מועתק",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "ניסיוני. בונה מראש את רשימת ההשמעה המלאה להעתקת הווידאו לפי פריימי המפתח במקום להגדיל אותה במהלך ההפעלה. עוזר למנוע מ-Safari לקפוא באמצע ההפעלה; מעבר רחוק קדימה מתחיל את ההעתקה מחדש מאותה נקודה.",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "רשימות השמעה מלאות לווידאו מועתק ב-MPEG-TS",
+  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "ניסיוני. כמו בהגדרה הקודמת, עבור וידאו ש-Silo מעתיק לפורמט MPEG-TS, הפורמט שאפליקציית Roku מפעילה. כך ההפעלה ב-Roku מתחילה מההתחלה ולא כמה שניות פנימה.",
   "web.admin.settings.playback.transcoding.dir": "תיקיית המרת הקידוד",
   "web.admin.settings.playback.transcoding.dirDescription": "יש להשתמש באחסון מקומי מהיר עם מקום פנוי בשפע. אפשר להשאיר ריק כדי להשתמש בנתיב {path}.",
   "web.admin.settings.playback.transcoding.enabled": "המרת קידוד של וידאו",
