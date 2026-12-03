@@ -124494,6 +124494,13 @@
       "web"
     ]
   },
+  "web.admin.users.detail.access.groupManagement.loadFailed": "Couldn’t load what sets this access group.",
+  "@web.admin.users.detail.access.groupManagement.loadFailed": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: error when reading whether a sign-in provider's group rules or an administrator sets the group failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.users.detail.access.groupManagement.managedByRule": "Set by {provider}’s group rules: {group}.",
   "@web.admin.users.detail.access.groupManagement.managedByRule": {
     "description": "Web admin, account page, Access & limits tab, under the account's access group: a rule matched. {provider} is the sign-in provider's name; {group} the access group the rules give.",
@@ -124558,6 +124565,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.retry": "Try again",
+  "@web.admin.users.detail.access.groupManagement.retry": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: link button shown after the loadFailed error that reads it again.",
     "x-platforms": [
       "web"
     ]
