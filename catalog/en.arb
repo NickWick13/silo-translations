@@ -96902,6 +96902,20 @@
       "web"
     ]
   },
+  "web.admin.plugins.hooks.plugins.repository.testFailed": "Could not test repository connection.",
+  "@web.admin.plugins.hooks.plugins.repository.testFailed": {
+    "description": "Web admin, Plugins pages: error toast when testing a plugin repository connection fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.hooks.plugins.repository.testSelectProfile": "Select an administrator profile before testing a repository.",
+  "@web.admin.plugins.hooks.plugins.repository.testSelectProfile": {
+    "description": "Web admin, Plugins pages: error toast when testing a plugin repository with no administrator profile selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.hooks.plugins.repository.updateSelectProfile": "Select an administrator profile before updating a repository.",
   "@web.admin.plugins.hooks.plugins.repository.updateSelectProfile": {
     "description": "Web admin, Plugins pages: error toast when a plugin repository is changed with no administrator profile selected.",
@@ -97417,6 +97431,111 @@
       "web"
     ]
   },
+  "web.admin.plugins.repositories.addTitle": "Add plugin repository",
+  "@web.admin.plugins.repositories.addTitle": {
+    "description": "Web admin, Plugins page, Repositories dialog: heading when adding a new plugin repository.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authConfiguredBadge": "Authenticated",
+  "@web.admin.plugins.repositories.authConfiguredBadge": {
+    "description": "Web admin, Plugins page, Repositories panel: badge or accessible label indicating a repository has saved credentials.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authHintCatalog": "Sent as an Authorization: Bearer header to the repository host.",
+  "@web.admin.plugins.repositories.authHintCatalog": {
+    "description": "Web admin, Plugins page, Repositories dialog: helper text explaining how token authentication is sent for a JSON catalog URL.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authHintForgejoGitea": "Use a Forgejo or Gitea access token with read:repository scope.",
+  "@web.admin.plugins.repositories.authHintForgejoGitea": {
+    "description": "Web admin, Plugins page, Repositories dialog: helper text explaining the required token scope for Forgejo or Gitea repositories.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authHintGithub": "Use a GitHub fine-grained personal access token with Contents: Read-only access.",
+  "@web.admin.plugins.repositories.authHintGithub": {
+    "description": "Web admin, Plugins page, Repositories dialog: helper text explaining the required token permission for GitHub repositories.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authHintGitlab": "Use a GitLab Project, Group, or Personal Access Token with Reporter role and read_api scope (Deploy Tokens do not support the Releases API).",
+  "@web.admin.plugins.repositories.authHintGitlab": {
+    "description": "Web admin, Plugins page, Repositories dialog: helper text explaining the required token role and scope for GitLab repositories.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authPasswordLabel": "Password or token",
+  "@web.admin.plugins.repositories.authPasswordLabel": {
+    "description": "Web admin, Plugins page, Repositories dialog: label for the password or token input when HTTP Basic authentication is selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTokenHostChangedHint": "The repository host changed. Re-enter the credential to save.",
+  "@web.admin.plugins.repositories.authTokenHostChangedHint": {
+    "description": "Web admin, Plugins page, Repositories dialog: warning shown when editing a repository to a different host with saved authentication.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTokenKeepPlaceholder": "Leave blank to keep saved credential",
+  "@web.admin.plugins.repositories.authTokenKeepPlaceholder": {
+    "description": "Web admin, Plugins page, Repositories dialog: placeholder on the token input when editing a repository that already has a stored credential.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTokenLabel": "Access token",
+  "@web.admin.plugins.repositories.authTokenLabel": {
+    "description": "Web admin, Plugins page, Repositories dialog: label for the access token input when token authentication is selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTypeBasic": "HTTP Basic",
+  "@web.admin.plugins.repositories.authTypeBasic": {
+    "description": "Web admin, Plugins page, Repositories dialog: authentication option using an HTTP Basic username and password.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTypeLabel": "Authentication",
+  "@web.admin.plugins.repositories.authTypeLabel": {
+    "description": "Web admin, Plugins page, Repositories dialog: label for the authentication mode selector.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTypeNone": "None (public)",
+  "@web.admin.plugins.repositories.authTypeNone": {
+    "description": "Web admin, Plugins page, Repositories dialog: authentication option for public repositories with no credentials.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authTypeToken": "Access token",
+  "@web.admin.plugins.repositories.authTypeToken": {
+    "description": "Web admin, Plugins page, Repositories dialog: authentication option using a bearer or forge access token.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.authUsernameLabel": "Username",
+  "@web.admin.plugins.repositories.authUsernameLabel": {
+    "description": "Web admin, Plugins page, Repositories dialog: label for the HTTP Basic username input.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.repositories.description": "Where Silo finds plugins.",
   "@web.admin.plugins.repositories.description": {
     "description": "Web admin, Plugins page, Repositories panel: explanation under the heading.",
@@ -97424,9 +97543,42 @@
       "web"
     ]
   },
+  "web.admin.plugins.repositories.dialogDescription": "Add a Silo catalog index URL or a direct GitHub, GitLab, Forgejo, or Gitea plugin repository for automatic updates.",
+  "@web.admin.plugins.repositories.dialogDescription": {
+    "description": "Web admin, Plugins page, Repositories dialog: short explanation under the dialog heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.repositories.disable": "Disable",
   "@web.admin.plugins.repositories.disable": {
     "description": "Web admin, Plugins page, Repositories panel: button that turns a repository off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.edit": "Edit",
+  "@web.admin.plugins.repositories.edit": {
+    "description": "Web admin, Plugins page, Repositories panel: button label to edit a repository.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.editNamed": "Edit {name}",
+  "@web.admin.plugins.repositories.editNamed": {
+    "description": "Web admin, Plugins page, Repositories panel: accessible label of the button that edits a repository. {name}: the repository's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.editTitle": "Edit plugin repository",
+  "@web.admin.plugins.repositories.editTitle": {
+    "description": "Web admin, Plugins page, Repositories dialog: heading when editing an existing plugin repository.",
     "x-platforms": [
       "web"
     ]
@@ -97441,6 +97593,13 @@
   "web.admin.plugins.repositories.enable": "Enable",
   "@web.admin.plugins.repositories.enable": {
     "description": "Web admin, Plugins page, Repositories panel: button that turns a repository on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.forgeHint": "Silo reads releases containing platform binaries (for example, plugin-linux-amd64), checksums.txt, and manifest.json (attached to the release or in the repository at the release tag).",
+  "@web.admin.plugins.repositories.forgeHint": {
+    "description": "Web admin, Plugins page, Repositories dialog: helper text under the URL field for direct GitHub, GitLab, Forgejo, and Gitea plugin repositories.",
     "x-platforms": [
       "web"
     ]
@@ -97485,9 +97644,65 @@
       "web"
     ]
   },
+  "web.admin.plugins.repositories.sourceTypeCatalog": "Catalog index (JSON)",
+  "@web.admin.plugins.repositories.sourceTypeCatalog": {
+    "description": "Web admin, Plugins page, Repositories dialog: source type option for a Silo JSON catalog index URL.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.sourceTypeForgejo": "Forgejo repository",
+  "@web.admin.plugins.repositories.sourceTypeForgejo": {
+    "description": "Web admin, Plugins page, Repositories dialog: source type option for a direct Forgejo plugin repository.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.sourceTypeGitea": "Gitea repository",
+  "@web.admin.plugins.repositories.sourceTypeGitea": {
+    "description": "Web admin, Plugins page, Repositories dialog: source type option for a direct Gitea plugin repository.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.sourceTypeGithub": "GitHub repository",
+  "@web.admin.plugins.repositories.sourceTypeGithub": {
+    "description": "Web admin, Plugins page, Repositories dialog: source type option for a direct GitHub plugin repository.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.sourceTypeGitlab": "GitLab repository",
+  "@web.admin.plugins.repositories.sourceTypeGitlab": {
+    "description": "Web admin, Plugins page, Repositories dialog: source type option for a direct GitLab plugin repository.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.sourceTypeLabel": "Source type",
+  "@web.admin.plugins.repositories.sourceTypeLabel": {
+    "description": "Web admin, Plugins page, Repositories dialog: label for the repository source type selector.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.repositories.submit": "Add",
   "@web.admin.plugins.repositories.submit": {
     "description": "Web admin, Plugins page, Repositories panel: button that adds the repository typed in the form.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.testConnection": "Test connection",
+  "@web.admin.plugins.repositories.testConnection": {
+    "description": "Web admin, Plugins page, Repositories dialog: button that tests reachability, authentication, and plugin discovery before saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.repositories.testingConnection": "Testing…",
+  "@web.admin.plugins.repositories.testingConnection": {
+    "description": "Web admin, Plugins page, Repositories dialog: button label shown while a repository connection test is running.",
     "x-platforms": [
       "web"
     ]
