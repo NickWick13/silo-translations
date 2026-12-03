@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Hooajaloendite värskendamine",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Värskendab viimati eetris olnud osa kuupäeva sarjadel, mille järgmine teadaolev osa on eetrisse jõudnud.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Sarjade eetrikuupäevade värskendamine",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Loendab, mitu profiili on viimase 180 päeva jooksul iga pealkirja vaadanud; selle järgi järjestatakse vaates „Valige, mida armastate“ pakutavad pealkirjad",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Maitsevalija järjestuse värskendamine",
   "web.admin.tasks.task.refresh_trending_discover.description": "Värskendab salvestatud väliseid populaarsuse loendeid (TMDB) Avalehe populaarse sisu avastamise jaotiste ja kalendri vaate „Populaarne“ jaoks",
   "web.admin.tasks.task.refresh_trending_discover.name": "Populaarse sisu avastamise värskendamine",
   "web.admin.tasks.task.release_stored_artwork.description": "Kui teenusepakkujate pilte salvestusruumi ei salvestata, suunab salvestatud pildid tagasi nende teenusepakkujatele ja lisab järjekorda värskendused piltidele, mida saab asendada ainult teenusepakkuja",

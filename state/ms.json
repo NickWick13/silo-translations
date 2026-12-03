@@ -88738,6 +88738,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": {
+    "source": "bffb97f51801f5af",
+    "value": "06e7424d9c5ca27b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": {
+    "source": "91ea1166c20467a2",
+    "value": "76716049931e909a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.tasks.task.refresh_trending_discover.description": {
     "source": "017bde39bc0ad2b4",
     "value": "6fd9f2e0b8aac61e",

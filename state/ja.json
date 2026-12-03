@@ -88727,6 +88727,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": {
+    "source": "bffb97f51801f5af",
+    "value": "fd07a517279b08a4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": {
+    "source": "91ea1166c20467a2",
+    "value": "9e9398ee7e436243",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.tasks.task.refresh_trending_discover.description": {
     "source": "017bde39bc0ad2b4",
     "value": "5f0ad55545b8d5bd",

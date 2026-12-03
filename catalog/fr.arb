@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Actualiser les listes saisonnières",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Met à jour la date du dernier épisode diffusé des séries dont le prochain épisode connu a été diffusé.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Actualiser les dates de diffusion des séries",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Compte le nombre de profils ayant regardé chaque titre au cours des 180 derniers jours, ce qui détermine l’ordre des titres proposés dans « Choisissez ce que vous aimez »",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Actualiser le classement du sélecteur de goûts",
   "web.admin.tasks.task.refresh_trending_discover.description": "Actualise les listes de tendances externes enregistrées (TMDB) pour les sections Tendances de Découvrir de l’Accueil et la vue Tendances du calendrier",
   "web.admin.tasks.task.refresh_trending_discover.name": "Actualiser les tendances de Découvrir",
   "web.admin.tasks.task.release_stored_artwork.description": "Tant que les illustrations des fournisseurs ne sont pas enregistrées dans le stockage, redirige les illustrations stockées vers leurs fournisseurs et met en file d’attente des actualisations pour les illustrations que seul un fournisseur peut remplacer",

@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Actualització de les llistes de temporada",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Actualitza la data de l’últim episodi emès de les sèries el següent episodi conegut de les quals ja s’ha emès.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Actualització de les dates d’emissió de les sèries",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Compta quants perfils han vist cada títol en els últims 180 dies, cosa que determina l’ordre dels títols que s’ofereixen a Tria el que t’encanta",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Actualització de la classificació del selector de gustos",
   "web.admin.tasks.task.refresh_trending_discover.description": "Actualitza les llistes de tendències externes desades (TMDB) per a les seccions de Descobreix de tendències d’Inici i la vista Tendències del calendari",
   "web.admin.tasks.task.refresh_trending_discover.name": "Actualització de Descobreix de tendències",
   "web.admin.tasks.task.release_stored_artwork.description": "Mentre les imatges dels proveïdors no es desen a l’emmagatzematge, fa que les imatges desades tornin a apuntar als proveïdors i posa a la cua actualitzacions per a les imatges que només un proveïdor pot substituir",

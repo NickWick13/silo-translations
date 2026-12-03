@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "मौसमी सूचियाँ रीफ़्रेश करना",
   "web.admin.tasks.task.refresh_series_air_dates.description": "जिन सीरीज़ का अगला ज्ञात एपिसोड प्रसारित हो चुका है, उनके सबसे नए प्रसारित एपिसोड की तारीख अपडेट करता है।",
   "web.admin.tasks.task.refresh_series_air_dates.name": "सीरीज़ की प्रसारण तारीखें रीफ़्रेश करना",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "गिनता है कि पिछले 180 दिनों में हर टाइटल को कितनी प्रोफ़ाइलों ने देखा, जिससे “अपनी पसंद चुनें” में दिखाए जाने वाले टाइटल का क्रम तय होता है",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "पसंद पिकर की रैंकिंग रीफ़्रेश करना",
   "web.admin.tasks.task.refresh_trending_discover.description": "होम के ट्रेंडिंग डिस्कवर सेक्शन और कैलेंडर के ट्रेंडिंग व्यू के लिए सेव की गई बाहरी ट्रेंडिंग सूचियाँ (TMDB) रीफ़्रेश करता है",
   "web.admin.tasks.task.refresh_trending_discover.name": "ट्रेंडिंग डिस्कवर रीफ़्रेश करना",
   "web.admin.tasks.task.release_stored_artwork.description": "जब तक प्रोवाइडर आर्टवर्क स्टोरेज में सेव नहीं किया जाता, तब तक सेव किए गए आर्टवर्क को वापस उसके प्रोवाइडर से जोड़ता है और उस आर्टवर्क के लिए रीफ़्रेश कतार में जोड़ता है जिसे सिर्फ़ प्रोवाइडर ही बदल सकता है",

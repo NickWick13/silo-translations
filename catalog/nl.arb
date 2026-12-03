@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Seizoenslijsten vernieuwen",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Werkt de uitzenddatum van de laatst uitgezonden aflevering bij voor series waarvan de volgende bekende aflevering is uitgezonden.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Uitzenddata van series vernieuwen",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Telt hoeveel profielen elke titel in de afgelopen 180 dagen hebben bekeken; dat bepaalt de volgorde van de titels die worden aangeboden in “Kies wat je leuk vindt”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Rangschikking van smaakkiezer vernieuwen",
   "web.admin.tasks.task.refresh_trending_discover.description": "Vernieuwt de opgeslagen externe trendinglijsten (TMDB) voor de Trending-secties van Ontdekken op Home en de weergave Trending van de kalender",
   "web.admin.tasks.task.refresh_trending_discover.name": "Trending in Ontdekken vernieuwen",
   "web.admin.tasks.task.release_stored_artwork.description": "Laat opgeslagen artwork, zolang providerartwork niet in de opslag wordt bewaard, weer naar de providers verwijzen en zet vernieuwingen in de wachtrij voor artwork dat alleen een provider kan vervangen",

@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "تحديث القوائم الموسمية",
   "web.admin.tasks.task.refresh_series_air_dates.description": "يحدّث تاريخ آخر حلقة عُرضت للمسلسلات التي عُرضت حلقتها التالية المعروفة.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "تحديث تواريخ عرض المسلسلات",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "يحسب عدد الملفات الشخصية التي شاهدت كل عنوان خلال آخر 180 يومًا، وهو ما يحدد ترتيب العناوين المعروضة في «اختر ما تحب»",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "تحديث ترتيب أداة اختيار الذوق",
   "web.admin.tasks.task.refresh_trending_discover.description": "يحدّث قوائم الرائج الخارجية المحفوظة (TMDB) لأقسام «استكشاف الرائج» في الرئيسية وعرض «الرائج» في التقويم",
   "web.admin.tasks.task.refresh_trending_discover.name": "تحديث استكشاف الرائج",
   "web.admin.tasks.task.release_stored_artwork.description": "ما دامت صور المزودين لا تُحفظ في التخزين، يعيد توجيه الصور المخزّنة إلى مزوديها ويضع في قائمة الانتظار تحديثات للصور التي لا يمكن استبدالها إلا من المزود",

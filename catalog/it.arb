@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Aggiornamento elenchi stagionali",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Aggiorna la data dell’ultimo episodio trasmesso delle serie il cui prossimo episodio noto è andato in onda.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Aggiornamento date di messa in onda delle serie",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Conta quanti profili hanno guardato ciascun titolo negli ultimi 180 giorni, per ordinare i titoli proposti in “Scegli ciò che ami”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Aggiornamento classifica selettore dei gusti",
   "web.admin.tasks.task.refresh_trending_discover.description": "Aggiorna gli elenchi di tendenza esterni salvati (TMDB) per le sezioni Home Scopri di tendenza e la vista Di tendenza del calendario",
   "web.admin.tasks.task.refresh_trending_discover.name": "Aggiornamento Scopri di tendenza",
   "web.admin.tasks.task.release_stored_artwork.description": "Finché le immagini dei provider non vengono salvate nell’archiviazione, fa puntare di nuovo le immagini salvate ai rispettivi provider e mette in coda aggiornamenti per le immagini che solo un provider può sostituire",

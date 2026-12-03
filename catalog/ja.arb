@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "季節のリストを更新",
   "web.admin.tasks.task.refresh_series_air_dates.description": "次の既知のエピソードが放送されたシリーズについて、最新の放送エピソードの日付を更新します。",
   "web.admin.tasks.task.refresh_series_air_dates.name": "シリーズの放送日を更新",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "過去180日間に各タイトルを視聴したプロフィールの数を集計します。この数によって、「好きな作品を選ぶ」に表示されるタイトルの順序が決まります",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "好み選択画面のランキングを更新",
   "web.admin.tasks.task.refresh_trending_discover.description": "ホームのトレンド（ディスカバー）セクションとカレンダーのトレンド表示に使われる、保存済みの外部トレンドリスト（TMDB）を更新します",
   "web.admin.tasks.task.refresh_trending_discover.name": "トレンド（ディスカバー）を更新",
   "web.admin.tasks.task.release_stored_artwork.description": "プロバイダーのアートワークをストレージに保存しない設定の間、保存済みのアートワークの参照先をプロバイダーに戻し、プロバイダーでしか置き換えられないアートワークの更新をキューに追加します",

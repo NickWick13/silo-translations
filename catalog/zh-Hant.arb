@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "重新整理季節清單",
   "web.admin.tasks.task.refresh_series_air_dates.description": "為下一集已播出的影集更新最新播出集數的日期。",
   "web.admin.tasks.task.refresh_series_air_dates.name": "重新整理影集播出日期",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "統計過去 180 天內有多少個人檔案觀看過各個作品，以此排序「挑選你喜愛的內容」中提供的作品",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "重新整理喜好選擇器排名",
   "web.admin.tasks.task.refresh_trending_discover.description": "重新整理已儲存的外部熱門清單（TMDB），供首頁的熱門探索區塊與行事曆的熱門檢視使用",
   "web.admin.tasks.task.refresh_trending_discover.name": "重新整理熱門探索",
   "web.admin.tasks.task.release_stored_artwork.description": "在提供者圖片未儲存至儲存空間期間，將已儲存的圖片重新指向其提供者，並為只有提供者能取代的圖片排入重新整理佇列",

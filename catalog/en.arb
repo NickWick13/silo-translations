@@ -123324,6 +123324,20 @@
       "web"
     ]
   },
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Counts how many profiles watched each title in the last 180 days, which orders the titles offered in Pick what you love",
+  "@web.admin.tasks.task.refresh_taste_seed_engagement.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `refresh_taste_seed_engagement`. \"Pick what you love\" is the taste picker a new profile sees. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Refresh Taste Picker Ranking",
+  "@web.admin.tasks.task.refresh_taste_seed_engagement.name": {
+    "description": "Web admin, Tasks page and Server activity: name of the scheduled task with id `refresh_taste_seed_engagement`. Shown only when the interface language has it; otherwise the server's English name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.task.refresh_trending_discover.description": "Refreshes the persisted external trending lists (TMDB) for Trending Discover home sections and the calendar's Trending view",
   "@web.admin.tasks.task.refresh_trending_discover.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `refresh_trending_discover`. Shown only when the interface language has it; otherwise the server's English description.",

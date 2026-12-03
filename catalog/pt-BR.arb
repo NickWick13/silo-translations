@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Atualizar listas sazonais",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Atualiza a data do episódio exibido mais recentemente das séries cujo próximo episódio conhecido já foi exibido.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Atualizar datas de exibição das séries",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Conta quantos perfis assistiram a cada título nos últimos 180 dias, o que define a ordem dos títulos oferecidos em “Escolha o que você ama”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Atualizar ranking do seletor de gostos",
   "web.admin.tasks.task.refresh_trending_discover.description": "Atualiza as listas externas em alta salvas (TMDB) para as seções Descobrir em alta do Início e a visualização Em alta do calendário",
   "web.admin.tasks.task.refresh_trending_discover.name": "Atualizar Descobrir em alta",
   "web.admin.tasks.task.release_stored_artwork.description": "Enquanto a arte dos provedores não é salva no armazenamento, aponta a arte armazenada de volta para os provedores e enfileira atualizações da arte que só um provedor pode substituir",

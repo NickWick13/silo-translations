@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Sezoninių sąrašų atnaujinimas",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Atnaujina serialų, kurių kitas žinomas epizodas jau parodytas, naujausio parodyto epizodo datą.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Serialų rodymo datų atnaujinimas",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Suskaičiuoja, kiek profilių per pastarąsias 180 dienų žiūrėjo kiekvieną pavadinimą, ir pagal tai rikiuoja pavadinimus, siūlomus skiltyje „Pasirinkite, kas jums patinka“",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Skonio parinkiklio reitingo atnaujinimas",
   "web.admin.tasks.task.refresh_trending_discover.description": "Atnaujina išsaugotus išorinius populiarumo sąrašus („TMDB“), naudojamus skilties „Pagrindinis“ skiltyse „Populiaru“ ir kalendoriaus rodinyje „Populiaru“",
   "web.admin.tasks.task.refresh_trending_discover.name": "Populiarių „Atrasti“ sąrašų atnaujinimas",
   "web.admin.tasks.task.release_stored_artwork.description": "Kol teikėjų iliustracijos neišsaugomos saugykloje, nukreipia išsaugotas iliustracijas atgal į jų teikėjus ir įtraukia į eilę atnaujinimus iliustracijoms, kurias pakeisti gali tik teikėjas",

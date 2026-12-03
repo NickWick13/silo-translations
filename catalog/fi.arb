@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Sesonkilistojen päivitys",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Päivittää viimeisimmän esitetyn jakson päivämäärän sarjoille, joiden seuraava tunnettu jakso on jo esitetty.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Sarjojen esityspäivien päivitys",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Laskee, kuinka moni profiili on katsonut kunkin nimikkeen viimeisten 180 päivän aikana. Tämä määrää järjestyksen, jossa nimikkeet tarjotaan näkymässä ”Valitse, mistä pidät”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Makuvalitsimen järjestyksen päivitys",
   "web.admin.tasks.task.refresh_trending_discover.description": "Päivittää tallennetut ulkoiset suosittujen listat (TMDB) Etusivun suosittujen Tutustu-osioita ja kalenterin Suositut-näkymää varten",
   "web.admin.tasks.task.refresh_trending_discover.name": "Suosittujen Tutustu-listojen päivitys",
   "web.admin.tasks.task.release_stored_artwork.description": "Kun palveluiden kuvia ei tallenneta tallennustilaan, ohjaa tallennetut kuvat takaisin palveluihinsa ja lisää jonoon päivitykset kuville, jotka vain palvelu voi korvata",

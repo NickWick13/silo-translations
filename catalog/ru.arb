@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Обновление сезонных списков",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Обновляет дату выхода последней серии у сериалов, следующая известная серия которых уже вышла.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Обновление дат выхода сериалов",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Подсчитывает, сколько профилей смотрели каждое название за последние 180 дней; по этим данным упорядочиваются названия, которые предлагаются на экране «Выберите, что вам нравится»",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Обновление ранжирования для выбора предпочтений",
   "web.admin.tasks.task.refresh_trending_discover.description": "Обновляет сохранённые внешние списки популярного (TMDB) для разделов «В тренде» на главной странице и представления «В тренде» в календаре",
   "web.admin.tasks.task.refresh_trending_discover.name": "Обновление обзора «В тренде»",
   "web.admin.tasks.task.release_stored_artwork.description": "Пока изображения провайдеров не сохраняются в хранилище, перенаправляет сохранённые изображения обратно на провайдеров и ставит в очередь обновления для изображений, которые может заменить только провайдер",

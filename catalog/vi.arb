@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Làm mới danh sách dịp lễ",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Cập nhật ngày phát sóng tập mới nhất của các phim bộ có tập kế tiếp đã biết vừa phát sóng.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Làm mới ngày phát sóng phim bộ",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Đếm số hồ sơ đã xem từng tiêu đề trong 180 ngày qua, dùng để sắp xếp các tiêu đề được đề xuất trong “Chọn nội dung bạn yêu thích”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Làm mới thứ hạng trình chọn sở thích",
   "web.admin.tasks.task.refresh_trending_discover.description": "Làm mới các danh sách thịnh hành bên ngoài đã lưu (TMDB) cho các phần Khám phá Thịnh hành trên Trang chủ và chế độ xem Thịnh hành của lịch",
   "web.admin.tasks.task.refresh_trending_discover.name": "Làm mới Khám phá Thịnh hành",
   "web.admin.tasks.task.release_stored_artwork.description": "Khi ảnh minh họa của nhà cung cấp không được lưu vào bộ lưu trữ, trỏ ảnh minh họa đã lưu về lại nhà cung cấp và đưa vào hàng đợi việc làm mới cho ảnh minh họa mà chỉ nhà cung cấp mới có thể thay thế",

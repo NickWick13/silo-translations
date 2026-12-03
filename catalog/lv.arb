@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Sezonas sarakstu atsvaidzināšana",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Atjaunina pēdējās pārraidītās epizodes datumu seriāliem, kuru nākamā zināmā epizode jau ir pārraidīta.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Seriālu pārraides datumu atsvaidzināšana",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Saskaita, cik profilu pēdējās 180 dienās skatījās katru nosaukumu, un pēc tā nosaka secību, kādā nosaukumi tiek piedāvāti sadaļā „Izvēlieties, kas jums patīk”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Gaumes izvēles kārtojuma atsvaidzināšana",
   "web.admin.tasks.task.refresh_trending_discover.description": "Atsvaidzina saglabātos ārējos populāro sarakstus (TMDB) sadaļām „Populāri” sākuma ekrānā un kalendāra skatam „Populāri”",
   "web.admin.tasks.task.refresh_trending_discover.name": "Sadaļas „Atklāt” populāro sarakstu atsvaidzināšana",
   "web.admin.tasks.task.release_stored_artwork.description": "Kamēr nodrošinātāju attēli netiek saglabāti krātuvē, novirza saglabātos attēlus atpakaļ uz to nodrošinātājiem un ievieto rindā atsvaidzināšanu attēliem, kurus var aizstāt tikai nodrošinātājs",

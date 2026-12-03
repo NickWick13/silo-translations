@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Osvježavanje sezonskih popisa",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Ažurira datum posljednje emitirane epizode serija čija je sljedeća poznata epizoda emitirana.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Osvježavanje datuma emitiranja serija",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Broji koliko je profila gledalo svaki naslov u posljednjih 180 dana, čime se određuje redoslijed naslova ponuđenih u koraku „Odaberite ono što volite“",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Osvježavanje poretka u biraču ukusa",
   "web.admin.tasks.task.refresh_trending_discover.description": "Osvježava spremljene vanjske popise u trendu (TMDB) za odjeljke Otkrij u trendu na Početnoj i prikaz U trendu u kalendaru",
   "web.admin.tasks.task.refresh_trending_discover.name": "Osvježavanje popisa u trendu za Otkrij",
   "web.admin.tasks.task.release_stored_artwork.description": "Dok se slike pružatelja ne spremaju u pohranu, preusmjerava spremljene slike natrag na njihove pružatelje i stavlja u red čekanja osvježavanja slika koje samo pružatelj može zamijeniti",

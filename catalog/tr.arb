@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Mevsimlik listeleri yenile",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Bilinen bir sonraki bölümü yayınlanmış dizilerin en son yayınlanan bölüm tarihini günceller.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Dizi yayın tarihlerini yenile",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Son 180 günde her başlığı kaç profilin izlediğini sayar; bu sayı, “Sevdiklerinizi seçin” ekranında sunulan başlıkların sırasını belirler",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Zevk seçici sıralamasını yenile",
   "web.admin.tasks.task.refresh_trending_discover.description": "Trend keşfet Ana sayfa kısımları ve takvimin Trend görünümü için kaydedilmiş harici trend listelerini (TMDB) yeniler",
   "web.admin.tasks.task.refresh_trending_discover.name": "Trend keşfet listelerini yenile",
   "web.admin.tasks.task.release_stored_artwork.description": "Sağlayıcı görselleri depolamaya kaydedilmezken, depolanan görselleri yeniden sağlayıcılarına yönlendirir ve yalnızca bir sağlayıcının değiştirebileceği görseller için yenileme kuyruğa alır",
