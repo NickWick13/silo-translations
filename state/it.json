@@ -84806,6 +84806,276 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.settings.signIn.groupMapping.accountsLabel": {
+    "source": "fc65f6936a664b55",
+    "value": "7e1b0d5641f2640c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.accountsManaged": {
+    "source": "001a304c8097ad0e",
+    "value": "0cfa13bef8420921",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.accountsPinned": {
+    "source": "f4db4ec0ea6d8ab6",
+    "value": "dc49ab0c906b25eb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.addRule": {
+    "source": "a6909f4dde0491b9",
+    "value": "0cc27421243e91c3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.adoptAccountLine": {
+    "source": "c514392664711e28",
+    "value": "7035d3220770ba18",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.adoptAction": {
+    "source": "9111e46561d07010",
+    "value": "23ff8560467536d5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.adoptDescription": {
+    "source": "baf1a2b973ccc04a",
+    "value": "eb5e89a8bb8b95b9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.adoptFailed": {
+    "source": "ff88718268266d7b",
+    "value": "68efbc79fc520c0c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.adoptNone": {
+    "source": "c912c778dfe6081b",
+    "value": "4e55654f7ce63a9f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.adoptTitle": {
+    "source": "326602fc009b2d06",
+    "value": "96646e437046a900",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.chooseAccounts": {
+    "source": "6bc049febefa2a52",
+    "value": "8907f89ac741ce22",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.chooseGroup": {
+    "source": "f49f89144ab7e65e",
+    "value": "49d726cb0abdee51",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.description": {
+    "source": "ce882edf372b2cda",
+    "value": "e682e89688d04e7b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.discard": {
+    "source": "70531d272f251206",
+    "value": "36814c60559b5e24",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.enabledDescription": {
+    "source": "c7925479387aabc9",
+    "value": "179ddf22426481b1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.enabledLabel": {
+    "source": "2a84d0d0313419a8",
+    "value": "2c9d84bb61a6b197",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.fallbackDescription": {
+    "source": "769d69d28805608e",
+    "value": "9d1ab06fd44e2333",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.fallbackLabel": {
+    "source": "ac13c20ef8e8a2dc",
+    "value": "13cf462bdae2f4c9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.inNoGroups": {
+    "source": "e04c083a8995d940",
+    "value": "2bbc23ab712a5582",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.loadFailed": {
+    "source": "890049e67d953999",
+    "value": "4c79a419b3df680f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.loadMore": {
+    "source": "e6aefbae74a76bea",
+    "value": "52ccdf1acfba96d4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.moveDown": {
+    "source": "1e12f9fc15b40d95",
+    "value": "c8fb982605692597",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.moveUp": {
+    "source": "409120bf2c45d92f",
+    "value": "f8f3353923d7ee0e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.noAccessGroup": {
+    "source": "804c671d70035584",
+    "value": "ceea01e7ec7d6d5f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.noGroupsYet": {
+    "source": "9f36436bde74d487",
+    "value": "e17c7617e0864c5c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.noRules": {
+    "source": "f879d3aebdc5b61d",
+    "value": "9b0fb600f00b49ef",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.offConfirmAction": {
+    "source": "38f513788cb4dde0",
+    "value": "a1e0fb92d66b2ca7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.offConfirmDescription": {
+    "source": "92cb6a6c7ac5547a",
+    "value": "893e022789343542",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.offConfirmTitle": {
+    "source": "2bc33fcbb4aaf8cc",
+    "value": "e7367273df8bf371",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.providerGroupLabel": {
+    "source": "4353b972bbdf49ad",
+    "value": "ae6a1804a20f5ba2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.providerGroupPlaceholder": {
+    "source": "18b2a2c139984846",
+    "value": "79529f99cdccc1e9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.providerOff": {
+    "source": "25e46e2c555847e0",
+    "value": "68893607398962c4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.releasing": {
+    "source": "614a308ee133c281",
+    "value": "a800eff1a7c10259",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.removeRule": {
+    "source": "e352ba4154633968",
+    "value": "397249454df73686",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.ruleGroupLabel": {
+    "source": "63912ef86f0e1f46",
+    "value": "974542ebad655909",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.rulesDescription": {
+    "source": "f51078a8025bb452",
+    "value": "a4ead40b5a35e5d5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.rulesLabel": {
+    "source": "126f9673b10c7a79",
+    "value": "2a4a64782e75b38a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.saveFailed": {
+    "source": "c4575a8ab5813bcd",
+    "value": "661e2a4f4de67be8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.saved": {
+    "source": "52f6bf84ed70f031",
+    "value": "b1b5983f51f1e937",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.seenGroupOption": {
+    "source": "b6230d62363cab6f",
+    "value": "ac0fc08daa19efe0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.sourceChanged": {
+    "source": "bb1b098b1f72ea4b",
+    "value": "d0aa628e8ba89854",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.title": {
+    "source": "0343c6ccc7b21a9e",
+    "value": "9a9eefeb33ff97d8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.unchanged": {
+    "source": "6ca91e0ca8482b62",
+    "value": "6117826311c6720b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.unsupported": {
+    "source": "a10ffc1609bb81b7",
+    "value": "a4d17057fa8c4aa2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.settings.signIn.groupMapping.useNewSource": {
+    "source": "8e55fd91fcdd2c63",
+    "value": "25381208bff268bb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.settings.signIn.network.autoProvisionDescription": {
     "source": "ab7af7237dc47260",
     "value": "6d4fdeaf0faf5df4",
@@ -89255,6 +89525,60 @@
   "web.admin.users.detail.access.downloads.serverPreparedDescription": {
     "source": "99b915991e440aa6",
     "value": "934d5147ec174866",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.failed": {
+    "source": "2cc6f3be4fa37b52",
+    "value": "ba299249832c940b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.managedByRule": {
+    "source": "2a85b072a020a005",
+    "value": "a36dfa7bdc6185aa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.managedFallback": {
+    "source": "19e29b90113ea16c",
+    "value": "c19d8f7a7b75bd68",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.mappingOff": {
+    "source": "079ee93ec3cc09e6",
+    "value": "e1630db5aaac4ac7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.pending": {
+    "source": "c05be0994d87de7b",
+    "value": "e07c25e0e1417a73",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.pin": {
+    "source": "f576ec2cb2636e3f",
+    "value": "7b5088f4aa8f4158",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.pinned": {
+    "source": "80bf3ea76a793a57",
+    "value": "a1d2cd8282a8e6e4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.sourceChanged": {
+    "source": "3d1e61bc2e0b2a9e",
+    "value": "c5ffc968089082d5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.unpin": {
+    "source": "666d2a4d860f4ad0",
+    "value": "bb6853a9101ac87c",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
