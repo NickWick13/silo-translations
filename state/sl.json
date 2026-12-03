@@ -62903,6 +62903,30 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.issues.relay.canceled": {
+    "source": "e0142c8988ae3977",
+    "value": "130078aaa8005bc6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.issues.relay.failed": {
+    "source": "83e87746f41b18af",
+    "value": "09243ea6dc2605ae",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.issues.relay.pending": {
+    "source": "2b41e9ba3adecfea",
+    "value": "6113a7e6406b7db8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.issues.relay.sent": {
+    "source": "ed6c85aed411c087",
+    "value": "3909b5111bad1ef3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.issues.reply.everyone": {
     "source": "f6b7a59394d959ce",
     "value": "a58c2ac3ed2afeba",
@@ -63575,6 +63599,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.issues.trackers.editor.categoriesNote": {
+    "source": "c289915b19eea12b",
+    "value": "804f27aae937be39",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.issues.trackers.editor.description": {
     "source": "3672778bce3a7741",
     "value": "2b2d3881363a44ee",
@@ -63635,6 +63665,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.issues.trackers.editor.relayComments": {
+    "source": "e890dbd5472e9cea",
+    "value": "f39a01d18c3958ba",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.issues.trackers.editor.relayCommentsDescription": {
+    "source": "32c45e5fbeb633e8",
+    "value": "6761b92fbbbbbf51",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.issues.trackers.editor.requestServer": {
     "source": "3ad63fd8879c0556",
     "value": "130e78ad22c21d2c",
@@ -63668,6 +63710,18 @@
   "web.admin.issues.trackers.editor.saving": {
     "source": "38eb2801112547fe",
     "value": "a385f90024389f40",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.issues.trackers.editor.showTrackerMessages": {
+    "source": "198f606a241d566c",
+    "value": "73d44a60ce79cbb8",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.issues.trackers.editor.showTrackerMessagesDescription": {
+    "source": "d57d9a7dfd444442",
+    "value": "e6e0ec57c85c3e1b",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -111080,6 +111134,12 @@
   "web.issues.detail.commentSend": {
     "source": "0f8159ecd3e748df",
     "value": "594fe48520d2a7bf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.issues.detail.commentSharedWithTracker": {
+    "source": "643519f23aa69093",
+    "value": "60d8d75cc8b8403c",
     "by": "opus",
     "model": "claude-opus-5-5"
   },

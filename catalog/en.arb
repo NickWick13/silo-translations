@@ -88943,6 +88943,34 @@
       "web"
     ]
   },
+  "web.admin.issues.relay.canceled": "Not sent to tracker",
+  "@web.admin.issues.relay.canceled": {
+    "description": "Web admin, issue detail panel timeline: badge on a comment that was queued for the outside issue tracker but stayed on the server, because sharing was turned off or the issue left that tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.relay.failed": "Not confirmed by tracker",
+  "@web.admin.issues.relay.failed": {
+    "description": "Web admin, issue detail panel timeline: badge on a comment the outside issue tracker refused, or that the server couldn't confirm it received.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.relay.pending": "Sending to tracker",
+  "@web.admin.issues.relay.pending": {
+    "description": "Web admin, issue detail panel timeline: badge on a comment that is waiting to be sent to the outside issue tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.relay.sent": "Sent to tracker",
+  "@web.admin.issues.relay.sent": {
+    "description": "Web admin, issue detail panel timeline: badge on a comment the outside issue tracker received.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.reply.everyone": "All reporters",
   "@web.admin.issues.reply.everyone": {
     "description": "Web admin, issue detail panel (opened from the queue): reply picker option that sends the reply to everyone who reported the issue.",
@@ -89899,6 +89927,18 @@
       "web"
     ]
   },
+  "web.admin.issues.trackers.editor.categoriesNote": "This tracker takes {categories} issues. Other issues stay on this server.",
+  "@web.admin.issues.trackers.editor.categoriesNote": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): note naming the issue categories the chosen tracker accepts. {categories} is a list of category names, such as \"Video, Audio and Subtitles\".",
+    "placeholders": {
+      "categories": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.trackers.editor.description": "Issues are copied to the tracker and their status syncs both ways.",
   "@web.admin.issues.trackers.editor.description": {
     "description": "Web admin, issue tracker connection dialog (Issues settings): description under the title, used when the plugin gives none.",
@@ -89974,6 +90014,20 @@
       "web"
     ]
   },
+  "web.admin.issues.trackers.editor.relayComments": "Share comments with the tracker",
+  "@web.admin.issues.trackers.editor.relayComments": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the switch that also sends comments on an issue to the outside issue tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Also send the tracker reporters' comments, the words of reports that join an issue it already has, and your replies to every reporter. Reporters are told where they write.",
+  "@web.admin.issues.trackers.editor.relayCommentsDescription": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Share comments with the tracker switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.trackers.editor.requestServer": "Reuse a request server's URL and API key",
   "@web.admin.issues.trackers.editor.requestServer": {
     "description": "Web admin, issue tracker connection dialog (Issues settings): label of the picker that lets the connection borrow the URL and API key of a request server of the same plugin.",
@@ -90012,6 +90066,20 @@
   "web.admin.issues.trackers.editor.saving": "Saving…",
   "@web.admin.issues.trackers.editor.saving": {
     "description": "Web admin, issue tracker connection dialog (Issues settings): the save button's label while saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.showTrackerMessages": "Show the tracker's messages to reporters",
+  "@web.admin.issues.trackers.editor.showTrackerMessages": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): label of the switch that lets the people who reported an issue see messages the outside issue tracker wrote for them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.editor.showTrackerMessagesDescription": "Reporters see the messages the tracker wrote for them, as a reply from the administrators. You always see every message.",
+  "@web.admin.issues.trackers.editor.showTrackerMessagesDescription": {
+    "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Show the tracker's messages to reporters switch.",
     "x-platforms": [
       "web"
     ]
@@ -155424,6 +155492,13 @@
   "web.issues.detail.commentSend": "Send comment",
   "@web.issues.detail.commentSend": {
     "description": "Issue page: button that sends the comment.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.detail.commentSharedWithTracker": "Comments also go to the issue tracker your server's administrators use.",
+  "@web.issues.detail.commentSharedWithTracker": {
+    "description": "Issue page: note under the comment box when comments are also sent to the outside issue tracker the server's administrators chose.",
     "x-platforms": [
       "web"
     ]
