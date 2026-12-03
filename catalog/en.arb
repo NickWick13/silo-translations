@@ -118262,7 +118262,7 @@
   },
   "web.admin.settings.signIn.groupMapping.accountsManaged": "{count, plural, one {# account follows these rules.} other {# accounts follow these rules.}}",
   "@web.admin.settings.signIn.groupMapping.accountsManaged": {
-    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): how many linked accounts the rules place now.",
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): how many linked accounts the rules place now. {count} is that number.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -118274,7 +118274,7 @@
   },
   "web.admin.settings.signIn.groupMapping.accountsPinned": "{count, plural, one {# linked account keeps the group an administrator set.} other {# linked accounts keep the group an administrator set.}}",
   "@web.admin.settings.signIn.groupMapping.accountsPinned": {
-    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): how many linked accounts the rules leave alone because an administrator placed them.",
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): how many linked accounts the rules leave alone because an administrator placed them. {count} is that number.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -118308,7 +118308,7 @@
   },
   "web.admin.settings.signIn.groupMapping.adoptAction": "{count, plural, one {Hand over # account} other {Hand over # accounts}}",
   "@web.admin.settings.signIn.groupMapping.adoptAction": {
-    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): confirm button of the hand-over dialog.",
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): confirm button of the hand-over dialog. {count} is the number of accounts ticked in the dialog.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -118471,7 +118471,7 @@
       "web"
     ]
   },
-  "web.admin.settings.signIn.groupMapping.noRules": "No rules yet, so everyone gets the fallback group.",
+  "web.admin.settings.signIn.groupMapping.noRules": "No rules yet, so every account the rules manage gets the fallback group.",
   "@web.admin.settings.signIn.groupMapping.noRules": {
     "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): shown in place of the rule list when it is empty.",
     "x-platforms": [
@@ -118487,7 +118487,7 @@
   },
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# account moves to {group} now. Accounts an administrator placed keep their group.} other {# accounts move to {group} now. Accounts an administrator placed keep their group.}}",
   "@web.admin.settings.signIn.groupMapping.offConfirmDescription": {
-    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): body of the confirmation before turning the rules off. {group} is the fallback access group's name.",
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): body of the confirmation before turning the rules off. {count} is the number of accounts the rules place now, which move; {group} is the fallback access group's name.",
     "placeholders": {
       "count": {
         "type": "int"
