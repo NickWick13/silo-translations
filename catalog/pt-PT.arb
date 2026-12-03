@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Partilhar os endereços de email dos autores com o tracker, para que os problemas sejam registados nas contas do tracker correspondentes.",
   "web.admin.issues.trackers.editor.name": "Nome",
   "web.admin.issues.trackers.editor.relayComments": "Partilhar comentários com o gestor de problemas",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envia também para o gestor de problemas os comentários de quem reporta, o texto dos relatórios que se juntam a um problema que o gestor já tem e as suas respostas a todas as pessoas que reportaram. Quem reporta fica a saber para onde escreve.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envia também para o gestor de problemas os comentários de quem reporta, o texto dos relatórios que se juntam a um problema que o gestor já tem e as suas respostas a todas as pessoas que reportaram. As respostas a uma única pessoa que reportou ficam aqui. Quem reporta fica a saber para onde escreve.",
   "web.admin.issues.trackers.editor.requestServer": "Reutilizar o URL e a chave de API de um servidor de pedidos",
   "web.admin.issues.trackers.editor.requestServerDescription": "Só são apresentados os servidores de pedidos do mesmo plugin. As alterações a esse servidor também se aplicam aqui.",
   "web.admin.issues.trackers.editor.requestServerNone": "Não, introduzi-los aqui",

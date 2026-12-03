@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Sdílet e-mailové adresy nahlašovatelů s trackerem, aby se problémy zakládaly pod jejich odpovídajícími účty v trackeru.",
   "web.admin.issues.trackers.editor.name": "Název",
   "web.admin.issues.trackers.editor.relayComments": "Sdílet komentáře s trackerem",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Odesílat do trackeru také komentáře oznamovatelů, text hlášení připojených k problému, který už v trackeru je, a vaše odpovědi všem oznamovatelům. Oznamovatelé jsou upozorněni, kam píší.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Odesílat do trackeru také komentáře oznamovatelů, text hlášení připojených k problému, který už v trackeru je, a vaše odpovědi všem oznamovatelům. Odpovědi jednomu oznamovateli zůstanou jen tady. Oznamovatelé jsou upozorněni, kam píší.",
   "web.admin.issues.trackers.editor.requestServer": "Převzít URL a klíč API ze serveru žádostí",
   "web.admin.issues.trackers.editor.requestServerDescription": "Zobrazují se jen servery žádostí ze stejného pluginu. Změny tohoto serveru se projeví i zde.",
   "web.admin.issues.trackers.editor.requestServerNone": "Ne, zadat je zde",

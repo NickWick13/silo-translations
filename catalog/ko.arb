@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "보고자의 이메일 주소를 트래커와 공유해 일치하는 트래커 계정으로 이슈를 등록해요.",
   "web.admin.issues.trackers.editor.name": "이름",
   "web.admin.issues.trackers.editor.relayComments": "트래커와 댓글 공유",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "신고자의 댓글, 트래커에 이미 있는 문제에 합쳐지는 신고 내용, 모든 신고자에게 보내는 답글도 트래커에 전송해요. 신고자에게는 작성한 내용이 어디로 전송되는지 안내돼요.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "신고자의 댓글, 트래커에 이미 있는 문제에 합쳐지는 신고 내용, 모든 신고자에게 보내는 답글도 트래커에 전송해요. 신고자 한 명에게만 보내는 답글은 여기에만 남아요. 신고자에게는 작성한 내용이 어디로 전송되는지 안내돼요.",
   "web.admin.issues.trackers.editor.requestServer": "요청 서버의 URL 및 API 키 재사용",
   "web.admin.issues.trackers.editor.requestServerDescription": "같은 플러그인의 요청 서버만 표시돼요. 해당 서버의 변경 사항은 여기에도 적용돼요.",
   "web.admin.issues.trackers.editor.requestServerNone": "아니요, 여기에 직접 입력",

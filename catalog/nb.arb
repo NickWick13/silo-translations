@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Del e-postadressene til de som rapporterer, med sporeren, slik at problemene registreres under deres tilsvarende konto i sporeren.",
   "web.admin.issues.trackers.editor.name": "Navn",
   "web.admin.issues.trackers.editor.relayComments": "Del kommentarer med feilsporingssystemet",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Send også feilsporingssystemet innmeldernes kommentarer, teksten i rapporter som slås sammen med et problem det allerede har, og svarene dine til alle innmeldere. Innmelderne får vite hvor de skriver.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Send også feilsporingssystemet innmeldernes kommentarer, teksten i rapporter som slås sammen med et problem det allerede har, og svarene dine til alle innmeldere. Svar til én innmelder blir værende her. Innmelderne får vite hvor de skriver.",
   "web.admin.issues.trackers.editor.requestServer": "Gjenbruk URL og API-nøkkel fra en forespørselsserver",
   "web.admin.issues.trackers.editor.requestServerDescription": "Bare forespørselsservere fra samme programtillegg vises. Endringer på den serveren gjelder også her.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nei, skriv dem inn her",

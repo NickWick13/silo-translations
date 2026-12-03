@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Condividi con il tracker gli indirizzi email di chi segnala, così le segnalazioni vengono registrate con i rispettivi account del tracker.",
   "web.admin.issues.trackers.editor.name": "Nome",
   "web.admin.issues.trackers.editor.relayComments": "Condividi i commenti con il tracker",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Invia al tracker anche i commenti di chi ha segnalato, il testo delle segnalazioni che si aggiungono a un problema già presente nel tracker e le tue risposte a chiunque abbia segnalato. Chi segnala viene informato di dove finiscono i suoi messaggi.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Invia al tracker anche i commenti di chi ha segnalato, il testo delle segnalazioni che si aggiungono a un problema già presente nel tracker e le tue risposte a chiunque abbia segnalato. Le risposte a una sola persona restano qui. A chi segnala viene indicato dove finisce ciò che scrive.",
   "web.admin.issues.trackers.editor.requestServer": "Riusa URL e chiave API di un server di richieste",
   "web.admin.issues.trackers.editor.requestServerDescription": "Sono elencati solo i server di richieste dello stesso plugin. Le modifiche a quel server valgono anche qui.",
   "web.admin.issues.trackers.editor.requestServerNone": "No, inseriscili qui",

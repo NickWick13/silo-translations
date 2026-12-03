@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "مشاركة عناوين البريد الإلكتروني للمبلّغين مع المتتبع لتُسجَّل المشكلات تحت حساباتهم المطابقة في المتتبع.",
   "web.admin.issues.trackers.editor.name": "الاسم",
   "web.admin.issues.trackers.editor.relayComments": "مشاركة التعليقات مع المتتبّع",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "أرسل إلى المتتبّع أيضًا تعليقات المبلِّغين، ونصوص البلاغات التي تنضم إلى مشكلة موجودة لديه، وردودك على كل المبلِّغين. يُخطَر المبلِّغون بالمكان الذي تصل إليه كتاباتهم.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "أرسل إلى المتتبّع أيضًا تعليقات المبلِّغين، ونصوص البلاغات التي تنضم إلى مشكلة موجودة لديه، وردودك على كل المبلِّغين. أما ردودك على مبلِّغ واحد فتبقى هنا. يُخطَر المبلِّغون بالمكان الذي تصل إليه كتاباتهم.",
   "web.admin.issues.trackers.editor.requestServer": "إعادة استخدام عنوان URL ومفتاح API لخادم طلبات",
   "web.admin.issues.trackers.editor.requestServerDescription": "تُعرض فقط خوادم الطلبات من المكون الإضافي نفسه. تنطبق التغييرات على ذلك الخادم هنا أيضًا.",
   "web.admin.issues.trackers.editor.requestServerNone": "لا، إدخالهما هنا",

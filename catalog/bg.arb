@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Споделяне на имейл адресите на подателите с тракера, за да се записват проблемите под съответните им акаунти в тракера.",
   "web.admin.issues.trackers.editor.name": "Име",
   "web.admin.issues.trackers.editor.relayComments": "Споделяне на коментарите с тракера",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Изпращайте към тракера също коментарите на подателите, текста на сигналите, които се добавят към проблем, който вече е в него, и отговорите си до всички податели. Подателите се уведомяват къде пишат.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Изпращайте към тракера също коментарите на подателите, текста на сигналите, които се добавят към проблем, който вече е в него, и отговорите си до всички податели. Отговорите само до един подател остават тук. Подателите се уведомяват къде пишат.",
   "web.admin.issues.trackers.editor.requestServer": "Използване на URL адреса и API ключа на сървър за заявки",
   "web.admin.issues.trackers.editor.requestServerDescription": "Показват се само сървъри за заявки от същия плъгин. Промените в този сървър се прилагат и тук.",
   "web.admin.issues.trackers.editor.requestServerNone": "Не, ще ги въведа тук",

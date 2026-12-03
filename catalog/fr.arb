@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Partager les adresses e-mail des auteurs des signalements avec l’outil de suivi pour que les signalements soient créés sous leurs comptes correspondants.",
   "web.admin.issues.trackers.editor.name": "Nom",
   "web.admin.issues.trackers.editor.relayComments": "Partager les commentaires avec l’outil de suivi",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envoyer aussi à l’outil de suivi les commentaires des personnes ayant signalé, le texte des signalements qui rejoignent un problème qu’il possède déjà, et vos réponses à toutes les personnes ayant signalé. Ces personnes sont informées de la destination de leurs messages.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envoyer aussi à l’outil de suivi les commentaires des personnes ayant signalé, le texte des signalements qui rejoignent un problème qu’il possède déjà, et vos réponses à toutes les personnes ayant signalé. Les réponses à une seule personne restent ici. Les personnes ayant signalé sont informées de la destination de leurs messages.",
   "web.admin.issues.trackers.editor.requestServer": "Réutiliser l’URL et la clé API d’un serveur de demandes",
   "web.admin.issues.trackers.editor.requestServerDescription": "Seuls les serveurs de demandes de la même extension sont listés. Les modifications de ce serveur s’appliquent aussi ici.",
   "web.admin.issues.trackers.editor.requestServerNone": "Non, les saisir ici",

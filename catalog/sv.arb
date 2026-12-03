@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Dela rapportörernas e-postadresser med ärendehanteraren så att ärenden registreras under deras matchande konton där.",
   "web.admin.issues.trackers.editor.name": "Namn",
   "web.admin.issues.trackers.editor.relayComments": "Dela kommentarer med ärendesystemet",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Skicka även anmälarnas kommentarer till ärendesystemet, texten i anmälningar som läggs till ett problem som redan finns där och dina svar till alla anmälare. Anmälarna får veta vart deras text skickas.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Skicka även anmälarnas kommentarer till ärendesystemet, texten i anmälningar som läggs till ett problem som redan finns där och dina svar till alla anmälare. Svar till en enskild anmälare stannar här. Anmälarna får veta vart det de skriver skickas.",
   "web.admin.issues.trackers.editor.requestServer": "Återanvänd URL och API-nyckel från en förfrågningsserver",
   "web.admin.issues.trackers.editor.requestServerDescription": "Endast förfrågningsservrar från samma plugin visas. Ändringar av den servern gäller även här.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nej, ange dem här",

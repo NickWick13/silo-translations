@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Jaa ilmoittajien sähköpostiosoitteet seurantapalvelulle, jotta ongelmat kirjataan heitä vastaaville tileille seurantapalvelussa.",
   "web.admin.issues.trackers.editor.name": "Nimi",
   "web.admin.issues.trackers.editor.relayComments": "Jaa kommentit vianseurantaan",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Lähetä vianseurantaan myös ilmoittajien kommentit, niiden ilmoitusten tekstit, jotka liitetään siellä jo olevaan ongelmaan, sekä kaikille ilmoittajille osoitetut vastauksesi. Ilmoittajille kerrotaan, minne he kirjoittavat.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Lähetä vianseurantaan myös ilmoittajien kommentit, niiden ilmoitusten tekstit, jotka liitetään siellä jo olevaan ongelmaan, sekä kaikille ilmoittajille osoitetut vastauksesi. Yhdelle ilmoittajalle osoitetut vastaukset jäävät tänne. Ilmoittajille kerrotaan, minne he kirjoittavat.",
   "web.admin.issues.trackers.editor.requestServer": "Käytä pyyntöpalvelimen URL-osoitetta ja API-avainta",
   "web.admin.issues.trackers.editor.requestServerDescription": "Vain saman laajennuksen pyyntöpalvelimet näytetään. Kyseisen palvelimen muutokset koskevat myös tätä.",
   "web.admin.issues.trackers.editor.requestServerNone": "Ei, anna ne tässä",

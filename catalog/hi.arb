@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "रिपोर्ट करने वालों के ईमेल पते ट्रैकर के साथ शेयर करें, ताकि समस्याएँ ट्रैकर पर उनसे मेल खाने वाले खातों में दर्ज हों।",
   "web.admin.issues.trackers.editor.name": "नाम",
   "web.admin.issues.trackers.editor.relayComments": "टिप्पणियाँ ट्रैकर के साथ शेयर करें",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "ट्रैकर को रिपोर्टरों की टिप्पणियाँ, उसमें पहले से मौजूद किसी समस्या से जुड़ने वाली रिपोर्टों का टेक्स्ट और हर रिपोर्टर को दिए गए आपके जवाब भी भेजें। रिपोर्टरों को बताया जाता है कि उनका लिखा हुआ कहाँ जाता है।",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "ट्रैकर को रिपोर्टरों की टिप्पणियाँ, उन रिपोर्टों का टेक्स्ट जो ट्रैकर में पहले से मौजूद किसी समस्या से जुड़ती हैं, और सभी रिपोर्टरों को दिए गए आपके जवाब भी भेजें। किसी एक रिपोर्टर को दिए गए जवाब यहीं रहते हैं। रिपोर्टरों को बताया जाता है कि उनका लिखा हुआ कहाँ जाता है।",
   "web.admin.issues.trackers.editor.requestServer": "किसी अनुरोध सर्वर का URL और API कुंजी फिर से इस्तेमाल करें",
   "web.admin.issues.trackers.editor.requestServerDescription": "सिर्फ़ इसी प्लगइन के अनुरोध सर्वर दिखाए जाते हैं। उस सर्वर में किए गए बदलाव यहाँ भी लागू होते हैं।",
   "web.admin.issues.trackers.editor.requestServerNone": "नहीं, उन्हें यहाँ डालें",

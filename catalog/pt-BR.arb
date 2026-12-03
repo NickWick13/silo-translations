@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Compartilhar os endereços de e-mail de quem relata com o rastreador, para que os problemas sejam registrados nas contas correspondentes do rastreador.",
   "web.admin.issues.trackers.editor.name": "Nome",
   "web.admin.issues.trackers.editor.relayComments": "Compartilhar comentários com o rastreador",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envie também ao rastreador os comentários de quem relatou, o texto dos relatos que se juntam a um problema que ele já tem e suas respostas a todos que relataram. Quem relata é avisado de para onde vai o que escreve.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envie também ao rastreador os comentários de quem relatou, o texto dos relatos que se juntam a um problema que ele já tem e suas respostas a todos que relataram. As respostas enviadas só a uma pessoa ficam aqui. Quem relata é informado de onde está escrevendo.",
   "web.admin.issues.trackers.editor.requestServer": "Reutilizar a URL e a chave de API de um servidor de solicitações",
   "web.admin.issues.trackers.editor.requestServerDescription": "Apenas servidores de solicitações do mesmo plugin são listados. As alterações nesse servidor também se aplicam aqui.",
   "web.admin.issues.trackers.editor.requestServerNone": "Não, inserir aqui",

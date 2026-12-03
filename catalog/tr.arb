@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Sorunların bildirenlerle eşleşen takip sistemi hesapları altında açılması için bildirenlerin e-posta adreslerini takip sistemiyle paylaşın.",
   "web.admin.issues.trackers.editor.name": "Ad",
   "web.admin.issues.trackers.editor.relayComments": "Yorumları takip sistemiyle paylaş",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Bildirenlerin yorumlarını, takip sisteminde zaten bulunan bir soruna eklenen bildirimlerin metinlerini ve tüm bildirenlere verdiğiniz yanıtları da takip sistemine gönderin. Bildirenler, yazdıklarının nereye gideceği konusunda bilgilendirilir.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Bildirenlerin yorumlarını, takip sisteminde zaten bulunan bir soruna eklenen bildirimlerin metinlerini ve tüm bildirenlere verdiğiniz yanıtları da takip sistemine gönderin. Tek bir bildirene verdiğiniz yanıtlar burada kalır. Bildirenler, yazdıklarının nereye gideceği konusunda bilgilendirilir.",
   "web.admin.issues.trackers.editor.requestServer": "Bir istek sunucusunun URL’sini ve API anahtarını yeniden kullan",
   "web.admin.issues.trackers.editor.requestServerDescription": "Yalnızca aynı eklentiye ait istek sunucuları listelenir. O sunucuda yapılan değişiklikler burada da geçerli olur.",
   "web.admin.issues.trackers.editor.requestServerNone": "Hayır, burada gir",

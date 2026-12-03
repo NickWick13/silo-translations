@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Teatajate e-posti aadresse jagatakse jälgijaga, et probleemid registreeritaks nende vastavate jälgijakontode alla.",
   "web.admin.issues.trackers.editor.name": "Nimi",
   "web.admin.issues.trackers.editor.relayComments": "Jaga kommentaare probleemihalduriga",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Probleemihaldurisse saadetakse ka teatajate kommentaarid, probleemihalduris juba olevale probleemile lisatavate teadete tekst ning teie vastused kõigile teatajatele. Teatajatele öeldakse, kuhu nad kirjutavad.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Probleemihaldurisse saadetakse ka teatajate kommentaarid, nende teadete tekst, mis lisatakse probleemihalduris juba olevale probleemile, ning teie vastused kõigile teatajatele. Vastused ühele teatajale jäävad siia. Teatajatele öeldakse, kuhu nad kirjutavad.",
   "web.admin.issues.trackers.editor.requestServer": "Kasuta taotlusserveri URL-i ja API-võtit",
   "web.admin.issues.trackers.editor.requestServerDescription": "Loetletakse ainult sama pistikprogrammi taotlusservereid. Selle serveri muudatused kehtivad ka siin.",
   "web.admin.issues.trackers.editor.requestServerNone": "Ei, sisesta need siia",

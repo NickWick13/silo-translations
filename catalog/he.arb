@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "שיתוף כתובות האימייל של המדווחים עם מערכת המעקב, כדי שהבעיות יתויקו תחת החשבונות התואמים שלהם במערכת המעקב.",
   "web.admin.issues.trackers.editor.name": "שם",
   "web.admin.issues.trackers.editor.relayComments": "שיתוף תגובות עם מערכת המעקב",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "מערכת המעקב תקבל גם את התגובות של המדווחים, את הטקסט של דיווחים שמצטרפים לבעיה שכבר קיימת בה ואת התשובות שלך לכל המדווחים. המדווחים מקבלים הסבר לאן נשלח מה שהם כותבים.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "מערכת המעקב תקבל גם את התגובות של המדווחים, את הטקסט של דיווחים שמצטרפים לבעיה שכבר קיימת בה ואת התשובות שלך לכל המדווחים. תשובות למדווח אחד בלבד נשארות כאן. המדווחים מקבלים הסבר לאן נשלח מה שהם כותבים.",
   "web.admin.issues.trackers.editor.requestServer": "שימוש חוזר ב-URL ובמפתח ה-API של שרת בקשות",
   "web.admin.issues.trackers.editor.requestServerDescription": "מוצגים רק שרתי בקשות מאותו תוסף. שינויים בשרת הזה חלים גם כאן.",
   "web.admin.issues.trackers.editor.requestServerNone": "לא, הזנת הפרטים כאן",

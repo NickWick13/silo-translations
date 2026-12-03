@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Partajați cu trackerul adresele de e-mail ale autorilor raportărilor, astfel încât problemele să fie înregistrate în conturile lor corespunzătoare din tracker.",
   "web.admin.issues.trackers.editor.name": "Nume",
   "web.admin.issues.trackers.editor.relayComments": "Partajarea comentariilor cu trackerul",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Trimiteți trackerului și comentariile persoanelor care au raportat, textul raportărilor adăugate la o problemă pe care o are deja și răspunsurile dvs. adresate tuturor persoanelor care au raportat. Persoanele care au raportat sunt informate unde ajunge ce scriu.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Trimiteți trackerului și comentariile persoanelor care au raportat, textul raportărilor adăugate la o problemă pe care acesta o are deja și răspunsurile dvs. adresate tuturor persoanelor care au raportat. Răspunsurile adresate unei singure persoane rămân aici. Persoanele care au raportat sunt informate unde ajunge ce scriu.",
   "web.admin.issues.trackers.editor.requestServer": "Reutilizați adresa URL și cheia API ale unui server de cereri",
   "web.admin.issues.trackers.editor.requestServerDescription": "Sunt listate doar serverele de cereri din același plugin. Modificările aduse acelui server se aplică și aici.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nu, introduceți-le aici",
