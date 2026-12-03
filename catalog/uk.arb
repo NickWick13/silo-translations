@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Перемістити правило {position} вище",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "без групи",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Даних про групи ще немає",
-  "web.admin.settings.signIn.groupMapping.noRules": "Правил ще немає, тому всі отримують резервну групу.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Правил ще немає, тому кожен обліковий запис, яким керують правила, отримує резервну групу.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Вимкнути",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# обліковий запис зараз перейде до групи {group}. Облікові записи з групою, призначеною адміністратором, збережуть свою групу.} few {# облікові записи зараз перейдуть до групи {group}. Облікові записи з групою, призначеною адміністратором, збережуть свою групу.} many {# облікових записів зараз перейдуть до групи {group}. Облікові записи з групою, призначеною адміністратором, збережуть свою групу.} other {# облікового запису зараз перейдуть до групи {group}. Облікові записи з групою, призначеною адміністратором, збережуть свою групу.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Вимкнути правила груп?",

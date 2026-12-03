@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Mou la regla {position} amunt",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "cap grup",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Encara no s’ha indicat cap grup",
-  "web.admin.settings.signIn.groupMapping.noRules": "Encara no hi ha cap regla, així que tothom rep el grup de reserva.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Encara no hi ha cap regla, així que tots els comptes que gestionen les regles reben el grup de reserva.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Desactiva",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# compte passa ara al grup {group}. Els comptes que ha assignat un administrador conserven el seu grup.} many {# de comptes passen ara al grup {group}. Els comptes que ha assignat un administrador conserven el seu grup.} other {# comptes passen ara al grup {group}. Els comptes que ha assignat un administrador conserven el seu grup.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Vols desactivar les regles de grups?",

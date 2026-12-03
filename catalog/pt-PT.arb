@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Mover a regra {position} para cima",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "nenhum grupo",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Ainda sem grupos indicados",
-  "web.admin.settings.signIn.groupMapping.noRules": "Ainda não há regras, por isso todos ficam no grupo de recurso.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Ainda não há regras, por isso todas as contas geridas pelas regras ficam no grupo de recurso.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Desativar",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# conta passa agora para o grupo {group}. As contas colocadas por um administrador mantêm o seu grupo.} many {# de contas passam agora para o grupo {group}. As contas colocadas por um administrador mantêm o seu grupo.} other {# contas passam agora para o grupo {group}. As contas colocadas por um administrador mantêm o seu grupo.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Desativar as regras de grupos?",

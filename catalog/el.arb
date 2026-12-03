@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Μετακίνηση του κανόνα {position} προς τα πάνω",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "καμία ομάδα",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Δεν έχουν αναφερθεί ομάδες ακόμη",
-  "web.admin.settings.signIn.groupMapping.noRules": "Δεν υπάρχουν κανόνες ακόμη, οπότε όλοι λαμβάνουν την εναλλακτική ομάδα.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Δεν υπάρχουν κανόνες ακόμη, οπότε κάθε λογαριασμός που διαχειρίζονται οι κανόνες λαμβάνει την εναλλακτική ομάδα.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Απενεργοποίηση",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# λογαριασμός μεταφέρεται τώρα στην ομάδα {group}. Οι λογαριασμοί που τοποθέτησε ένας διαχειριστής διατηρούν την ομάδα τους.} other {# λογαριασμοί μεταφέρονται τώρα στην ομάδα {group}. Οι λογαριασμοί που τοποθέτησε ένας διαχειριστής διατηρούν την ομάδα τους.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Απενεργοποίηση των κανόνων ομάδων;",

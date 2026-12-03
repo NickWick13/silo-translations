@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "ย้ายกฎที่ {position} ขึ้น",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "ไม่มีกลุ่ม",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "ยังไม่มีการรายงานกลุ่ม",
-  "web.admin.settings.signIn.groupMapping.noRules": "ยังไม่มีกฎ ทุกคนจึงได้รับกลุ่มสำรอง",
+  "web.admin.settings.signIn.groupMapping.noRules": "ยังไม่มีกฎ ทุกบัญชีที่กฎจัดการจึงได้รับกลุ่มสำรอง",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "ปิด",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, other {# บัญชีจะย้ายไปยังกลุ่ม {group} ทันที บัญชีที่ผู้ดูแลระบบจัดไว้จะคงกลุ่มเดิม}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "ปิดกฎกลุ่มใช่ไหม",

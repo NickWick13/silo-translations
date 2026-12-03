@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Pārvietot {position}. noteikumu uz augšu",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "nav grupas",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Grupas vēl nav ziņotas",
-  "web.admin.settings.signIn.groupMapping.noRules": "Vēl nav noteikumu, tāpēc visi saņem rezerves grupu.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Vēl nav noteikumu, tāpēc visi konti, ko pārvalda noteikumi, saņem rezerves grupu.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Izslēgt",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, zero {# konti tagad tiks pārvietoti uz grupu „{group}”. Administratora izvietotie konti saglabā savu grupu.} one {# konts tagad tiks pārvietots uz grupu „{group}”. Administratora izvietotie konti saglabā savu grupu.} other {# konti tagad tiks pārvietoti uz grupu „{group}”. Administratora izvietotie konti saglabā savu grupu.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Vai izslēgt grupu noteikumus?",

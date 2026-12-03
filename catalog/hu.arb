@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "{position}. szabály mozgatása feljebb",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "nincs csoport",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Még nincs jelentett csoport",
-  "web.admin.settings.signIn.groupMapping.noRules": "Még nincsenek szabályok, ezért mindenki a tartalék csoportba kerül.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Még nincsenek szabályok, ezért minden fiók, amelyet a szabályok kezelnek, a tartalék csoportba kerül.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Kikapcsolás",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# fiók most átkerül a(z) {group} csoportba. A rendszergazda által elhelyezett fiókok megtartják a csoportjukat.} other {# fiók most átkerül a(z) {group} csoportba. A rendszergazda által elhelyezett fiókok megtartják a csoportjukat.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Kikapcsolja a csoportszabályokat?",

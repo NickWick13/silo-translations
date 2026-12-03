@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Chuyển quy tắc {position} lên",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "không có nhóm",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Chưa có nhóm nào được báo cáo",
-  "web.admin.settings.signIn.groupMapping.noRules": "Chưa có quy tắc nào, nên mọi người đều nhận nhóm dự phòng.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Chưa có quy tắc nào, nên mọi tài khoản do các quy tắc quản lý đều nhận nhóm dự phòng.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Tắt",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# tài khoản sẽ chuyển sang nhóm {group} ngay bây giờ. Các tài khoản do quản trị viên xếp nhóm vẫn giữ nhóm của mình.} other {# tài khoản sẽ chuyển sang nhóm {group} ngay bây giờ. Các tài khoản do quản trị viên xếp nhóm vẫn giữ nhóm của mình.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Tắt quy tắc nhóm?",

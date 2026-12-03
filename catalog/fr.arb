@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Monter la règle {position}",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "aucun groupe",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Aucun groupe indiqué pour l’instant",
-  "web.admin.settings.signIn.groupMapping.noRules": "Aucune règle pour l’instant, donc tout le monde reçoit le groupe de repli.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Aucune règle pour l’instant, donc chaque compte géré par les règles reçoit le groupe de repli.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Désactiver",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# compte passe maintenant dans {group}. Les comptes placés par un administrateur conservent leur groupe.} many {# de comptes passent maintenant dans {group}. Les comptes placés par un administrateur conservent leur groupe.} other {# comptes passent maintenant dans {group}. Les comptes placés par un administrateur conservent leur groupe.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Désactiver les règles de groupe ?",

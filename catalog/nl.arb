@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Regel {position} omhoog verplaatsen",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "geen groep",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Nog geen groepen doorgegeven",
-  "web.admin.settings.signIn.groupMapping.noRules": "Nog geen regels, dus iedereen krijgt de terugvalgroep.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Nog geen regels, dus elk account dat onder de regels valt, krijgt de terugvalgroep.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Uitzetten",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# account gaat nu naar {group}. Accounts die een beheerder heeft geplaatst, houden hun groep.} other {# accounts gaan nu naar {group}. Accounts die een beheerder heeft geplaatst, houden hun groep.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Groepsregels uitzetten?",

@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Regel {position} nach oben verschieben",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "keine Gruppe",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Noch keine Gruppen gemeldet",
-  "web.admin.settings.signIn.groupMapping.noRules": "Noch keine Regeln, daher erhalten alle die Ersatzgruppe.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Noch keine Regeln, daher erhalten alle Konten, die die Regeln verwalten, die Ersatzgruppe.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Ausschalten",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# Konto wechselt jetzt zu {group}. Konten, die ein Admin zugewiesen hat, behalten ihre Gruppe.} other {# Konten wechseln jetzt zu {group}. Konten, die ein Admin zugewiesen hat, behalten ihre Gruppe.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Gruppenregeln ausschalten?",

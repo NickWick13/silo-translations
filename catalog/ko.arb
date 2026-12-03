@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "규칙 {position} 위로 이동",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "그룹 없음",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "아직 보고된 그룹 없음",
-  "web.admin.settings.signIn.groupMapping.noRules": "아직 규칙이 없어서 모든 사용자가 대체 그룹에 배정돼요.",
+  "web.admin.settings.signIn.groupMapping.noRules": "아직 규칙이 없어서 규칙이 관리하는 모든 계정이 대체 그룹에 배정돼요.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "끄기",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, other {계정 #개가 지금 {group} 그룹으로 이동해요. 관리자가 지정한 계정은 그룹을 유지해요.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "그룹 규칙을 끌까요?",

@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Premakni pravilo {position} navzgor",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "brez skupine",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Skupine še niso bile sporočene",
-  "web.admin.settings.signIn.groupMapping.noRules": "Pravil še ni, zato vsi dobijo nadomestno skupino.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Pravil še ni, zato vsi računi, ki jih upravljajo pravila, dobijo nadomestno skupino.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Izklopi",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# račun se zdaj premakne v skupino {group}. Računi, ki jih je razvrstil skrbnik, ohranijo svojo skupino.} two {# računa se zdaj premakneta v skupino {group}. Računi, ki jih je razvrstil skrbnik, ohranijo svojo skupino.} few {# računi se zdaj premaknejo v skupino {group}. Računi, ki jih je razvrstil skrbnik, ohranijo svojo skupino.} other {# računov se zdaj premakne v skupino {group}. Računi, ki jih je razvrstil skrbnik, ohranijo svojo skupino.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Želite izklopiti pravila skupin?",

@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Mutați regula {position} în sus",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "niciun grup",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Niciun grup raportat încă",
-  "web.admin.settings.signIn.groupMapping.noRules": "Nu există încă reguli, așa că toată lumea primește grupul de rezervă.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Nu există încă reguli, așa că toate conturile gestionate de reguli primesc grupul de rezervă.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Dezactivați",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# cont se mută acum în grupul {group}. Conturile plasate de un administrator își păstrează grupul.} few {# conturi se mută acum în grupul {group}. Conturile plasate de un administrator își păstrează grupul.} other {# de conturi se mută acum în grupul {group}. Conturile plasate de un administrator își păstrează grupul.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Dezactivați regulile de grup?",

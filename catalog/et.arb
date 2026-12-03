@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Liiguta reegel {position} üles",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "rühm puudub",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Rühmi pole veel teatatud",
-  "web.admin.settings.signIn.groupMapping.noRules": "Reegleid pole veel, seega saavad kõik varurühma.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Reegleid pole veel, seega saavad kõik reeglitega hallatavad kontod varurühma.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Lülita välja",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# konto viiakse nüüd rühma {group}. Administraatori paigutatud kontod jäävad oma rühma.} other {# kontot viiakse nüüd rühma {group}. Administraatori paigutatud kontod jäävad oma rühma.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Kas lülitada rühmareeglid välja?",

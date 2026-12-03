@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Преместване на правило {position} нагоре",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "без група",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Все още няма отчетени групи",
-  "web.admin.settings.signIn.groupMapping.noRules": "Все още няма правила, затова всички получават резервната група.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Все още няма правила, затова всеки акаунт, управляван от правилата, получава резервната група.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Изключване",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# акаунт се премества сега в групата {group}. Акаунтите, поставени от администратор, запазват групата си.} other {# акаунта се преместват сега в групата {group}. Акаунтите, поставени от администратор, запазват групата си.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Да се изключат ли правилата за групи?",

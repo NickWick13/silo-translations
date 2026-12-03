@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Pindahkan aturan {position} ke atas",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "tanpa grup",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Belum ada grup yang dilaporkan",
-  "web.admin.settings.signIn.groupMapping.noRules": "Belum ada aturan, jadi semua orang mendapat grup pengganti.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Belum ada aturan, jadi setiap akun yang dikelola aturan mendapat grup pengganti.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Nonaktifkan",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, other {# akun pindah ke {group} sekarang. Akun yang ditempatkan administrator mempertahankan grupnya.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Nonaktifkan aturan grup?",

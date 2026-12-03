@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "ルール{position}を上に移動",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "グループなし",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "報告されたグループはまだありません",
-  "web.admin.settings.signIn.groupMapping.noRules": "ルールがまだないため、全員にフォールバックグループが適用されます。",
+  "web.admin.settings.signIn.groupMapping.noRules": "ルールがまだないため、ルールで管理されるすべてのアカウントにフォールバックグループが適用されます。",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "オフにする",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, other {#件のアカウントが今すぐ{group}に移動します。管理者が割り当てたアカウントはグループを維持します。}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "グループルールをオフにしますか？",

@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Flytt regel {position} opp",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "ingen gruppe",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Ingen grupper rapportert ennå",
-  "web.admin.settings.signIn.groupMapping.noRules": "Ingen regler ennå, så alle får reservegruppen.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Ingen regler ennå, så alle kontoer som reglene styrer, får reservegruppen.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Slå av",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# konto flyttes til {group} nå. Kontoer en administrator har plassert, beholder gruppen sin.} other {# kontoer flyttes til {group} nå. Kontoer en administrator har plassert, beholder gruppen sin.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Vil du slå av gruppereglene?",

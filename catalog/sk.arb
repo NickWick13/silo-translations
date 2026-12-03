@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Posunúť pravidlo {position} nahor",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "žiadna skupina",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Zatiaľ neboli nahlásené žiadne skupiny",
-  "web.admin.settings.signIn.groupMapping.noRules": "Zatiaľ nie sú žiadne pravidlá, takže všetci dostanú záložnú skupinu.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Zatiaľ nie sú žiadne pravidlá, takže každý účet, ktorý pravidlá spravujú, dostane záložnú skupinu.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Vypnúť",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# účet sa teraz presunie do skupiny {group}. Účty, ktoré zaradil správca, si svoju skupinu ponechajú.} few {# účty sa teraz presunú do skupiny {group}. Účty, ktoré zaradil správca, si svoju skupinu ponechajú.} many {# účtu sa teraz presunie do skupiny {group}. Účty, ktoré zaradil správca, si svoju skupinu ponechajú.} other {# účtov sa teraz presunie do skupiny {group}. Účty, ktoré zaradil správca, si svoju skupinu ponechajú.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Vypnúť pravidlá skupín?",

@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "הזזת כלל {position} למעלה",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "ללא קבוצה",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "עדיין לא דווחו קבוצות",
-  "web.admin.settings.signIn.groupMapping.noRules": "אין עדיין כללים, ולכן כולם מקבלים את קבוצת ברירת המחדל.",
+  "web.admin.settings.signIn.groupMapping.noRules": "אין עדיין כללים, ולכן כל חשבון שהכללים מנהלים מקבל את קבוצת ברירת המחדל.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "כיבוי",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {חשבון אחד יועבר עכשיו לקבוצה {group}. חשבונות שמנהל שייך שומרים על הקבוצה שלהם.} two {# חשבונות יועברו עכשיו לקבוצה {group}. חשבונות שמנהל שייך שומרים על הקבוצה שלהם.} other {# חשבונות יועברו עכשיו לקבוצה {group}. חשבונות שמנהל שייך שומרים על הקבוצה שלהם.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "לכבות את כללי הקבוצות?",

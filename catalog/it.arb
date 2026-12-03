@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Sposta su la regola {position}",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "nessun gruppo",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Nessun gruppo comunicato finora",
-  "web.admin.settings.signIn.groupMapping.noRules": "Nessuna regola ancora, quindi tutti ricevono il gruppo di riserva.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Nessuna regola per ora, quindi ogni account gestito dalle regole riceve il gruppo di riserva.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Disattiva",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# account passa subito al gruppo {group}. Gli account assegnati da un admin mantengono il proprio gruppo.} many {# di account passano subito al gruppo {group}. Gli account assegnati da un admin mantengono il proprio gruppo.} other {# account passano subito al gruppo {group}. Gli account assegnati da un admin mantengono il proprio gruppo.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Disattivare le regole dei gruppi?",

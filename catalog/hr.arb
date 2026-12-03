@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Pomakni pravilo {position} prema gore",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "nema grupe",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Još nema prijavljenih grupa",
-  "web.admin.settings.signIn.groupMapping.noRules": "Još nema pravila pa svi dobivaju rezervnu grupu.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Još nema pravila pa svaki račun kojim pravila upravljaju dobiva rezervnu grupu.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Isključi",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# račun sada prelazi u grupu {group}. Računi koje je smjestio administrator zadržavaju svoju grupu.} few {# računa sada prelaze u grupu {group}. Računi koje je smjestio administrator zadržavaju svoju grupu.} other {# računa sada prelazi u grupu {group}. Računi koje je smjestio administrator zadržavaju svoju grupu.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Isključiti pravila grupa?",

@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Переместить правило {position} вверх",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "нет группы",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Группы пока не получены",
-  "web.admin.settings.signIn.groupMapping.noRules": "Правил пока нет, поэтому все получают резервную группу.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Правил пока нет, поэтому все аккаунты, которыми управляют правила, получают резервную группу.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Выключить",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# аккаунт сейчас перейдёт в группу «{group}». Аккаунты, размещённые администратором, сохранят свою группу.} few {# аккаунта сейчас перейдут в группу «{group}». Аккаунты, размещённые администратором, сохранят свою группу.} many {# аккаунтов сейчас перейдут в группу «{group}». Аккаунты, размещённые администратором, сохранят свою группу.} other {# аккаунта сейчас перейдут в группу «{group}». Аккаунты, размещённые администратором, сохранят свою группу.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Выключить правила групп?",

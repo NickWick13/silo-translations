@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Perkelti taisyklę {position} aukštyn",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "nėra grupės",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Grupių dar nepranešta",
-  "web.admin.settings.signIn.groupMapping.noRules": "Taisyklių dar nėra, todėl visiems priskiriama atsarginė grupė.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Taisyklių dar nėra, todėl visoms taisyklių valdomoms paskyroms priskiriama atsarginė grupė.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Išjungti",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# paskyra dabar perkeliama į grupę „{group}“. Administratoriaus priskirtos paskyros išlaiko savo grupę.} few {# paskyros dabar perkeliamos į grupę „{group}“. Administratoriaus priskirtos paskyros išlaiko savo grupę.} many {# paskyros dabar perkeliama į grupę „{group}“. Administratoriaus priskirtos paskyros išlaiko savo grupę.} other {# paskyrų dabar perkeliama į grupę „{group}“. Administratoriaus priskirtos paskyros išlaiko savo grupę.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Išjungti grupių taisykles?",

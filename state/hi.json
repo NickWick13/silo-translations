@@ -84816,13 +84816,13 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.groupMapping.accountsManaged": {
-    "source": "001a304c8097ad0e",
+    "source": "938585ef6edaf2f2",
     "value": "d0a1c705db345abb",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.groupMapping.accountsPinned": {
-    "source": "f4db4ec0ea6d8ab6",
+    "source": "6964efc6fd0b9cc8",
     "value": "fcc82e9e15e750f5",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -84840,7 +84840,7 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.groupMapping.adoptAction": {
-    "source": "9111e46561d07010",
+    "source": "e003a1e2d5915fdc",
     "value": "2d8c83b98f732e1d",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -84960,8 +84960,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.groupMapping.noRules": {
-    "source": "f879d3aebdc5b61d",
-    "value": "ee5590f191ed0800",
+    "source": "d745b44548a42241",
+    "value": "82ca2d429c19f4e0",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -84972,8 +84972,8 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": {
-    "source": "92cb6a6c7ac5547a",
-    "value": "e83ac8b0de7e1d80",
+    "source": "03a3251fc7c59554",
+    "value": "dedea0f3d1e68dff",
     "by": "opus",
     "model": "claude-opus-5-5"
   },

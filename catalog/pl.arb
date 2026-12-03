@@ -14160,7 +14160,7 @@
   "web.admin.settings.signIn.groupMapping.moveUp": "Przesuń regułę {position} w górę",
   "web.admin.settings.signIn.groupMapping.noAccessGroup": "brak grupy",
   "web.admin.settings.signIn.groupMapping.noGroupsYet": "Nie zgłoszono jeszcze grup",
-  "web.admin.settings.signIn.groupMapping.noRules": "Brak reguł, więc wszyscy otrzymują grupę zapasową.",
+  "web.admin.settings.signIn.groupMapping.noRules": "Brak reguł, więc każde konto zarządzane przez reguły otrzymuje grupę zapasową.",
   "web.admin.settings.signIn.groupMapping.offConfirmAction": "Wyłącz",
   "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# konto zostanie teraz przeniesione do grupy {group}. Konta przypisane przez administratora zachowują swoją grupę.} few {# konta zostaną teraz przeniesione do grupy {group}. Konta przypisane przez administratora zachowują swoją grupę.} many {# kont zostanie teraz przeniesionych do grupy {group}. Konta przypisane przez administratora zachowują swoją grupę.} other {# konta zostanie teraz przeniesione do grupy {group}. Konta przypisane przez administratora zachowują swoją grupę.}}",
   "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Wyłączyć reguły grup?",
