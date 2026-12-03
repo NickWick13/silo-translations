@@ -89526,6 +89526,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.users.detail.access.groupManagement.loadFailed": {
+    "source": "f5eec3f6956fb792",
+    "value": "13f4692964943c83",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.users.detail.access.groupManagement.managedByRule": {
     "source": "2a85b072a020a005",
     "value": "97c6b1287c168cdf",
@@ -89559,6 +89565,12 @@
   "web.admin.users.detail.access.groupManagement.pinned": {
     "source": "80bf3ea76a793a57",
     "value": "00e72dd7923095ab",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.users.detail.access.groupManagement.retry": {
+    "source": "b6b89df3c4607043",
+    "value": "b8784c8dd5636ff2",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
