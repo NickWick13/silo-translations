@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "A bejelentők e-mail-címének megosztása a hibakövetővel, hogy a hibajelentések a hozzájuk tartozó hibakövető-fiókok alá kerüljenek.",
   "web.admin.issues.trackers.editor.name": "Név",
   "web.admin.issues.trackers.editor.relayComments": "Megjegyzések megosztása a hibakövetővel",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "A hibakövető a bejelentők megjegyzéseit, a nála már meglévő problémához csatlakozó bejelentések szövegét és a minden bejelentőnek szóló válaszait is megkapja. A bejelentők tájékoztatást kapnak arról, hová írnak.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "A hibakövető a bejelentők megjegyzéseit, a nála már meglévő problémához csatlakozó bejelentések szövegét és a minden bejelentőnek szóló válaszait is megkapja. Az egyetlen bejelentőnek szóló válaszok itt maradnak. A bejelentők tájékoztatást kapnak arról, hová írnak.",
   "web.admin.issues.trackers.editor.requestServer": "Egy kéréskezelő szerver URL-jének és API-kulcsának újrahasználata",
   "web.admin.issues.trackers.editor.requestServerDescription": "Csak az ugyanabból a bővítményből származó kéréskezelő szerverek jelennek meg. Az adott szerver módosításai itt is érvényesek.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nem, megadás itt",

@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Comparte con el gestor las direcciones de correo electrónico de quienes informan para que las incidencias se registren en sus cuentas correspondientes del gestor.",
   "web.admin.issues.trackers.editor.name": "Nombre",
   "web.admin.issues.trackers.editor.relayComments": "Compartir comentarios con el gestor",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envía también al gestor los comentarios de los informantes, el texto de los informes que se suman a una incidencia que ya tiene y tus respuestas a todos los informantes. Los informantes saben adónde va lo que escriben.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envía también al gestor los comentarios de los informantes, el texto de los informes que se suman a una incidencia que ya tiene y tus respuestas a todos los informantes. Las respuestas a un solo informante se quedan aquí. Se indica a los informantes adónde va lo que escriben.",
   "web.admin.issues.trackers.editor.requestServer": "Reutilizar la URL y la clave de API de un servidor de solicitudes",
   "web.admin.issues.trackers.editor.requestServerDescription": "Solo se muestran los servidores de solicitudes del mismo complemento. Los cambios en ese servidor también se aplican aquí.",
   "web.admin.issues.trackers.editor.requestServerNone": "No, introducirlas aquí",

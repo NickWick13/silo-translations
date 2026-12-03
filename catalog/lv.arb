@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Ziņotāju e-pasta adreses tiek kopīgotas ar izsekotāju, lai problēmas tiktu reģistrētas viņu atbilstošajos izsekotāja kontos.",
   "web.admin.issues.trackers.editor.name": "Nosaukums",
   "web.admin.issues.trackers.editor.relayComments": "Kopīgot komentārus ar izsekotāju",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Sūtīt izsekotājam arī ziņotāju komentārus, to ziņojumu tekstu, kas pievienojas izsekotājā jau esošai problēmai, un jūsu atbildes visiem ziņotājiem. Ziņotāji tiek informēti, kur nonāk viņu rakstītais.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Sūtīt izsekotājam arī ziņotāju komentārus, to ziņojumu tekstu, kas pievienojas izsekotājā jau esošai problēmai, un jūsu atbildes visiem ziņotājiem. Atbildes vienam ziņotājam paliek šeit. Ziņotāji tiek informēti, kur nonāk viņu rakstītais.",
   "web.admin.issues.trackers.editor.requestServer": "Atkārtoti izmantot pieprasījumu servera URL un API atslēgu",
   "web.admin.issues.trackers.editor.requestServerDescription": "Tiek rādīti tikai tā paša spraudņa pieprasījumu serveri. Šī servera izmaiņas tiek piemērotas arī šeit.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nē, ievadīt tos šeit",

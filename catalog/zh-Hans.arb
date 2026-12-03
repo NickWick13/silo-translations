@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "与跟踪器共享报告者的电子邮件地址，以便将问题归入与之匹配的跟踪器账户下。",
   "web.admin.issues.trackers.editor.name": "名称",
   "web.admin.issues.trackers.editor.relayComments": "与跟踪器共享评论",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "同时向跟踪器发送报告者的评论、并入其已有问题的报告内容，以及你对所有报告者的回复。报告者会被告知他们写的内容发往何处。",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "同时向跟踪器发送报告者的评论、并入其已有问题的报告内容，以及你对所有报告者的回复。仅发给单个报告者的回复只保留在这里。报告者会被告知他们写的内容发往何处。",
   "web.admin.issues.trackers.editor.requestServer": "复用请求服务器的URL和API密钥",
   "web.admin.issues.trackers.editor.requestServerDescription": "仅列出来自同一插件的请求服务器。对该服务器的更改也会应用到此处。",
   "web.admin.issues.trackers.editor.requestServerNone": "不，在此处输入",

@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Dijeli e-adrese prijavitelja s trackerom kako bi se problemi prijavljivali pod njihovim odgovarajućim računima u trackeru.",
   "web.admin.issues.trackers.editor.name": "Naziv",
   "web.admin.issues.trackers.editor.relayComments": "Dijeli komentare s trackerom",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "U tracker šaljite i komentare prijavitelja, tekst prijava pridruženih problemu koji tracker već ima te svoje odgovore svim prijaviteljima. Prijavitelji su obaviješteni kamo pišu.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "U tracker šaljite i komentare prijavitelja, tekst prijava koje se pridružuju problemu koji tracker već ima te svoje odgovore svim prijaviteljima. Odgovori pojedinom prijavitelju ostaju ovdje. Prijavitelji su obaviješteni kamo pišu.",
   "web.admin.issues.trackers.editor.requestServer": "Ponovno upotrijebi URL i API ključ poslužitelja za zahtjeve",
   "web.admin.issues.trackers.editor.requestServerDescription": "Navedeni su samo poslužitelji za zahtjeve iz istog dodatka. Promjene tog poslužitelja primjenjuju se i ovdje.",
   "web.admin.issues.trackers.editor.requestServerNone": "Ne, unijet ću ih ovdje",

@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Comparteix les adreces electròniques dels informants amb el gestor perquè les incidències es registrin amb els seus comptes corresponents del gestor.",
   "web.admin.issues.trackers.editor.name": "Nom",
   "web.admin.issues.trackers.editor.relayComments": "Comparteix els comentaris amb el gestor",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envia també al gestor els comentaris dels informants, el text dels informes que s’afegeixen a una incidència que ja té i les teves respostes a cada informant. Als informants se’ls indica on escriuen.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Envia també al gestor els comentaris dels informants, el text dels informes que s’afegeixen a una incidència que ja té i les teves respostes a tots els informants. Les respostes a un sol informant es queden aquí. S’indica als informants on escriuen.",
   "web.admin.issues.trackers.editor.requestServer": "Reutilitza l’URL i la clau d’API d’un servidor de sol·licituds",
   "web.admin.issues.trackers.editor.requestServerDescription": "Només es mostren els servidors de sol·licituds del mateix connector. Els canvis en aquell servidor també s’apliquen aquí.",
   "web.admin.issues.trackers.editor.requestServerNone": "No, introdueix-los aquí",

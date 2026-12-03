@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "報告者のメールアドレスをトラッカーと共有し、一致するトラッカーのアカウントで問題を登録します。",
   "web.admin.issues.trackers.editor.name": "名前",
   "web.admin.issues.trackers.editor.relayComments": "コメントをトラッカーと共有",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "報告者のコメント、トラッカーにすでにある問題に統合された報告の本文、すべての報告者への返信もトラッカーに送信します。報告者には、書き込んだ内容の送信先が案内されます。",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "報告者のコメント、トラッカーにすでにある問題に統合された報告の本文、すべての報告者への返信もトラッカーに送信します。1人の報告者に宛てた返信は送信されず、ここに残ります。報告者には、書き込んだ内容の送信先が案内されます。",
   "web.admin.issues.trackers.editor.requestServer": "リクエストサーバーのURLとAPIキーを再利用",
   "web.admin.issues.trackers.editor.requestServerDescription": "同じプラグインのリクエストサーバーのみが表示されます。そのサーバーへの変更はここにも適用されます。",
   "web.admin.issues.trackers.editor.requestServerNone": "再利用しない（ここで入力）",

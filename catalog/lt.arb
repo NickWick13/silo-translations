@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Bendrinti pranešėjų el. pašto adresus su sekimo sistema, kad problemos būtų registruojamos atitinkamose jų sekimo sistemos paskyrose.",
   "web.admin.issues.trackers.editor.name": "Pavadinimas",
   "web.admin.issues.trackers.editor.relayComments": "Bendrinti komentarus su sekimo sistema",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Taip pat siųsti į sekimo sistemą pranešėjų komentarus, pranešimų, prijungiamų prie joje jau esančios problemos, tekstą ir jūsų atsakymus visiems pranešėjams. Pranešėjams nurodoma, kur jie rašo.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Taip pat siųsti į sekimo sistemą pranešėjų komentarus, pranešimų, prijungiamų prie joje jau esančios problemos, tekstą ir jūsų atsakymus visiems pranešėjams. Atsakymai vienam pranešėjui lieka čia. Pranešėjams nurodoma, kur jie rašo.",
   "web.admin.issues.trackers.editor.requestServer": "Naudoti užklausų serverio URL ir API raktą",
   "web.admin.issues.trackers.editor.requestServerDescription": "Rodomi tik to paties papildinio užklausų serveriai. To serverio pakeitimai taikomi ir čia.",
   "web.admin.issues.trackers.editor.requestServerNone": "Ne, įvesti juos čia",

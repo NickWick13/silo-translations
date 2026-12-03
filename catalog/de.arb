@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Die E-Mail-Adressen meldender Personen mit dem Tracker teilen, damit Probleme unter ihren passenden Tracker-Konten erfasst werden.",
   "web.admin.issues.trackers.editor.name": "Name",
   "web.admin.issues.trackers.editor.relayComments": "Kommentare mit dem Tracker teilen",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Sende dem Tracker außerdem die Kommentare der Meldenden, den Text von Meldungen, die einem dort bereits vorhandenen Problem zugeordnet werden, und deine Antworten an alle Meldenden. Meldende erfahren, wohin sie schreiben.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Sende dem Tracker außerdem die Kommentare der Meldenden, den Text von Meldungen, die einem dort bereits vorhandenen Problem zugeordnet werden, und deine Antworten an alle Meldenden. Antworten an eine einzelne meldende Person bleiben hier. Meldende erfahren, wohin sie schreiben.",
   "web.admin.issues.trackers.editor.requestServer": "URL und API-Schlüssel eines Anfrage-Servers wiederverwenden",
   "web.admin.issues.trackers.editor.requestServerDescription": "Es werden nur Anfrage-Server desselben Plugins aufgeführt. Änderungen an diesem Server gelten auch hier.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nein, hier eingeben",

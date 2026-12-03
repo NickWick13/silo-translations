@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "แชร์อีเมลของผู้รายงานกับระบบติดตาม เพื่อให้ปัญหาอยู่ภายใต้บัญชีในระบบติดตามที่ตรงกัน",
   "web.admin.issues.trackers.editor.name": "ชื่อ",
   "web.admin.issues.trackers.editor.relayComments": "แชร์ความคิดเห็นกับตัวติดตาม",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "ส่งความคิดเห็นของผู้รายงาน ข้อความในรายงานที่รวมเข้ากับปัญหาที่ตัวติดตามมีอยู่แล้ว และการตอบกลับของคุณถึงผู้รายงานทุกคนไปยังตัวติดตามด้วย ผู้รายงานจะได้รับแจ้งว่าข้อความที่เขียนจะส่งไปที่ใด",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "ส่งความคิดเห็นของผู้รายงาน ข้อความในรายงานที่รวมเข้ากับปัญหาที่ตัวติดตามมีอยู่แล้ว และการตอบกลับของคุณถึงผู้รายงานทุกคนไปยังตัวติดตามด้วย การตอบกลับถึงผู้รายงานคนเดียวจะอยู่ที่นี่ ผู้รายงานจะได้รับแจ้งว่าข้อความที่เขียนจะส่งไปที่ใด",
   "web.admin.issues.trackers.editor.requestServer": "ใช้ URL และคีย์ API ของเซิร์ฟเวอร์คำขอที่มีอยู่",
   "web.admin.issues.trackers.editor.requestServerDescription": "แสดงเซิร์ฟเวอร์คำขอจากปลั๊กอินเดียวกันเท่านั้น การเปลี่ยนแปลงเซิร์ฟเวอร์นั้นจะมีผลที่นี่ด้วย",
   "web.admin.issues.trackers.editor.requestServerNone": "ไม่ใช้ ป้อนที่นี่",

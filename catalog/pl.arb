@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Udostępniaj trackerowi adresy e-mail osób zgłaszających, aby zgłoszenia trafiały na pasujące do nich konta w trackerze.",
   "web.admin.issues.trackers.editor.name": "Nazwa",
   "web.admin.issues.trackers.editor.relayComments": "Udostępniaj komentarze trackerowi",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Wysyłaj do trackera także komentarze osób zgłaszających, treść zgłoszeń dołączanych do problemu, który już w nim jest, oraz twoje odpowiedzi do wszystkich osób zgłaszających. Osoby zgłaszające są informowane, dokąd trafia to, co piszą.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Wysyłaj do trackera także komentarze osób zgłaszających, treść zgłoszeń dołączanych do problemu, który już w nim jest, oraz twoje odpowiedzi do wszystkich osób zgłaszających. Odpowiedzi do jednej osoby zgłaszającej pozostają tutaj. Osoby zgłaszające są informowane, dokąd trafia to, co piszą.",
   "web.admin.issues.trackers.editor.requestServer": "Użyj adresu URL i klucza API serwera próśb",
   "web.admin.issues.trackers.editor.requestServerDescription": "Wyświetlane są tylko serwery próśb z tej samej wtyczki. Zmiany na tym serwerze obowiązują także tutaj.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nie, wpiszę je tutaj",

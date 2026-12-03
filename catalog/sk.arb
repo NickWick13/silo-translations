@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "E-mailové adresy autorov hlásení sa zdieľajú s trackerom, aby sa problémy zakladali pod ich zodpovedajúcimi účtami v trackeri.",
   "web.admin.issues.trackers.editor.name": "Názov",
   "web.admin.issues.trackers.editor.relayComments": "Zdieľať komentáre s trackerom",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Odosielať do trackera aj komentáre nahlasovateľov, text hlásení pripojených k problému, ktorý už v ňom je, a vaše odpovede všetkým nahlasovateľom. Nahlasovatelia sa dozvedia, kam píšu.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Odosielať do trackera aj komentáre nahlasovateľov, text hlásení pripojených k problému, ktorý už v ňom je, a vaše odpovede všetkým nahlasovateľom. Odpovede jednému nahlasovateľovi zostanú tu. Nahlasovatelia sa dozvedia, kam píšu.",
   "web.admin.issues.trackers.editor.requestServer": "Použiť URL a kľúč API servera žiadostí",
   "web.admin.issues.trackers.editor.requestServerDescription": "Zobrazujú sa iba servery žiadostí z rovnakého doplnku. Zmeny tohto servera sa prejavia aj tu.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nie, zadať ich tu",

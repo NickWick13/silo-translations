@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Chia sẻ địa chỉ email của người báo cáo với trình theo dõi để sự cố được ghi dưới tài khoản trình theo dõi tương ứng của họ.",
   "web.admin.issues.trackers.editor.name": "Tên",
   "web.admin.issues.trackers.editor.relayComments": "Chia sẻ bình luận với trình theo dõi",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Gửi thêm cho trình theo dõi bình luận của người báo cáo, nội dung các báo cáo được gộp vào sự cố mà trình theo dõi đã có, và phản hồi của bạn gửi tới mọi người báo cáo. Người báo cáo sẽ được cho biết nội dung họ viết được gửi đến đâu.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Gửi thêm cho trình theo dõi bình luận của người báo cáo, nội dung các báo cáo được gộp vào sự cố mà trình theo dõi đã có, và phản hồi của bạn gửi tới tất cả người báo cáo. Phản hồi gửi cho một người báo cáo chỉ được lưu ở đây. Người báo cáo sẽ được cho biết nội dung họ viết được gửi đến đâu.",
   "web.admin.issues.trackers.editor.requestServer": "Dùng lại URL và khóa API của một máy chủ yêu cầu",
   "web.admin.issues.trackers.editor.requestServerDescription": "Chỉ liệt kê các máy chủ yêu cầu từ cùng plugin. Thay đổi đối với máy chủ đó cũng áp dụng ở đây.",
   "web.admin.issues.trackers.editor.requestServerNone": "Không, nhập tại đây",

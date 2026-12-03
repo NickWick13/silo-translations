@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Deel de e-mailadressen van melders met de tracker, zodat meldingen onder hun bijbehorende trackeraccounts worden aangemaakt.",
   "web.admin.issues.trackers.editor.name": "Naam",
   "web.admin.issues.trackers.editor.relayComments": "Reacties delen met de tracker",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Stuur de tracker ook de reacties van melders, de tekst van meldingen die bij een probleem komen dat al in de tracker staat, en je antwoorden aan alle melders. Melders zien waar hun tekst naartoe gaat.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Stuur de tracker ook de reacties van melders, de tekst van meldingen die bij een probleem komen dat al in de tracker staat, en je antwoorden aan alle melders. Antwoorden aan één melder blijven hier. Melders zien waar hun tekst naartoe gaat.",
   "web.admin.issues.trackers.editor.requestServer": "URL en API-sleutel van een aanvraagserver hergebruiken",
   "web.admin.issues.trackers.editor.requestServerDescription": "Alleen aanvraagservers van dezelfde plug-in worden weergegeven. Wijzigingen aan die server gelden hier ook.",
   "web.admin.issues.trackers.editor.requestServerNone": "Nee, hier invoeren",

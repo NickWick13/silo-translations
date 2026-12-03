@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Kongsi alamat e-mel pelapor dengan penjejak supaya isu difailkan di bawah akaun penjejak mereka yang sepadan.",
   "web.admin.issues.trackers.editor.name": "Nama",
   "web.admin.issues.trackers.editor.relayComments": "Kongsi ulasan dengan penjejak",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Turut hantar kepada penjejak ulasan pelapor, kandungan laporan yang menyertai isu yang sudah ada dalam penjejak itu, dan balasan anda kepada setiap pelapor. Pelapor dimaklumkan tentang tempat tulisan mereka dihantar.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Turut hantar kepada penjejak ulasan pelapor, teks laporan yang menyertai isu yang sudah ada dalam penjejak itu dan balasan anda kepada semua pelapor. Balasan kepada seorang pelapor kekal di sini. Pelapor dimaklumkan tentang perkara ini di tempat mereka menulis.",
   "web.admin.issues.trackers.editor.requestServer": "Guna semula URL dan kunci API pelayan permintaan",
   "web.admin.issues.trackers.editor.requestServerDescription": "Hanya pelayan permintaan daripada pemalam yang sama disenaraikan. Perubahan pada pelayan itu turut berkuat kuasa di sini.",
   "web.admin.issues.trackers.editor.requestServerNone": "Tidak, masukkan di sini",

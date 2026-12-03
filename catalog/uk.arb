@@ -10612,7 +10612,7 @@
   "web.admin.issues.trackers.editor.matchByEmailDescription": "Передавати трекеру адреси електронної пошти авторів, щоб проблеми створювалися від їхніх відповідних облікових записів у трекері.",
   "web.admin.issues.trackers.editor.name": "Назва",
   "web.admin.issues.trackers.editor.relayComments": "Ділитися коментарями з трекером",
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Також надсилати в трекер коментарі авторів повідомлень, текст повідомлень, що приєднуються до вже наявної в ньому проблеми, і ваші відповіді всім авторам повідомлень. Автори повідомлень бачать, куди потрапляє те, що вони пишуть.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Також надсилати в трекер коментарі авторів повідомлень, текст повідомлень, що приєднуються до вже наявної в ньому проблеми, і ваші відповіді всім авторам повідомлень. Відповіді одному автору повідомлення залишаються тут. Автори повідомлень бачать, куди потрапляє те, що вони пишуть.",
   "web.admin.issues.trackers.editor.requestServer": "Використати URL і ключ API сервера запитів",
   "web.admin.issues.trackers.editor.requestServerDescription": "У списку лише сервери запитів із того самого плагіна. Зміни на цьому сервері застосовуються й тут.",
   "web.admin.issues.trackers.editor.requestServerNone": "Ні, ввести їх тут",
