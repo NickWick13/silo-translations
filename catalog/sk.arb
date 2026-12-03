@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Náskok pred klientom",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Úplné playlisty pre kopírované video",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Experimentálne. Vytvorí celý playlist kopírovania videa vopred podľa kľúčových snímok namiesto toho, aby rástol počas prehrávania. Pomáha predchádzať zamŕzaniu prehliadača Safari počas prehrávania; pretáčanie ďaleko dopredu spustí kopírovanie znova od daného miesta.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Úplné playlisty pre kopírované video vo formáte MPEG-TS",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Experimentálne. To isté pre video, ktoré Silo kopíruje do formátu MPEG-TS, ktorý prehráva aplikácia Roku. Aplikácia Roku potom začne prehrávať od začiatku, nie až o niekoľko sekúnd neskôr.",
   "web.admin.settings.playback.transcoding.dir": "Priečinok prekódovania",
   "web.admin.settings.playback.transcoding.dirDescription": "Použite rýchle lokálne úložisko s dostatkom voľného miesta. Ak chcete použiť {path}, nechajte prázdne.",
   "web.admin.settings.playback.transcoding.enabled": "Prekódovanie videa",

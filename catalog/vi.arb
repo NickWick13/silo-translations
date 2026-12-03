@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Bộ đệm phía trước",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Danh sách phát đầy đủ cho video sao chép",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Thử nghiệm. Tạo trước toàn bộ danh sách phát sao chép video từ các khung hình chính thay vì mở rộng dần trong lúc phát. Giúp Safari không bị treo giữa chừng; tua tới xa sẽ bắt đầu sao chép lại từ vị trí đó.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Danh sách phát đầy đủ cho video được sao chép trong MPEG-TS",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Thử nghiệm. Tương tự như trên, cho video mà Silo sao chép vào MPEG-TS, định dạng ứng dụng Roku phát. Khi đó, Roku sẽ bắt đầu từ đầu thay vì từ vài giây sau.",
   "web.admin.settings.playback.transcoding.dir": "Thư mục chuyển mã",
   "web.admin.settings.playback.transcoding.dirDescription": "Dùng bộ nhớ cục bộ nhanh và còn nhiều dung lượng trống. Để trống để dùng {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Chuyển mã video",

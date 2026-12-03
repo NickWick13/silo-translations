@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Buffert framåt",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Fullständiga spellistor för kopierad video",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Experimentellt. Bygger hela spellistan för videokopiering i förväg utifrån nyckelbildrutor i stället för att låta den växa under uppspelning. Motverkar att Safari fryser mitt i uppspelningen; om du spolar långt framåt startar kopieringen om därifrån.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Fullständiga spellistor för kopierad video i MPEG-TS",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Experimentell. Samma sak för video som Silo kopierar till MPEG-TS, som Roku-appen spelar upp. Roku startar då från början i stället för flera sekunder in.",
   "web.admin.settings.playback.transcoding.dir": "Omkodningskatalog",
   "web.admin.settings.playback.transcoding.dirDescription": "Använd snabb lokal lagring med gott om utrymme. Lämna tomt för att använda {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Omkodning av video",

@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Eespuhver",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Täielikud esitusloendid kopeeritud videole",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Katseline. Koostab videokoopia täieliku esitusloendi võtmekaadrite põhjal ette valmis, selle asemel et seda esituse ajal kasvatada. Aitab vältida Safari hangumist esituse keskel; kaugele ette kerimine alustab kopeerimist sealt uuesti.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Täielikud esitusloendid MPEG-TS-vormingusse kopeeritud video jaoks",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Katseline. Sama, mis ülal, kuid videole, mille Silo kopeerib MPEG-TS-vormingusse, mida Roku rakendus esitab. Seejärel alustab Roku esitust algusest, mitte mitme sekundi pealt.",
   "web.admin.settings.playback.transcoding.dir": "Transkodeerimise kaust",
   "web.admin.settings.playback.transcoding.dirDescription": "Kasutage kiiret kohalikku salvestusruumi, kus on piisavalt vaba ruumi. Jätke tühjaks, et kasutada asukohta {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Video transkodeerimine",

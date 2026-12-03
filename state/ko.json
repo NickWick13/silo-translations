@@ -79067,18 +79067,6 @@
     "by": "opus",
     "model": "gemini-4-neon"
   },
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": {
-    "source": "7d0bb32696130af5",
-    "value": "861064a7aefcf4dc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": {
-    "source": "255079f70887a5d9",
-    "value": "f5d9d0c416100960",
-    "by": "opus",
-    "model": "claude-opus-5-5"
-  },
   "web.admin.settings.playback.transcoding.dir": {
     "source": "6376749dff6b9d47",
     "value": "eb24e1b7264d9061",

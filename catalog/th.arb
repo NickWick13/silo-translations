@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "บัฟเฟอร์ล่วงหน้า",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "เพลย์ลิสต์ที่สมบูรณ์สำหรับวิดีโอที่คัดลอก",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "ทดลองใช้ สร้างเพลย์ลิสต์คัดลอกวิดีโอแบบเต็มตั้งแต่ต้นจากคีย์เฟรมแทนการค่อย ๆ เพิ่มระหว่างเล่น ช่วยไม่ให้ Safari ค้างกลางคัน การกรอไปข้างหน้าไกล ๆ จะเริ่มคัดลอกใหม่จากตำแหน่งนั้น",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "เพลย์ลิสต์ที่สมบูรณ์สำหรับวิดีโอที่คัดลอกในรูปแบบ MPEG-TS",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "อยู่ระหว่างทดลอง ทำงานแบบเดียวกันสำหรับวิดีโอที่ Silo คัดลอกเป็น MPEG-TS ซึ่งเป็นรูปแบบที่แอป Roku ใช้เล่น จากนั้น Roku จะเริ่มเล่นตั้งแต่ต้นแทนที่จะเริ่มหลังจากผ่านไปหลายวินาที",
   "web.admin.settings.playback.transcoding.dir": "ไดเรกทอรีการแปลงรหัส",
   "web.admin.settings.playback.transcoding.dirDescription": "ใช้พื้นที่จัดเก็บในเครื่องที่เร็วและมีพื้นที่เหลือเพียงพอ เว้นว่างไว้เพื่อใช้ {path}",
   "web.admin.settings.playback.transcoding.enabled": "การแปลงรหัสวิดีโอ",
