@@ -90021,7 +90021,7 @@
       "web"
     ]
   },
-  "web.admin.issues.trackers.editor.relayCommentsDescription": "Also send the tracker reporters' comments, the words of reports that join an issue it already has, and your replies to every reporter. Reporters are told where they write.",
+  "web.admin.issues.trackers.editor.relayCommentsDescription": "Also send the tracker reporters' comments, the words of reports that join an issue it already has, and your replies to all reporters. Replies to one reporter stay here. Reporters are told where they write.",
   "@web.admin.issues.trackers.editor.relayCommentsDescription": {
     "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Share comments with the tracker switch.",
     "x-platforms": [
