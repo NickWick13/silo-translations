@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Ανανέωση εποχικών λιστών",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Ενημερώνει την ημερομηνία του τελευταίου επεισοδίου που προβλήθηκε για τις σειρές των οποίων το επόμενο γνωστό επεισόδιο έχει ήδη προβληθεί.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Ανανέωση ημερομηνιών προβολής σειρών",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Μετρά πόσα προφίλ παρακολούθησαν κάθε τίτλο τις τελευταίες 180 ημέρες, κάτι που καθορίζει τη σειρά των τίτλων που προτείνονται στην οθόνη «Επιλέξτε τι αγαπάτε»",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Ανανέωση κατάταξης επιλογέα προτιμήσεων",
   "web.admin.tasks.task.refresh_trending_discover.description": "Ανανεώνει τις αποθηκευμένες εξωτερικές λίστες δημοφιλών (TMDB) για τις ενότητες «Τάσεις» της Ανακάλυψης στην Αρχική και την προβολή «Τάσεις» του ημερολογίου",
   "web.admin.tasks.task.refresh_trending_discover.name": "Ανανέωση Ανακάλυψης «Τάσεις»",
   "web.admin.tasks.task.release_stored_artwork.description": "Όσο τα εικαστικά των παρόχων δεν αποθηκεύονται στον χώρο αποθήκευσης, επαναφέρει τα αποθηκευμένα εικαστικά ώστε να παραπέμπουν στους παρόχους τους και προσθέτει στην ουρά ανανεώσεις για τα εικαστικά που μόνο ένας πάροχος μπορεί να αντικαταστήσει",

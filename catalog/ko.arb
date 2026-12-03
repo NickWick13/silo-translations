@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "계절 목록 새로고침",
   "web.admin.tasks.task.refresh_series_air_dates.description": "다음으로 알려진 에피소드가 방영된 시리즈의 최근 방영 에피소드 날짜를 업데이트해요.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "시리즈 방영일 새로고침",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "최근 180일 동안 각 작품을 시청한 프로필 수를 집계해 “좋아하는 작품 고르기”에 표시되는 작품의 순서를 정해요.",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "취향 선택 순위 새로고침",
   "web.admin.tasks.task.refresh_trending_discover.description": "인기 둘러보기 홈 섹션과 캘린더의 인기 보기에 쓰이는 저장된 외부 인기 목록(TMDB)을 새로 고쳐요.",
   "web.admin.tasks.task.refresh_trending_discover.name": "인기 둘러보기 새로고침",
   "web.admin.tasks.task.release_stored_artwork.description": "제공자 아트워크를 저장소에 저장하지 않는 동안, 저장된 아트워크가 다시 제공자를 가리키게 하고 제공자만 대체할 수 있는 아트워크의 새로고침을 대기열에 추가해요.",

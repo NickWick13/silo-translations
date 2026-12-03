@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Muat semula senarai bermusim",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Mengemas kini tarikh episod terkini yang disiarkan bagi siri yang episod seterusnya yang diketahui telah disiarkan.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Muat semula tarikh siaran siri",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Mengira bilangan profil yang menonton setiap tajuk dalam 180 hari lalu, yang menentukan susunan tajuk yang ditawarkan dalam “Pilih apa yang anda suka”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Muat semula kedudukan pemilih cita rasa",
   "web.admin.tasks.task.refresh_trending_discover.description": "Memuat semula senarai sohor kini luaran yang disimpan (TMDB) untuk bahagian Teroka Sohor kini di Laman Utama dan paparan Sohor kini dalam kalendar",
   "web.admin.tasks.task.refresh_trending_discover.name": "Muat semula Teroka Sohor kini",
   "web.admin.tasks.task.release_stored_artwork.description": "Semasa karya seni pembekal tidak disimpan ke storan, menghalakan semula karya seni yang disimpan kepada pembekalnya dan memasukkan muat semula ke baris gilir bagi karya seni yang hanya boleh digantikan oleh pembekal",

@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "רענון הרשימות העונתיות",
   "web.admin.tasks.task.refresh_series_air_dates.description": "עדכון תאריך השידור של הפרק האחרון ששודר בסדרות שהפרק הבא הידוע שלהן כבר שודר.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "רענון תאריכי השידור של סדרות",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "ספירה של מספר הפרופילים שצפו בכל כותר ב-180 הימים האחרונים, שלפיה נקבע סדר הכותרים המוצעים במסך ”בחירת מה שאהוב עליך”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "רענון סדר הכותרים בבוחר הטעמים",
   "web.admin.tasks.task.refresh_trending_discover.description": "רענון הרשימות החיצוניות השמורות של תוכן פופולרי (TMDB) עבור אזורי ”גילוי פופולרי” בדף הבית ותצוגת ”פופולרי” בלוח השנה",
   "web.admin.tasks.task.refresh_trending_discover.name": "רענון גילוי פופולרי",
   "web.admin.tasks.task.release_stored_artwork.description": "כל עוד תמונות מהספקים לא נשמרות באחסון, הפניית התמונות השמורות חזרה לספקים שלהן והוספה לתור של רענונים לתמונות שרק ספק יכול להחליף",

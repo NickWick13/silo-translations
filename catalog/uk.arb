@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Оновлення сезонних списків",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Оновлює дату виходу останнього епізоду серіалів, наступний відомий епізод яких уже вийшов.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Оновлення дат виходу серіалів",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Підраховує, скільки профілів переглянули кожну назву за останні 180 днів; від цього залежить порядок назв, які пропонуються на екрані «Виберіть те, що вам подобається»",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Оновлення ранжування у виборі вподобань",
   "web.admin.tasks.task.refresh_trending_discover.description": "Оновлює збережені зовнішні списки трендів (TMDB) для розділів «Тренди в Огляді» на Головній і подання «Тренди» в календарі",
   "web.admin.tasks.task.refresh_trending_discover.name": "Оновлення трендів для Огляду",
   "web.admin.tasks.task.release_stored_artwork.description": "Поки зображення від постачальників не зберігаються в сховищі, знову спрямовує збережені зображення на їхніх постачальників і ставить у чергу оновлення для зображень, які може замінити лише постачальник",

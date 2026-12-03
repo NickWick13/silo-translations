@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Saisonale Listen aktualisieren",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Aktualisiert das Ausstrahlungsdatum der zuletzt ausgestrahlten Folge von Serien, deren nächste bekannte Folge bereits ausgestrahlt wurde.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Ausstrahlungsdaten von Serien aktualisieren",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Zählt, wie viele Profile jeden Titel in den letzten 180 Tagen angesehen haben; danach richtet sich die Reihenfolge der Titel, die in „Wähle, was du liebst“ angeboten werden",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Ranking der Geschmacksauswahl aktualisieren",
   "web.admin.tasks.task.refresh_trending_discover.description": "Aktualisiert die gespeicherten externen Im-Trend-Listen (TMDB) für die Bereiche „Im Trend“ unter Entdecken auf der Startseite und die Ansicht „Im Trend“ im Kalender",
   "web.admin.tasks.task.refresh_trending_discover.name": "Im-Trend-Listen für Entdecken aktualisieren",
   "web.admin.tasks.task.release_stored_artwork.description": "Lässt gespeichertes Artwork, solange Artwork vom Anbieter nicht im Speicher abgelegt wird, wieder auf seine Anbieter verweisen und reiht Aktualisierungen für Artwork ein, das nur ein Anbieter ersetzen kann",

@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "刷新季节列表",
   "web.admin.tasks.task.refresh_series_air_dates.description": "对于下一集已播出的剧集，更新其最新播出集的日期。",
   "web.admin.tasks.task.refresh_series_air_dates.name": "刷新剧集播出日期",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "统计过去180天内观看过每部作品的个人资料数量，据此对“选择你喜爱的内容”中提供的作品进行排序",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "刷新喜好选择器排名",
   "web.admin.tasks.task.refresh_trending_discover.description": "刷新为热门发现首页版块和日历热门视图保存的外部热门列表（TMDB）",
   "web.admin.tasks.task.refresh_trending_discover.name": "刷新热门发现",
   "web.admin.tasks.task.release_stored_artwork.description": "在提供商图片未保存到存储期间，将已存储的图片重新指向其提供商，并为只能由提供商替换的图片将刷新加入队列",

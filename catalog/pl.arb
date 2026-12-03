@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Odświeżanie list sezonowych",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Aktualizuje datę emisji ostatniego odcinka seriali, których kolejny znany odcinek został już wyemitowany.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Odświeżanie dat emisji seriali",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Zlicza, ile profili obejrzało każdy tytuł w ciągu ostatnich 180 dni, co ustala kolejność tytułów proponowanych na ekranie „Wybierz, co lubisz”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Odświeżanie rankingu wyboru gustu",
   "web.admin.tasks.task.refresh_trending_discover.description": "Odświeża zapisane zewnętrzne listy popularnych tytułów (TMDB) dla sekcji Popularne w Odkryj na ekranie głównym i widoku Popularne w kalendarzu",
   "web.admin.tasks.task.refresh_trending_discover.name": "Odświeżanie Popularnych w Odkryj",
   "web.admin.tasks.task.release_stored_artwork.description": "Gdy grafiki od dostawców nie są zapisywane w magazynie, kieruje zapisane grafiki z powrotem do ich dostawców i dodaje do kolejki odświeżenie grafik, które może zastąpić tylko dostawca",

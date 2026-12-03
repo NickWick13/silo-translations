@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Atualizar listas sazonais",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Atualiza a data do último episódio emitido das séries cujo próximo episódio conhecido já foi emitido.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Atualizar datas de emissão das séries",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Conta quantos perfis viram cada título nos últimos 180 dias, o que determina a ordem dos títulos apresentados em Escolha o que adora",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Atualizar ordenação do seletor de gostos",
   "web.admin.tasks.task.refresh_trending_discover.description": "Atualiza as listas externas de tendências guardadas (TMDB) para as secções Descobrir tendências do Início e a vista Tendências do calendário",
   "web.admin.tasks.task.refresh_trending_discover.name": "Atualizar Descobrir tendências",
   "web.admin.tasks.task.release_stored_artwork.description": "Enquanto as imagens dos fornecedores não são guardadas no armazenamento, volta a apontar as imagens guardadas para os respetivos fornecedores e coloca na fila atualizações para as imagens que só um fornecedor pode substituir",

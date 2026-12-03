@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "รีเฟรชรายการตามเทศกาล",
   "web.admin.tasks.task.refresh_series_air_dates.description": "อัปเดตวันที่ออกอากาศตอนล่าสุดของซีรีส์ที่ตอนถัดไปที่ทราบได้ออกอากาศแล้ว",
   "web.admin.tasks.task.refresh_series_air_dates.name": "รีเฟรชวันออกอากาศของซีรีส์",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "นับจำนวนโปรไฟล์ที่ดูแต่ละเรื่องในช่วง 180 วันที่ผ่านมา ซึ่งใช้จัดลำดับเรื่องที่แสดงใน “เลือกสิ่งที่คุณชอบ”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "รีเฟรชอันดับในตัวเลือกความชอบ",
   "web.admin.tasks.task.refresh_trending_discover.description": "รีเฟรชรายการมาแรงจากภายนอก (TMDB) ที่จัดเก็บไว้สำหรับส่วนสำรวจมาแรงบนหน้าแรกและมุมมองมาแรงในปฏิทิน",
   "web.admin.tasks.task.refresh_trending_discover.name": "รีเฟรชสำรวจมาแรง",
   "web.admin.tasks.task.release_stored_artwork.description": "ขณะที่ไม่ได้บันทึกอาร์ตเวิร์กจากผู้ให้บริการลงในพื้นที่จัดเก็บ จะชี้อาร์ตเวิร์กที่จัดเก็บไว้กลับไปยังผู้ให้บริการ และเพิ่มการรีเฟรชลงในคิวสำหรับอาร์ตเวิร์กที่มีเพียงผู้ให้บริการเท่านั้นที่แทนที่ได้",

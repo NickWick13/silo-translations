@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Actualizar listas de temporada",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Actualiza la fecha del último episodio emitido de las series cuyo próximo episodio conocido ya se emitió.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Actualizar fechas de emisión de series",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Cuenta cuántos perfiles vieron cada título en los últimos 180 días, lo que determina el orden de los títulos que se ofrecen en Elige lo que te encanta",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Actualizar orden del selector de gustos",
   "web.admin.tasks.task.refresh_trending_discover.description": "Actualiza las listas de tendencias externas guardadas (TMDB) para las secciones de Tendencias en Descubrir de Inicio y la vista Tendencias del calendario",
   "web.admin.tasks.task.refresh_trending_discover.name": "Actualizar Tendencias en Descubrir",
   "web.admin.tasks.task.release_stored_artwork.description": "Mientras las imágenes de proveedores no se guardan en el almacenamiento, vuelve a apuntar las imágenes almacenadas a sus proveedores y pone en cola actualizaciones de las imágenes que solo un proveedor puede reemplazar",

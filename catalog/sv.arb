@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Uppdatera säsongslistor",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Uppdaterar datumet för det senast sända avsnittet för serier vars nästa kända avsnitt har sänts.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Uppdatera sändningsdatum för serier",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Räknar hur många profiler som har sett varje titel under de senaste 180 dagarna, vilket styr i vilken ordning titlarna visas i ”Välj det du älskar”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Uppdatera rangordning för smakväljaren",
   "web.admin.tasks.task.refresh_trending_discover.description": "Uppdaterar de sparade externa trendlistorna (TMDB) för sektionerna Trendar i Utforska på Hem och kalenderns vy Trendar",
   "web.admin.tasks.task.refresh_trending_discover.name": "Uppdatera trender i Utforska",
   "web.admin.tasks.task.release_stored_artwork.description": "Så länge bilder från leverantörer inte sparas i lagringen pekar uppgiften lagrade bilder tillbaka till deras leverantörer och köar uppdateringar för bilder som bara en leverantör kan ersätta",

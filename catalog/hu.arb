@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Szezonális listák frissítése",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Frissíti a legutóbb sugárzott epizód dátumát azoknál a sorozatoknál, amelyeknek a következő ismert epizódját már leadták.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Sorozatok adási dátumainak frissítése",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Megszámolja, hány profil nézte meg az egyes címeket az elmúlt 180 napban; ez határozza meg a „Válassza ki, mit szeret” képernyőn felkínált címek sorrendjét",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Ízlésválasztó rangsorának frissítése",
   "web.admin.tasks.task.refresh_trending_discover.description": "Frissíti a tárolt külső felkapott listákat (TMDB) a Kezdőlap Felkapott Felfedezés szakaszaihoz és a naptár Felkapott nézetéhez",
   "web.admin.tasks.task.refresh_trending_discover.name": "Felkapott Felfedezés frissítése",
   "web.admin.tasks.task.release_stored_artwork.description": "Amíg a szolgáltatói grafikák nem kerülnek mentésre a tárhelyre, a tárolt grafikákat visszairányítja a szolgáltatóikhoz, és várólistára teszi azoknak a grafikáknak a frissítését, amelyeket csak szolgáltató tud lecserélni",

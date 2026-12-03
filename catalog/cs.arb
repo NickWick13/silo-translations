@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Obnovit sezónní seznamy",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Aktualizuje datum vysílání posledního odvysílaného dílu u seriálů, jejichž další známý díl již byl odvysílán.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Obnovit data vysílání seriálů",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Spočítá, kolik profilů sledovalo jednotlivé tituly za posledních 180 dní. Podle toho se řadí tituly nabízené na obrazovce „Vyberte, co máte rádi“",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Obnovit pořadí ve výběru oblíbených titulů",
   "web.admin.tasks.task.refresh_trending_discover.description": "Obnovuje uložené externí seznamy trendů (TMDB) pro sekce Trendy v Objevovat na stránce Domů a zobrazení Trendy v kalendáři",
   "web.admin.tasks.task.refresh_trending_discover.name": "Obnovit Trendy v Objevovat",
   "web.admin.tasks.task.release_stored_artwork.description": "Dokud se obrázky od poskytovatelů neukládají do úložiště, přesměruje uložené obrázky zpět na jejich poskytovatele a zařadí do fronty obnovení obrázků, které může nahradit jen poskytovatel",

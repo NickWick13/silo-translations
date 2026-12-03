@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Perbarui daftar musiman",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Memperbarui tanggal tayang episode terbaru dari serial yang episode berikutnya sudah tayang.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Perbarui tanggal tayang serial",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Menghitung berapa banyak profil yang menonton setiap judul dalam 180 hari terakhir, untuk menentukan urutan judul yang ditawarkan di “Pilih yang Anda sukai”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Segarkan peringkat pemilih selera",
   "web.admin.tasks.task.refresh_trending_discover.description": "Memperbarui daftar tren eksternal yang tersimpan (TMDB) untuk bagian Beranda Jelajahi Sedang tren dan tampilan Sedang tren di kalender",
   "web.admin.tasks.task.refresh_trending_discover.name": "Perbarui Jelajahi Sedang tren",
   "web.admin.tasks.task.release_stored_artwork.description": "Selama artwork penyedia tidak disimpan ke penyimpanan, mengarahkan kembali artwork tersimpan ke penyedianya dan memasukkan pembaruan ke antrean untuk artwork yang hanya dapat diganti oleh penyedia",

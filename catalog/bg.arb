@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Опресняване на сезонните списъци",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Обновява датата на последния излъчен епизод на сериалите, чийто следващ известен епизод вече е излъчен.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Опресняване на датите на излъчване на сериалите",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Преброява колко профила са гледали всяко заглавие през последните 180 дни – по това се подреждат заглавията, предлагани в екрана „Изберете какво обичате“",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Опресняване на класирането в избора на вкусове",
   "web.admin.tasks.task.refresh_trending_discover.description": "Опреснява запазените външни списъци с набиращи популярност заглавия (TMDB) за разделите „Откриване: Набиращи популярност“ в „Начало“ и изгледа „Набиращи популярност“ в календара",
   "web.admin.tasks.task.refresh_trending_discover.name": "Опресняване на „Набиращи популярност“ в „Откриване“",
   "web.admin.tasks.task.release_stored_artwork.description": "Докато изображенията от доставчиците не се запазват в хранилището, насочва съхранените изображения обратно към доставчиците им и поставя в опашката опреснявания за изображенията, които само доставчик може да замени",

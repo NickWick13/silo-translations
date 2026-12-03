@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Oppdater sesonglister",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Oppdaterer datoen for siste sendte episode for serier der neste kjente episode er sendt.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Oppdater sendedatoer for serier",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Teller hvor mange profiler som har sett hver tittel de siste 180 dagene, noe som bestemmer rekkefølgen på titlene som tilbys i «Velg det du elsker»",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Oppdater rangeringen i smaksvelgeren",
   "web.admin.tasks.task.refresh_trending_discover.description": "Oppdaterer de lagrede eksterne listene over populære titler (TMDB) for seksjonene Populært i Utforsk på Hjem og kalenderens Populært-visning",
   "web.admin.tasks.task.refresh_trending_discover.name": "Oppdater Populært i Utforsk",
   "web.admin.tasks.task.release_stored_artwork.description": "Mens leverandørgrafikk ikke lagres, peker lagret grafikk tilbake til leverandørene og legger oppdateringer i kø for grafikk som bare en leverandør kan erstatte",

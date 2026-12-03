@@ -14790,6 +14790,8 @@
   "web.admin.tasks.task.refresh_seasonal_lists.name": "Reîmprospătare liste sezoniere",
   "web.admin.tasks.task.refresh_series_air_dates.description": "Actualizează data celui mai recent episod difuzat pentru serialele al căror următor episod cunoscut a fost difuzat.",
   "web.admin.tasks.task.refresh_series_air_dates.name": "Reîmprospătare date de difuzare seriale",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.description": "Numără câte profiluri au vizionat fiecare titlu în ultimele 180 de zile, ceea ce stabilește ordinea titlurilor oferite în „Alegeți ce vă place”",
+  "web.admin.tasks.task.refresh_taste_seed_engagement.name": "Reîmprospătare clasament selector de preferințe",
   "web.admin.tasks.task.refresh_trending_discover.description": "Reîmprospătează listele externe salvate de titluri în tendințe (TMDB) pentru secțiunile Descoperiți În tendințe de pe ecranul Acasă și vizualizarea În tendințe din calendar",
   "web.admin.tasks.task.refresh_trending_discover.name": "Reîmprospătare Descoperiți În tendințe",
   "web.admin.tasks.task.release_stored_artwork.description": "Cât timp imaginile de la furnizori nu sunt salvate în stocare, redirecționează imaginile stocate către furnizorii lor și pune în coadă reîmprospătări pentru imaginile pe care doar un furnizor le poate înlocui",
