@@ -118253,6 +118253,410 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.groupMapping.accountsLabel": "Accounts",
+  "@web.admin.settings.signIn.groupMapping.accountsLabel": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): label of the row about linked accounts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.accountsManaged": "{count, plural, one {# account follows these rules.} other {# accounts follow these rules.}}",
+  "@web.admin.settings.signIn.groupMapping.accountsManaged": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): how many linked accounts the rules place now.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.accountsPinned": "{count, plural, one {# linked account keeps the group an administrator set.} other {# linked accounts keep the group an administrator set.}}",
+  "@web.admin.settings.signIn.groupMapping.accountsPinned": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): how many linked accounts the rules leave alone because an administrator placed them.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.addRule": "Add rule",
+  "@web.admin.settings.signIn.groupMapping.addRule": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): button that adds a rule at the end of the list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.adoptAccountLine": "Now {current} · rules give {expected}",
+  "@web.admin.settings.signIn.groupMapping.adoptAccountLine": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): line under an account in the hand-over dialog. {current} is its access group's name now; {expected} the group the rules would give it, or a short phrase when unknown.",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "expected": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.adoptAction": "{count, plural, one {Hand over # account} other {Hand over # accounts}}",
+  "@web.admin.settings.signIn.groupMapping.adoptAction": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): confirm button of the hand-over dialog.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.adoptDescription": "These linked accounts keep the access group an administrator set. The ones you choose follow the rules from now on.",
+  "@web.admin.settings.signIn.groupMapping.adoptDescription": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): description in the hand-over dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.adoptFailed": "Couldn’t hand over the accounts.",
+  "@web.admin.settings.signIn.groupMapping.adoptFailed": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): error when handing accounts over failed for an unknown reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.adoptNone": "Every linked account already follows the rules.",
+  "@web.admin.settings.signIn.groupMapping.adoptNone": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): shown in the hand-over dialog when no account is left to hand over.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.adoptTitle": "Hand accounts to the group rules",
+  "@web.admin.settings.signIn.groupMapping.adoptTitle": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): title of the dialog listing linked accounts an administrator placed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.chooseAccounts": "Choose accounts…",
+  "@web.admin.settings.signIn.groupMapping.chooseAccounts": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): button that opens the dialog for handing accounts an administrator placed to the rules.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.chooseGroup": "Choose a group",
+  "@web.admin.settings.signIn.groupMapping.chooseGroup": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): placeholder of an access group picker with nothing chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.description": "Put people in an access group based on the groups {name} reports for them.",
+  "@web.admin.settings.signIn.groupMapping.description": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): one-sentence description under the heading. {name} is the sign-in provider's name as its login button shows it.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.discard": "Discard",
+  "@web.admin.settings.signIn.groupMapping.discard": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): button that drops the section's unsaved edits.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.enabledDescription": "At each sign-in and scheduled check, {name}’s groups decide the access group of the accounts it manages. Turning this off moves those accounts to the fallback group at once.",
+  "@web.admin.settings.signIn.groupMapping.enabledDescription": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): description of the switch. {name} is the sign-in provider's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.enabledLabel": "Set access groups from groups",
+  "@web.admin.settings.signIn.groupMapping.enabledLabel": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): label of the switch that turns the rules on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.fallbackDescription": "For people in none of the groups below, and for anyone whose groups Silo couldn’t confirm within the refresh token lifetime.",
+  "@web.admin.settings.signIn.groupMapping.fallbackDescription": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): description of the fallback group picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.fallbackLabel": "Fallback group",
+  "@web.admin.settings.signIn.groupMapping.fallbackLabel": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): label of the access group picker for people no rule matches.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.inNoGroups": "In no groups",
+  "@web.admin.settings.signIn.groupMapping.inNoGroups": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): in the hand-over dialog, for an account the provider reported in no group.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.loadFailed": "Couldn’t load the group rules. Reload the page to try again.",
+  "@web.admin.settings.signIn.groupMapping.loadFailed": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): shown when the section's data failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.loadMore": "Load more",
+  "@web.admin.settings.signIn.groupMapping.loadMore": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): button that loads more accounts in the hand-over dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.moveDown": "Move rule {position} down",
+  "@web.admin.settings.signIn.groupMapping.moveDown": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's down arrow button. {position} is the rule's number.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.moveUp": "Move rule {position} up",
+  "@web.admin.settings.signIn.groupMapping.moveUp": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's up arrow button. {position} is the rule's number.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.noAccessGroup": "no group",
+  "@web.admin.settings.signIn.groupMapping.noAccessGroup": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): {current} value in the hand-over dialog for an account in no access group.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.noGroupsYet": "No groups reported yet",
+  "@web.admin.settings.signIn.groupMapping.noGroupsYet": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): in the hand-over dialog, for an account the provider hasn't reported groups for.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.noRules": "No rules yet, so everyone gets the fallback group.",
+  "@web.admin.settings.signIn.groupMapping.noRules": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): shown in place of the rule list when it is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.offConfirmAction": "Turn off",
+  "@web.admin.settings.signIn.groupMapping.offConfirmAction": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): confirm button of the turn-off confirmation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.offConfirmDescription": "{count, plural, one {# account moves to {group} now. Accounts an administrator placed keep their group.} other {# accounts move to {group} now. Accounts an administrator placed keep their group.}}",
+  "@web.admin.settings.signIn.groupMapping.offConfirmDescription": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): body of the confirmation before turning the rules off. {group} is the fallback access group's name.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.offConfirmTitle": "Turn off group rules?",
+  "@web.admin.settings.signIn.groupMapping.offConfirmTitle": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): title of the confirmation before turning the rules off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.providerGroupLabel": "Provider group of rule {position}",
+  "@web.admin.settings.signIn.groupMapping.providerGroupLabel": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's provider group box. {position} is the rule's number, starting at 1.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.providerGroupPlaceholder": "Provider group",
+  "@web.admin.settings.signIn.groupMapping.providerGroupPlaceholder": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): placeholder of a rule's provider group box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.providerOff": "Turn on {name} above first.",
+  "@web.admin.settings.signIn.groupMapping.providerOff": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): note under the switch while the sign-in provider itself is off. {name} is the sign-in provider's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.releasing": "Moving accounts to the fallback group…",
+  "@web.admin.settings.signIn.groupMapping.releasing": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): note under the switch while the rules are being turned off and accounts move.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.removeRule": "Remove rule {position}",
+  "@web.admin.settings.signIn.groupMapping.removeRule": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's remove button. {position} is the rule's number.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.ruleGroupLabel": "Access group of rule {position}",
+  "@web.admin.settings.signIn.groupMapping.ruleGroupLabel": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's access group picker. {position} is the rule's number.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.rulesDescription": "The first rule whose group a person is in picks their access group. Group IDs must match exactly.",
+  "@web.admin.settings.signIn.groupMapping.rulesDescription": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): text under the Rules heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.rulesLabel": "Rules",
+  "@web.admin.settings.signIn.groupMapping.rulesLabel": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): heading of the ordered list of rules.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.saveFailed": "Couldn’t save the group rules.",
+  "@web.admin.settings.signIn.groupMapping.saveFailed": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): error when saving the rules failed for an unknown reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.saved": "Saved.",
+  "@web.admin.settings.signIn.groupMapping.saved": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): confirmation after the rules saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.seenGroupOption": "{name} · {count, plural, one {# account} other {# accounts}}",
+  "@web.admin.settings.signIn.groupMapping.seenGroupOption": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): suggestion in a rule's provider group box: a group the provider reported, and how many linked accounts are in it. {name} is the group's name or ID.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.sourceChanged": "{name} now reports groups from a different source than these rules were written for, so accounts keep their access group. Check the rules, then use the new source and save.",
+  "@web.admin.settings.signIn.groupMapping.sourceChanged": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): warning when the provider's group namespace changed (for example a different claim or directory base). {name} is the sign-in provider's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.title": "Access groups from provider groups",
+  "@web.admin.settings.signIn.groupMapping.title": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): section heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.unchanged": "not known yet",
+  "@web.admin.settings.signIn.groupMapping.unchanged": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): {expected} value in the hand-over dialog when the rules' result can't be worked out yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.unsupported": "{name} doesn’t report the groups people are in. Update its plugin to a release that does to set access groups from them.",
+  "@web.admin.settings.signIn.groupMapping.unsupported": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): shown instead of the controls when the provider's plugin can't report groups. {name} is the sign-in provider's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.useNewSource": "Use the new source",
+  "@web.admin.settings.signIn.groupMapping.useNewSource": {
+    "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): button that accepts the provider's new group source.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.network.autoProvisionDescription": "When off, only accounts already connected to {name} can sign in.",
   "@web.admin.settings.signIn.network.autoProvisionDescription": {
     "description": "Web admin, Sign-in settings page, network sign-in: description under the account creation switch. {name}: the network sign-in's name, such as Tailscale.",
@@ -124079,6 +124483,105 @@
   "web.admin.users.detail.access.downloads.serverPreparedDescription": "The server converts a smaller copy to download",
   "@web.admin.users.detail.access.downloads.serverPreparedDescription": {
     "description": "Web: admin user detail, Access & limits tab, Downloads card: help under Server-prepared downloads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.failed": "Couldn’t change who sets this group.",
+  "@web.admin.users.detail.access.groupManagement.failed": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: error when pinning or unpinning failed for an unknown reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.managedByRule": "Set by {provider}’s group rules: {group}.",
+  "@web.admin.users.detail.access.groupManagement.managedByRule": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: a rule matched. {provider} is the sign-in provider's name; {group} the access group the rules give.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.managedFallback": "{provider}’s group rules give the fallback group: {group}.",
+  "@web.admin.users.detail.access.groupManagement.managedFallback": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: no rule matched, or the groups couldn't be confirmed. {provider} is the sign-in provider's name; {group} the fallback access group.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.mappingOff": "{provider}’s group rules are off.",
+  "@web.admin.users.detail.access.groupManagement.mappingOff": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: the provider's rules are turned off. {provider} is the sign-in provider's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.pending": "A change from the group rules failed and will be tried again.",
+  "@web.admin.users.detail.access.groupManagement.pending": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: a rule's change to this account failed and is retried.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.pin": "Keep this group",
+  "@web.admin.users.detail.access.groupManagement.pin": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: link button that stops the provider's rules from changing the group.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.pinned": "An administrator set this group, so {provider}’s group rules leave it alone.",
+  "@web.admin.users.detail.access.groupManagement.pinned": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: the group is kept by an administrator. {provider} is the sign-in provider's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.sourceChanged": "{provider} now reports groups from a different source, so this group stays until an administrator checks the rules.",
+  "@web.admin.users.detail.access.groupManagement.sourceChanged": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: the provider's group namespace changed. {provider} is the sign-in provider's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.groupManagement.unpin": "Let {provider}’s groups decide",
+  "@web.admin.users.detail.access.groupManagement.unpin": {
+    "description": "Web admin, account page, Access & limits tab, under the account's access group: link button that hands the group to the provider's rules. {provider} is the sign-in provider's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
