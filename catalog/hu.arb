@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Előrepufferelés",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Teljes lejátszási listák másolt videóhoz",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Kísérleti. A videómásolás teljes lejátszási listáját előre felépíti a kulcskockákból, ahelyett hogy lejátszás közben bővítené. Segít megakadályozni, hogy a Safari lejátszás közben lefagyjon; jóval előrébb tekerve a másolás onnan indul újra.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Teljes lejátszási listák az MPEG-TS-be másolt videóhoz",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Kísérleti. Ugyanez vonatkozik azokra a videókra, amelyeket a Silo MPEG-TS formátumba másol; ezt a formátumot játssza le a Roku-alkalmazás. A Roku így az elejéről kezdi a lejátszást, nem néhány másodperccel később.",
   "web.admin.settings.playback.transcoding.dir": "Átkódolási mappa",
   "web.admin.settings.playback.transcoding.dirDescription": "Gyors helyi tárhelyet használjon bőséges szabad hellyel. Hagyja üresen, ha ezt szeretné használni: {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Videó-átkódolás",

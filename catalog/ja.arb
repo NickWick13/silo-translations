@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "先読みバッファー",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "コピーした動画の完全なプレイリスト",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "試験運用。再生中にプレイリストを拡張するのではなく、キーフレームから動画コピー用の完全なプレイリストを事前に生成します。Safariの再生中フリーズを防ぐのに役立ちます。大きく先にシークすると、その位置からコピーを再開します。",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "MPEG-TSでコピーした動画の完全なプレイリスト",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "試験運用中。SiloがMPEG-TSにコピーする動画（Rokuアプリで再生されます）にも同じ処理を適用します。これにより、Rokuは数秒進んだ位置からではなく、最初から再生を開始します。",
   "web.admin.settings.playback.transcoding.dir": "トランスコードディレクトリ",
   "web.admin.settings.playback.transcoding.dirDescription": "空き容量に余裕のある高速なローカルストレージを使用してください。空欄にすると{path}を使用します。",
   "web.admin.settings.playback.transcoding.enabled": "動画のトランスコード",

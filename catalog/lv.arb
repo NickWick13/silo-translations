@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Buferis uz priekšu",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Pilni atskaņošanas saraksti kopētam video",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Eksperimentāls. Jau sākumā no atslēgkadriem izveido pilnu kopētā video atskaņošanas sarakstu, nevis papildina to atskaņošanas laikā. Palīdz novērst Safari sasalšanu atskaņošanas vidū; pārtīšana tālu uz priekšu sāk kopēšanu no jauna no šīs vietas.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Pilni atskaņošanas saraksti kopētam video formātā MPEG-TS",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Eksperimentāli. Tas pats attiecībā uz video, ko Silo kopē formātā MPEG-TS, kuru atskaņo Roku lietotne. Tad Roku sāk atskaņot no paša sākuma, nevis vairākas sekundes pēc tā.",
   "web.admin.settings.playback.transcoding.dir": "Pārkodēšanas direktorijs",
   "web.admin.settings.playback.transcoding.dirDescription": "Izmantojiet ātru lokālo krātuvi ar pietiekamu brīvo vietu. Atstājiet tukšu, lai izmantotu {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Video pārkodēšana",

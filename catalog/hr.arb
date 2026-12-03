@@ -13178,8 +13178,6 @@
   "web.admin.settings.playback.transcoding.bufferAhead": "Međuspremnik unaprijed",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylist": "Potpuni popisi za kopirani videozapis",
   "web.admin.settings.playback.transcoding.copyKeyframePlaylistDescription": "Eksperimentalno. Unaprijed izrađuje potpuni popis za reprodukciju za kopirani videozapis prema ključnim sličicama umjesto da ga proširuje tijekom reprodukcije. Pomaže spriječiti zamrzavanje Safarija usred reprodukcije; premotavanje daleko unaprijed ponovno pokreće kopiranje od tog mjesta.",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Potpuni popisi za reprodukciju kopiranog videa u MPEG-TS-u",
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Eksperimentalno. Isto, ali za video koji Silo kopira u MPEG-TS, a koji reproducira aplikacija Roku. Roku tada počinje od samog početka umjesto nekoliko sekundi kasnije.",
   "web.admin.settings.playback.transcoding.dir": "Direktorij transkoda",
   "web.admin.settings.playback.transcoding.dirDescription": "Koristite brzu lokalnu pohranu s dovoljno slobodnog prostora. Ostavite prazno za {path}.",
   "web.admin.settings.playback.transcoding.enabled": "Transkodiranje videozapisa",

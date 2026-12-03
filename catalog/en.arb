@@ -110584,20 +110584,6 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": "Complete playlists for copied video in MPEG-TS",
-  "@web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTS": {
-    "description": "Web admin, Playback settings page, Transcoding Advanced section: experimental switch that does the same as \"Complete playlists for copied video\" when the copied video is packaged as MPEG-TS, the format the Roku app plays. MPEG-TS is a format name.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": "Experimental. The same for video Silo copies into MPEG-TS, which the Roku app plays. Roku then starts at the beginning instead of several seconds in.",
-  "@web.admin.settings.playback.transcoding.copyKeyframePlaylistMPEGTSDescription": {
-    "description": "Web admin, Playback settings page: help under \"Complete playlists for copied video in MPEG-TS\". \"The same\" refers to the setting above it, which lists every segment of a copied video from the start. Silo and Roku are product names; MPEG-TS is a format name.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.settings.playback.transcoding.dir": "Transcode directory",
   "@web.admin.settings.playback.transcoding.dir": {
     "description": "Web admin, Playback settings page: folder where transcode segments are written.",
