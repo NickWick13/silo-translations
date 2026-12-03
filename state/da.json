@@ -68621,6 +68621,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.plugins.hooks.plugins.repository.testFailed": {
+    "source": "c7a27a2ba3caf661",
+    "value": "085bd7344e583d96",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.hooks.plugins.repository.testSelectProfile": {
+    "source": "ecca693e3ba113e1",
+    "value": "631d316d2ad46ef9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.plugins.hooks.plugins.repository.updateSelectProfile": {
     "source": "378faac1db9f4303",
     "value": "1c3213172d4664bf",
@@ -69041,15 +69053,129 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.plugins.repositories.addTitle": {
+    "source": "5f9dd63b51e83bfc",
+    "value": "30501494ee57cb6d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authConfiguredBadge": {
+    "source": "126f0f0a1dd462fa",
+    "value": "daaf27f10e58e1d2",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authHintCatalog": {
+    "source": "5d04259c38817275",
+    "value": "448c7fbbff4eeb91",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authHintForgejoGitea": {
+    "source": "e1776fc3e817e070",
+    "value": "005e3e5752066c1a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authHintGithub": {
+    "source": "c2c265215a3e0963",
+    "value": "5f3550541ccbb762",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authHintGitlab": {
+    "source": "ac15c9c164c8be36",
+    "value": "0b3ec2a31de842e1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authPasswordLabel": {
+    "source": "baafd7df753195c7",
+    "value": "5e89df41d121dbf0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTokenHostChangedHint": {
+    "source": "ec5c240d13febeb2",
+    "value": "99edd995823100c7",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTokenKeepPlaceholder": {
+    "source": "f35f4105e345e41c",
+    "value": "9c28ea4a21d9fe89",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTokenLabel": {
+    "source": "69dd848102a2c646",
+    "value": "b509e9f2ff86dcc0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTypeBasic": {
+    "source": "81aa3209b5ca20e3",
+    "value": "29a98995b14456b0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTypeLabel": {
+    "source": "4bc487ad1e846189",
+    "value": "ccd20290da8e6825",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTypeNone": {
+    "source": "f390d7fef5e98d73",
+    "value": "6d620cd6a7f71fe6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authTypeToken": {
+    "source": "074e2974a4cbad2e",
+    "value": "b509e9f2ff86dcc0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.authUsernameLabel": {
+    "source": "6a0f65fa26109052",
+    "value": "e3e39754a5e4f77f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.plugins.repositories.description": {
     "source": "92bde22a7b943914",
     "value": "c1df7815ad05ea66",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.plugins.repositories.dialogDescription": {
+    "source": "6ab4b8861a0b6148",
+    "value": "f629695515902c8d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.plugins.repositories.disable": {
     "source": "826d22aceb693003",
     "value": "ac118fd7ad475bac",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.edit": {
+    "source": "c39fc2703a55ee8d",
+    "value": "ed97c3104900e453",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.editNamed": {
+    "source": "d7fd65aacf431e1d",
+    "value": "b3b99bc9df6ad3e5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.editTitle": {
+    "source": "035e594a1d938030",
+    "value": "f0c9ab046fa415a3",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -69062,6 +69188,12 @@
   "web.admin.plugins.repositories.enable": {
     "source": "ff93f58ca931a4aa",
     "value": "d958f5327f4745f3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.forgeHint": {
+    "source": "83e4d983f59f9f3b",
+    "value": "c5f89b2215c032d3",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -69095,9 +69227,57 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.plugins.repositories.sourceTypeCatalog": {
+    "source": "3da8b80af2b10b53",
+    "value": "b7d7d26b8ea38529",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.sourceTypeForgejo": {
+    "source": "136068f68d16c346",
+    "value": "3bb262384ad5befb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.sourceTypeGitea": {
+    "source": "e76a7d52c2987683",
+    "value": "e9fdd2ca743c50fc",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.sourceTypeGithub": {
+    "source": "8c2b5d95b2051921",
+    "value": "7fe5017085b62ecb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.sourceTypeGitlab": {
+    "source": "d3eeea63d58e925a",
+    "value": "b37c3fbbf855425f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.sourceTypeLabel": {
+    "source": "6ce4897ee60f0bf8",
+    "value": "14a710d9ddc82a8c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.plugins.repositories.submit": {
     "source": "deb78c978b9d6155",
     "value": "94409ff2306604d1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.testConnection": {
+    "source": "06a8621f710d5c71",
+    "value": "88eaff50d2145350",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.admin.plugins.repositories.testingConnection": {
+    "source": "6fdf6d8912fbe9ec",
+    "value": "0fc692ef353be9b7",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
