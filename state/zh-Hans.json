@@ -10026,6 +10026,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "error.field.collection_not_live": {
+    "source": "8c0208f3054eb118",
+    "value": "89acaa8a37057928",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "error.field.duplicate": {
     "source": "fa599030e9fc4e5a",
     "value": "c9ce4cb9b409bc63",
@@ -10089,6 +10095,24 @@
   "error.field.missing": {
     "source": "9e74f041dcfc8ed9",
     "value": "63868cc41a0880e9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "error.field.no_library_access": {
+    "source": "33511139992688a0",
+    "value": "4b83c92ada11b6c3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "error.field.no_maturity_limits": {
+    "source": "0c2b93ffccfd3fbf",
+    "value": "88a5a0e9708d3098",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "error.field.not_a_title": {
+    "source": "d641a15742aa947c",
+    "value": "f72ce7394f03da86",
     "by": "opus",
     "model": "claude-opus-5-5"
   },

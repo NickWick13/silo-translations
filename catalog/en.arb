@@ -14776,6 +14776,10 @@
   "@error.email_in_use": {
     "description": "Error message shown when the server answers with the v2 problem type `email_in_use` (server title: \"Email in use\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.field.collection_not_live": "Only a manual collection you created can be allowed as it changes. Copy its titles instead.",
+  "@error.field.collection_not_live": {
+    "description": "Error shown about allowing a profile a title or collection above its rating limit when the server reports the field-error code `collection_not_live`: the household manager tried to allow a collection that is not a manual collection they created, so it can't stay allowed as titles are added; copying its current titles still works. Clients show it instead of the server's English detail in a translated interface."
+  },
   "error.field.duplicate": "This is already in use.",
   "@error.field.duplicate": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `duplicate`: the value, such as a name, is already taken by another item of the same kind. Clients show it instead of the server's English detail in a translated interface."
@@ -14819,6 +14823,18 @@
   "error.field.missing": "This value is missing.",
   "@error.field.missing": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `missing`. Clients show it instead of the server's English detail in a translated interface."
+  },
+  "error.field.no_library_access": "This profile can’t see the library this title is in.",
+  "@error.field.no_library_access": {
+    "description": "Error shown about allowing a profile a title or collection above its rating limit when the server reports the field-error code `no_library_access`: the profile has no access to the library that holds the title, so allowing it would change nothing. Clients show it instead of the server's English detail in a translated interface."
+  },
+  "error.field.no_maturity_limits": "This profile has no rating or age limit to make an exception to.",
+  "@error.field.no_maturity_limits": {
+    "description": "Error shown about allowing a profile a title or collection above its rating limit when the server reports the field-error code `no_maturity_limits`: the profile has no content rating or advisory-age limit, so there is nothing to allow above. Clients show it instead of the server's English detail in a translated interface."
+  },
+  "error.field.not_a_title": "Only movies and series can be allowed. Allow the series to cover its seasons and episodes.",
+  "@error.field.not_a_title": {
+    "description": "Error shown about allowing a profile a title or collection above its rating limit when the server reports the field-error code `not_a_title`: the item is an episode or season; allowing its series covers them. Clients show it instead of the server's English detail in a translated interface."
   },
   "error.field.out_of_range": "This value is out of range.",
   "@error.field.out_of_range": {
